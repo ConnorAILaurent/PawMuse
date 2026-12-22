@@ -77,7 +77,7 @@ PawMuse goes far beyond a static desktop sticker — combining **AI information 
 | **01 · AI Frontier Brief** | Stay ahead every morning without doomscrolling | 🐕 **Courier Shiba Daily AI Brief** · ⚡ **15-Minute Micro-Action Breakdown** · 📄 **0-Credit Vector PDF Export** |
 | **02 · Focus & Flow** | Make deep work tactile and rhythmic | 🎹 **Real Yamaha C5 Four-Hand Piano Duet** · ⏱ **Focus Pact & Pomodoro** · 🔔 **4 Honest Desktop Rhythm Reminders** · ✨ **AI Rewrite / Polish** |
 | **03 · Desk Stress-Relief** | Recharge in 60 seconds during breaks | 🎋 **3-Stage Physical Fortune Tube Ritual** · 🪵 **Cyber Woodfish (`+1 Merit`)** · 🧶 **7 Physics Toys (Laser Chase) & 20s Bug-Zapper** · 🕶️ **0.15s Boss-Key & Mini Sketchpad** |
-| **04 · Emotional Bond** | True life-like presence on your desk | 🐾 **29 Live 3D Clay & 2D Hand-Drawn Pets** · 📸 **0.1s On-Device Real Pet Photo → 3D Clone** · 🎩 **31-Piece DIY Wardrobe** · 🎬 **Watch-Show Mode, 5-Combo Petting & 6-Flavor Snacks** |
+| **04 · Emotional Bond** | True life-like presence on your desk | 🐾 **29 Live 3D Clay & 2D Hand-Drawn Pets** · 📸 **Local-First Real Pet Photo → 3D Clone (0 Bytes Default)** · 🎩 **31-Piece DIY Wardrobe** · 🎬 **Watch-Show Mode, 5-Combo Petting & 6-Flavor Snacks** |
 | **05 · Social Connection** | Stay close to partners & roommates across devices | 🏠 **2-Seat / 4-Seat Shared Cloud Dorm** · ☁️ **Cloudflare Workers + D1 Live Sync** · 📒 **4-Pet Activities & Shared Diary** · 💌 **Pocket Wax-Sealed Secret Letters** |
 | **06 · Daily Reflection** | Warm nightly closure with zero privacy fear | 🌙 **23:00 Daily / Weekly / Monthly Recap Cards** · 🔒 **Local Memory (0 Bytes Text Uploaded)** · 🔮 **Daily Horoscope & Zodiac** · 🎂 **Birthday Wishes** |
 
@@ -123,7 +123,7 @@ PawMuse goes far beyond a static desktop sticker — combining **AI information 
 ## 🔒 Local-First Privacy Guarantee
 
 - **0 Bytes of Typed Text Uploaded**: Keystroke animations, piano duets, and daily typing counts observe rhythm only — never your passwords, chats, code, or documents.
-- **On-Device Photo-to-3D Extraction**: Your real pet photos are analyzed locally on Canvas in ~0.1s and never sent to any server.
+- **On-Device Photo-to-3D Extraction by Default (`0 Bytes` Uploaded)**: Your real pet photos are analyzed locally on Canvas by default and never leave your machine; optional `<=384px` stateless cloud refinement runs only when explicitly opted in and is never stored on disk.
 - **Bring Your Own Key (BYOK)**: Use your own AI API key anytime with zero restrictions.
 - Full details: **[docs/PRIVACY.md](docs/PRIVACY.md)**.
 
