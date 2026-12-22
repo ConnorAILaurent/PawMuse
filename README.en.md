@@ -32,7 +32,7 @@
 <img src="assets/preview-demo.gif" alt="PawMuse Live Interactive Preview" width="92%" />
 
 <p>
-  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-Official-Launch-16x9.mp4"><strong>Watch / Download Official 3-Minute Launch Film (1080p MP4)</strong></a>
+  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/PawMuse-Official-Launch-16x9.mp4"><strong>Watch / Download Official 3-Minute Launch Film (1080p MP4)</strong></a>
   &nbsp;·&nbsp;
   ⭐ Enjoying PawMuse? Give us a <strong>Star</strong> to support indie development!
 </p>
@@ -43,17 +43,17 @@
 
 ---
 
-## 📦 Download & Try Instantly (`v2.0.1`)
+## 📦 Download & Try Instantly (`v2.0.2`)
 
 Try it right in your browser with zero installation, or download the native Tauri v2 desktop app for macOS and Windows:
 
 | Platform | Direct Link | Size | Notes |
 | :--- | :--- | :---: | :--- |
 | 🌐 **Web App (Zero Install)** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant play in Chrome / Edge / Safari · 20 free 3D/2D pets |
-| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-macOS-arm64.dmg)** | `24 MB` | Native Tauri v2 build for Apple Silicon (M1–M4, macOS 12+) |
-| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-Windows-x64-setup.exe)** | `23 MB` | Windows 10 / 11 (x64) NSIS installer |
-| 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps full feature walkthrough (Chinese VO & subs) |
-| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/SHA256SUMS.txt)** | `285 B` | Official SHA-256 hashes for all release binaries |
+| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/PawMuse-macOS-arm64.dmg)** | `24 MB` | Native Tauri v2 build for Apple Silicon (M1–M4, macOS 12+) |
+| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/PawMuse-Windows-x64-setup.exe)** | `23 MB` | Windows 10 / 11 (x64) NSIS installer |
+| 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps full feature walkthrough (Chinese VO & subs) |
+| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/SHA256SUMS.txt)** | `285 B` | Official SHA-256 hashes for all release binaries |
 
 > **First-Launch Note (Unsigned Indie Preview)**:
 > - **macOS**: If Gatekeeper warns about an unverified developer, go to *System Settings → Privacy & Security → Open Anyway*, or run `xattr -cr /Applications/PawMuse.app`.

@@ -29,7 +29,7 @@
    - If Windows Defender SmartScreen pops up, click **More info** → **Run anyway**.
 3. Complete the NSIS installer wizard and launch PawMuse from your Desktop or Start Menu.
 
-> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/SHA256SUMS.txt)**:
+> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/SHA256SUMS.txt)**:
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
 > - Windows (PowerShell): `Get-FileHash PawMuse-Windows-x64-setup.exe -Algorithm SHA256`
 
@@ -43,7 +43,7 @@
 - Click **「保存真实中文 PDF」 (Export Vector PDF)** (`0` AI credits) to download a clean vector PDF copy.
 
 ### 02 · Focus, Yamaha C5 Piano Duet & 4 Rhythm Reminders
-- **Four-Hand Piano Duet**: Enable *Für Elise* (`致爱丽丝`) or other repertoire tracks in the sound/music bar. Every keystroke triggers real Yamaha C5 concert grand harmonies while your pet plays along.
+- **Four-Hand Piano Duet & Concert Stage Mode (`Alt+Shift+P`)**: Enable *Für Elise* (`致爱丽丝`) or other repertoire tracks in the sound/music bar for live Yamaha C5 concert grand harmonies as you type. Click **「🎬 伴奏舱」 (Concert Stage)** (or press `Alt+Shift+P`, `Esc` to exit) for a distraction-free Obsidian Dark / Warm Ivory focus stage.
 - **4 Honest Desktop Reminders** *(no external calendar snooping)*:
   1. Top bar **「爪爪递信 → 定时设置」 (Letter Delivery → Schedule)**: Configure daily/weekly/monthly delivery times and birthday greetings.
   2. **Hydration & Eye-Care Nudges**: Periodic break reminders that reward snack points when checked off.
@@ -59,7 +59,7 @@
 
 ### 04 · 29 Live Pets, 0.1s Photo-to-3D Clone & 31-Piece Wardrobe
 - Toggle **「🧊 3D」** and **「2D」** in the top bar; 20 classic pets are free forever.
-- **Real Pet Photo → 3D Clone**: Open **「真宠克隆」**, upload a photo of your real cat or dog, and PawMuse extracts fur tones and ear shape locally on Canvas in ~`0.1s` (your photo never leaves your device) to summon your custom 3D mini-me.
+- **Real Pet Photo → 3D Clone**: Open **「真宠克隆」**, upload a photo of your real cat or dog, and PawMuse extracts fur tones and ear shape **strictly on-device via Canvas by default (`0 bytes` uploaded)** to summon your custom 3D mini-me (optional cloud 384px refinement is strictly opt-in).
 - **31-Piece DIY Wardrobe**: Open **「宠物橱窗」** to mix hats, glasses, scarves, bows, and aura effects (unlockable via bond levels or optional perks).
 - **Watch-Show Mode**: Switch scene mode to **「🎬 陪看剧」** — your pet lies down cozily and gazes toward the side of your screen where your video is playing.
 

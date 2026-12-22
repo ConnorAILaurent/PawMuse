@@ -32,7 +32,7 @@
 <img src="assets/preview-demo.gif" alt="PawMuse 爪语实机高光动图预览" width="92%" />
 
 <p>
-  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-Official-Launch-16x9.mp4"><strong>观看 / 下载 3 分钟官方有声全功能宣传片（1080p MP4）</strong></a>
+  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/PawMuse-Official-Launch-16x9.mp4"><strong>观看 / 下载 3 分钟官方有声全功能宣传片（1080p MP4）</strong></a>
   &nbsp;·&nbsp;
   ✨ 如果你也喜欢这只陪你码字的 3D 小柴犬，欢迎点亮右上角 <strong>⭐ Star</strong> 支持！
 </p>
@@ -41,17 +41,17 @@
 
 ---
 
-## 📦 立即下载与体验（v2.0.1）
+## 📦 立即下载与体验（v2.0.2）
 
 无需折腾复杂配置，支持**网页免装直玩**与 **macOS / Windows 原生桌面端**（跨端账号权益同步）：
 
 | 平台 | 推荐安装包 / 入口 | 大小 | 适用环境与说明 |
 | :--- | :--- | :---: | :--- |
 | 🌐 **Web 网页版** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | 浏览器打开即玩，免安装免费领养 20 款经典 3D/2D 宠物 |
-| 🍎 **macOS 桌面端** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-macOS-arm64.dmg)** | `24 MB` | Apple Silicon（M1/M2/M3/M4，macOS 12+）原生 Tauri v2 构建 |
-| 🪟 **Windows 桌面端** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-Windows-x64-setup.exe)** | `23 MB` | Windows 10 / 11 (x64) NSIS 安装包，双击一键安装 |
-| 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps / 三角色中文人声与字幕全功能演示 |
-| 🔐 **完整性校验** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/SHA256SUMS.txt)** | `285 B` | 全部 Release 资产的官方 SHA-256 校验值 |
+| 🍎 **macOS 桌面端** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/PawMuse-macOS-arm64.dmg)** | `24 MB` | Apple Silicon（M1/M2/M3/M4，macOS 12+）原生 Tauri v2 构建 |
+| 🪟 **Windows 桌面端** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/PawMuse-Windows-x64-setup.exe)** | `23 MB` | Windows 10 / 11 (x64) NSIS 安装包，双击一键安装 |
+| 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps / 三角色中文人声与字幕全功能演示 |
+| 🔐 **完整性校验** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/SHA256SUMS.txt)** | `285 B` | 全部 Release 资产的官方 SHA-256 校验值 |
 
 > **💡 首次安装提示**：桌面预览包为独立开发者直出版本，暂未购买 Apple 开发者公证与 Windows 商业代码签名：
 > - **macOS** 首次打开若提示「无法验证开发者」或「已损坏」，请前往「系统设置 → 隐私与安全性」点「仍要打开」，或在终端执行 `xattr -cr /Applications/PawMuse.app`；

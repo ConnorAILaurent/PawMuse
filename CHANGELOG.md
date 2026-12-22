@@ -4,6 +4,25 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.0.2] — 2026-12-22
+
+### 🇨🇳 中文更新说明
+
+- **🎬 极简专注伴奏舱（Concert Stage Mode · `Alt+Shift+P` / `Esc`）**：新增零弹窗干扰的全屏沉浸伴奏舞台，支持暖曜石黑 / 暖象牙白双画布一键切换、顶部隐私承诺胶囊、Yamaha C5 四手联弹 / 赛博木鱼 / 安静陪伴即时切歌，3D 活体伴宠无缝居中驻场。
+- **🔒 实宠克隆默认纯端侧（`0 字节` 照片上传）**：实宠照片转 3D 默认采用浏览器/桌面端本地 Canvas 特征提取（原始照片完全不离开本机）；仅当用户显式开启「云端 AI 精识」时，才会发送 `<=384px` 缩略图作无状态识别且不落盘。
+- **🎁 1vN 邀友换月卡升级 & 840×500 裂变海报卡**：支持一键导出带个人专属邀请码（`MUSE-XXXX`）的高清 PNG 邀友卡，每日战报卡亦支持自动嵌入邀请码与累计陪伴天数；后端采用 D1 单事务原子化绑定与月卡券核销。
+- **📈 跨日亲密度里程碑与桌面内核加固**：主宠卡新增可视化下一级装扮解锁进度条；修复灭 Bug 街机计分条遮挡与点击拦截、赛博木鱼提示气泡被覆盖问题，并全面优化 macOS/Windows 全局键鼠权限检测、多屏悬浮窗定位与拖拽体验。
+- **🔄 三端版本完全统一**：Web、macOS Apple Silicon (`.dmg`) 与 Windows x64 (`.exe`) 全部同步至 `v2.0.2`。
+
+### 🇺🇸 English Release Highlights
+
+- **Concert Stage Mode (`Alt+Shift+P` / `Esc`)**: Distraction-free immersive focus stage with Obsidian Dark & Warm Ivory themes, live privacy badge, instant switching between Yamaha C5 Four-Hand Duet / Cyber Woodfish / Quiet Companion, and seamless live 3D pet centering.
+- **Local-First Pet Photo Cloning by Default (`0 Bytes` Uploaded)**: Photo-to-3D extraction now runs strictly on-device via Canvas by default. Optional cloud AI refinement (`<=384px` downscaled thumbnail, stateless, never stored on disk) runs only when explicitly opted in.
+- **1vN Referral Posters & Atomic Rewards**: Export shareable `840×500` PNG invite cards and upgraded daily war-report cards carrying your referral code and companion day streak, backed by atomic D1 single-transaction claims & 30-day Pro voucher redemption.
+- **Cross-Day Bond Milestones & Desktop Core Hardening**: Visual next-accessory milestone strip on the hero card; resolved Bug-Zapping scoreboard overlay/click issues and Cyber Woodfish speech persistence; hardened macOS/Windows input permission detection, multi-monitor positioning, and unified `v2.0.2` builds across all 3 platforms.
+
+---
+
 ## [v2.0.1] — 2026-12-20
 
 ### 🇨🇳 中文更新说明

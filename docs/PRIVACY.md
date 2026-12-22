@@ -10,8 +10,9 @@
 
 1. **绝不记录或上传你打出的任何正文内容**
    - 键鼠同步动画、四手联弹钢琴音符、赛博木鱼与每日敲击统计**仅感知按键节拍与计数**，不读取、不存储、不上传你输入的聊天、密码、代码或文档正文（正文 `0 字节` 上云）。
-2. **实体宠物照片纯端侧处理**
-   - 「上传照片 0.1s 变 3D」在你的浏览器 / 桌面端本地 Canvas 直接提取毛色、耳型与轮廓特征生成 3D 分身，**原始照片不上传至服务器**。
+2. **实体宠物照片默认纯端侧处理（0 字节上传）**
+   - 「上传照片变 3D」**默认采用纯本地 Canvas 算法**在你的浏览器 / 桌面端直接提取毛色、耳型与轮廓特征生成 3D 分身，**默认 0 字节照片上传至服务器**。
+   - 仅当你**主动切换**「☁️ 云端 AI 精识」开关时，才会在本机先将图片压缩为 `<=384px` 缩略图进行无状态特征识别（识别完成后即时释放，不落盘留存；若本地压缩失败则自动停留在纯本地模式）。
 3. **不越权读取外部系统日历或通讯录**
    - 桌面提醒仅基于你在 PawMuse 内主动设置的 4 套本地节律（定时递信与生日、喝水护眼打卡、番茄钟与「一起写完」契约、爪爪便利贴），绝不索取系统通讯录、短信或外部日历权限。
 4. **AI 能力透明可控（支持 BYOK 自带 API Key）**
@@ -27,8 +28,9 @@
 
 1. **Zero Keystroke Text Logging or Upload**
    - Keyboard/mouse animations, Yamaha C5 piano duets, Cyber Woodfish, and daily typing stats respond only to key rhythm and aggregate counts. We **never read, store, or upload** the actual text you type (messages, passwords, code, or documents — `0 bytes` uploaded).
-2. **On-Device Pet Photo-to-3D Extraction**
-   - When you upload a photo of your real pet to create a 3D clone, color palette and silhouette extraction runs locally on-device in ~0.1s. **Your photo never leaves your machine.**
+2. **On-Device Pet Photo-to-3D Extraction by Default (`0 Bytes` Uploaded)**
+   - Photo-to-3D cloning **defaults to pure on-device Canvas extraction** — fur palette and ear/silhouette features are computed locally and **0 bytes leave your machine**.
+   - Only if you **explicitly toggle on** optional Cloud AI Refinement is a downscaled `<=384px` thumbnail sent statelessly for trait recognition (never stored on disk; any compression failure falls back to local-only).
 3. **No Unauthorized Calendar or Contacts Access**
    - Reminders rely strictly on the 4 built-in desktop rhythm tools you explicitly configure inside PawMuse (scheduled letters & birthdays, hydration/eye-care nudges, focus pact & Pomodoro, sticky notes).
 4. **Transparent AI & BYOK Support**
