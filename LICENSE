@@ -1,0 +1,19 @@
+Copyright (c) 2026 PawMuse Team. All rights reserved.
+
+This repository is the official public release, documentation, and showcase hub
+for PawMuse (爪语).
+
+1. Documentation & Showcase Assets
+   You may share links to this repository, quote documentation excerpts, and
+   embed showcase posters/screenshots for non-commercial reviews, articles,
+   and community sharing with attribution to PawMuse (https://github.com/ConnorAILaurent/PawMuse).
+
+2. Desktop Installers & Application Binaries
+   Pre-built macOS (.dmg) and Windows (.exe) installers distributed through
+   GitHub Releases are provided for personal end-user installation and use.
+   Redistribution of modified installers, reverse engineering, or commercial
+   repackaging without prior written permission is prohibited.
+
+3. Third-Party Open-Source Audio Attributions
+   - Piano acoustic samples include Salamander Grand Piano v3 (Yamaha C5),
+     licensed under CC-BY 3.0 by Alexander Holm.

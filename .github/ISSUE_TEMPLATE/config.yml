@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 在线网页版直玩 / Play Web App Instantly
+    url: https://pawmuse.feixucoffee.xyz
+    about: 浏览器打开即玩，免安装免费领养你的第一只 3D 小柴犬 / Launch instantly in your browser, no install required.
+  - name: 📦 下载桌面安装包 / Download Desktop Installers (macOS & Windows)
+    url: https://github.com/ConnorAILaurent/PawMuse/releases/latest
+    about: 获取最新 macOS (Apple Silicon .dmg) 与 Windows (x64 .exe) 原生桌面客户端 / Get the latest native installers & SHA-256 checksums.

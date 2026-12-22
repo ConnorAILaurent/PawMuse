@@ -1,0 +1,30 @@
+name: "🐾 许愿新宠物 / 功能建议 (Feature & Pet Request)"
+description: "想要某只网红小动物、新穿搭、新钢琴曲或好玩互动？欢迎来许愿！/ Suggest a new pet, outfit, piano song, or feature!"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: 建议类型 / Category
+      options:
+        - "🐾 许愿新 3D/2D 宠物 (New Pet)"
+        - "🎩 新穿搭 / 逗宠玩具 (Wardrobe / Toy)"
+        - "🎹 新钢琴曲谱 (Piano Song)"
+        - "🤖 AI 陪伴与效率能力 (AI Feature)"
+        - "🌍 英文界面国际化 (English UI i18n)"
+        - "✨ 其他建议 (Other)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 你的想法 / Describe your idea
+      placeholder: "例如：想要一只会敲代码的 3D 卡皮巴拉，顶着橘子打盹……"
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景 / Use case (optional)
+      placeholder: "在什么场景下你会最常用到它？"

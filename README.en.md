@@ -1,0 +1,167 @@
+<div align="center">
+
+<img src="assets/poster-showcase.jpg" alt="PawMuse — Live 3D Desktop AI Companion" width="100%" />
+
+<h1>🐾 PawMuse (爪语)</h1>
+
+<p><strong>A live 3D/2D desktop AI companion that tracks your cursor, plays four-hand Yamaha C5 piano duets as you type, delivers daily AI morning & evening briefs, and lets up to 4 friends share a synced cloud dorm.</strong></p>
+
+<p>
+  <a href="README.md"><strong>简体中文</strong></a> · <strong>English</strong> ·
+  <a href="docs/USER_GUIDE.en.md">📖 User Guide</a> ·
+  <a href="docs/PRIVACY.md">🔒 Privacy First</a> ·
+  <a href="CHANGELOG.md">📝 Changelog</a>
+</p>
+
+<p>
+  <a href="https://pawmuse.feixucoffee.xyz"><img src="https://img.shields.io/badge/🌐_Try_Web_App_Free-pawmuse.feixucoffee.xyz-f59e0b?style=for-the-badge" alt="Web Live Demo" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://img.shields.io/github/v/release/ConnorAILaurent/PawMuse?label=Release&color=2563eb&style=for-the-badge" alt="Latest Release" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://img.shields.io/badge/macOS-Apple_Silicon_.dmg-111827?style=for-the-badge&logo=apple" alt="macOS arm64" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://img.shields.io/badge/Windows-x64_.exe-0284c7?style=for-the-badge&logo=windows" alt="Windows x64" /></a>
+</p>
+
+<p>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/stargazers"><img src="https://img.shields.io/github/stars/ConnorAILaurent/PawMuse?style=flat-square&color=fbbf24" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases"><img src="https://img.shields.io/github/downloads/ConnorAILaurent/PawMuse/total?style=flat-square&color=10b981&label=Downloads" alt="Total Downloads" /></a>
+  <img src="https://img.shields.io/badge/Free_Starter-20_Pets_%2B_AI_Briefs_Forever-ec4899?style=flat-square" alt="Free Starter" />
+  <img src="https://img.shields.io/badge/Privacy-0_Bytes_Keystroke_Text_Uploaded-16a34a?style=flat-square" alt="Local First" />
+</p>
+
+<br />
+
+<img src="assets/preview-demo.gif" alt="PawMuse Live Interactive Preview" width="92%" />
+
+<p>
+  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-Official-Launch-16x9.mp4"><strong>Watch / Download Official 3-Minute Launch Film (1080p MP4)</strong></a>
+  &nbsp;·&nbsp;
+  ⭐ Enjoying PawMuse? Give us a <strong>Star</strong> to support indie development!
+</p>
+
+</div>
+
+> **Language Note**: PawMuse's application UI is currently in **Simplified Chinese** with clear visual icons throughout. Complete English documentation and button guides are provided in **[docs/USER_GUIDE.en.md](docs/USER_GUIDE.en.md)**, and full English UI localization is on our roadmap (upvote via Issues!).
+
+---
+
+## 📦 Download & Try Instantly (`v2.0.1`)
+
+Try it right in your browser with zero installation, or download the native Tauri v2 desktop app for macOS and Windows:
+
+| Platform | Direct Link | Size | Notes |
+| :--- | :--- | :---: | :--- |
+| 🌐 **Web App (Zero Install)** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant play in Chrome / Edge / Safari · 20 free 3D/2D pets |
+| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-macOS-arm64.dmg)** | `24 MB` | Native Tauri v2 build for Apple Silicon (M1–M4, macOS 12+) |
+| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-Windows-x64-setup.exe)** | `23 MB` | Windows 10 / 11 (x64) NSIS installer |
+| 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps full feature walkthrough (Chinese VO & subs) |
+| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.1/SHA256SUMS.txt)** | `285 B` | Official SHA-256 hashes for all release binaries |
+
+> **First-Launch Note (Unsigned Indie Preview)**:
+> - **macOS**: If Gatekeeper warns about an unverified developer, go to *System Settings → Privacy & Security → Open Anyway*, or run `xattr -cr /Applications/PawMuse.app`.
+> - **Windows**: If Windows SmartScreen appears, click **More info → Run anyway**.
+> - Full walkthrough with Chinese-to-English button mappings: **[docs/USER_GUIDE.en.md](docs/USER_GUIDE.en.md)**.
+
+---
+
+## 🌟 6 Pillars · 23 Live Features at a Glance
+
+PawMuse goes far beyond a static desktop sticker — combining **AI information briefs, acoustic focus flow, instant desk stress-relief, live 3D companionship, 4-friend cloud dorms, and local-first daily reflection**:
+
+<div align="center">
+  <img src="assets/ecosystem-map.jpg" alt="PawMuse 6-Pillar Feature Ecosystem" width="96%" />
+</div>
+
+<br />
+
+| Pillar | Purpose | Highlight Features |
+| :--- | :--- | :--- |
+| **01 · AI Frontier Brief** | Stay ahead every morning without doomscrolling | 🐕 **Courier Shiba Daily AI Brief** · ⚡ **15-Minute Micro-Action Breakdown** · 📄 **0-Credit Vector PDF Export** |
+| **02 · Focus & Flow** | Make deep work tactile and rhythmic | 🎹 **Real Yamaha C5 Four-Hand Piano Duet** · ⏱ **Focus Pact & Pomodoro** · 🔔 **4 Honest Desktop Rhythm Reminders** · ✨ **AI Rewrite / Polish** |
+| **03 · Desk Stress-Relief** | Recharge in 60 seconds during breaks | 🎋 **3-Stage Physical Fortune Tube Ritual** · 🪵 **Cyber Woodfish (`+1 Merit`)** · 🧶 **7 Physics Toys (Laser Chase) & 20s Bug-Zapper** · 🕶️ **0.15s Boss-Key & Mini Sketchpad** |
+| **04 · Emotional Bond** | True life-like presence on your desk | 🐾 **29 Live 3D Clay & 2D Hand-Drawn Pets** · 📸 **0.1s On-Device Real Pet Photo → 3D Clone** · 🎩 **31-Piece DIY Wardrobe** · 🎬 **Watch-Show Mode, 5-Combo Petting & 6-Flavor Snacks** |
+| **05 · Social Connection** | Stay close to partners & roommates across devices | 🏠 **2-Seat / 4-Seat Shared Cloud Dorm** · ☁️ **Cloudflare Workers + D1 Live Sync** · 📒 **4-Pet Activities & Shared Diary** · 💌 **Pocket Wax-Sealed Secret Letters** |
+| **06 · Daily Reflection** | Warm nightly closure with zero privacy fear | 🌙 **23:00 Daily / Weekly / Monthly Recap Cards** · 🔒 **Local Memory (0 Bytes Text Uploaded)** · 🔮 **Daily Horoscope & Zodiac** · 🎂 **Birthday Wishes** |
+
+---
+
+## 🖼️ Showcase Gallery
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/poster-companion.jpg" alt="Warm Desk Companion Render" /><br />
+      <sub><strong>Warm 3D Desk Presence · Reactive Eye & Paw Sync</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/poster-duet.jpg" alt="Mechanical Switch to Grand Piano Duet" /><br />
+      <sub><strong>Real Yamaha C5 Concert Grand Sampling (Salamander v3)</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screen-landing-3d.jpg" alt="PawMuse 3D Shiba Inu Live Web Stage" /><br />
+      <sub><strong>Live Web & Desktop Stage · Real-Time Three.js 3D Shiba</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screen-photo-3d.jpg" alt="Real Pet Photo to 3D Clone Studio" /><br />
+      <sub><strong>0.1s On-Device Photo-to-3D Clone (Photo Never Leaves Device)</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/cloud-sync-arch.jpg" alt="4-Seat Cloud Dorm Architecture" /><br />
+      <sub><strong>4-Seat Dorm Sync via Cloudflare Workers & D1</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screen-dorm-4pet.jpg" alt="4-Pet Shared Dorm & Check-In Roster" /><br />
+      <sub><strong>Shared Dorm Roster, 4-Pet Quartet & Auto-Logged Diary</strong></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🔒 Local-First Privacy Guarantee
+
+- **0 Bytes of Typed Text Uploaded**: Keystroke animations, piano duets, and daily typing counts observe rhythm only — never your passwords, chats, code, or documents.
+- **On-Device Photo-to-3D Extraction**: Your real pet photos are analyzed locally on Canvas in ~0.1s and never sent to any server.
+- **Bring Your Own Key (BYOK)**: Use your own AI API key anytime with zero restrictions.
+- Full details: **[docs/PRIVACY.md](docs/PRIVACY.md)**.
+
+---
+
+## 💎 Fair, Indie-Friendly Pricing (Free Forever Starter)
+
+- **Free Forever (`¥0`)**: Zero-install Web app · 20 classic 3D/2D pets · 5 piano tracks · Daily AI Morning Brief PDF · Full stress-relief suite · Nightly summary · Unlimited BYOK.
+- **Optional Micro-Unlocks** (synced across Web / macOS / Windows):
+  - `¥0.99` AI Credit Pack (+50 cloud AI calls) · `¥2.90` Piano Maestro Box (16 songs) · `¥4.90` Pro Monthly or 4-Seat Team Dorm Deed (1 buyer unlocks permanent room for 4 friends) · `¥7.90` All 29 Pets Forever · **`¥16.90` Pro Lifetime Cap** (one-time, never renews).
+- **Earn Pro for Free**: Share your invite code — every **5 new friends** earns a **free 30-day Pro voucher** (repeatable).
+
+---
+
+## 🗺️ Roadmap & Feature Wishes
+
+- [x] 29 Live 3D/2D pets with real-time eye tracking & paw physics
+- [x] Real Yamaha C5 four-hand piano duet + 16-track repertoire
+- [x] Daily AI Morning Brief PDF + 23:00 Local Evening Recap + Horoscope
+- [x] 4-Seat Shared Cloud Dorm + Pocket Wax-Sealed Letters
+- [x] Native macOS (`arm64`) & Windows (`x64`) desktop apps with in-app update checker
+- [ ] Full English UI localization (i18n)
+- [ ] macOS Intel (`x64`) & Linux (`AppImage`) builds
+- [ ] Community-voted new 3D pets
+
+> **Want a new pet or English UI sooner?** 👉 **[Open a Feature / Pet Request](https://github.com/ConnorAILaurent/PawMuse/issues/new/choose)**
+> If PawMuse brought a smile to your desk, please consider leaving a **⭐ Star**!
+
+---
+
+<div align="center">
+  <a href="https://star-history.com/#ConnorAILaurent/PawMuse&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ConnorAILaurent/PawMuse&type=Date&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ConnorAILaurent/PawMuse&type=Date" />
+      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ConnorAILaurent/PawMuse&type=Date" width="680" />
+    </picture>
+  </a>
+  <br /><br />
+  <sub>Made with warmth by <strong>PawMuse Team</strong> · <a href="https://pawmuse.feixucoffee.xyz">pawmuse.feixucoffee.xyz</a></sub>
+</div>
