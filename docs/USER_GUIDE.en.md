@@ -29,7 +29,7 @@
    - If Windows Defender SmartScreen pops up, click **More info** → **Run anyway**.
 3. Complete the NSIS installer wizard and launch PawMuse. Minimizing or closing the Studio window pins your pet on the desktop, and the Windows System Tray icon gives instant access to modes and settings.
 
-> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.2/SHA256SUMS.txt)**:
+> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.3/SHA256SUMS.txt)**:
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
 > - Windows (PowerShell): `Get-FileHash PawMuse-Windows-x64-setup.exe -Algorithm SHA256`
 
@@ -52,7 +52,7 @@
 
 ### 03 · Stress-Relief & Fun Suite
 - **Physical Fortune Tube (`🎋签`)**: Click the fortune icon on the pet dock to watch your pet pull a vermilion fortune tube from behind its back, shake out a stick, and unfold a readable slip.
-- **3D Soft-Clay Petting Hand & 10 Giant 3D Dishes**: Click `🤚摸` to pet your companion with a sculpted 3/4-angle 3D hand (5 combos trigger a happy belly roll); click `🍖喂` to open the 10-dish tray and toss 2.38× 3D Crispy Drumsticks, Salmon Sushi, Strawberry Donuts, Matcha Soufflé, and more.
+- **3D Soft-Clay Petting Hand & 12-Dish Live Chef Pet Cooking Theater**: Click `🤚摸` to pet your companion with a sculpted 3/4-angle 3D hand (5 combos trigger a happy belly roll); click `🍖喂` to open the 12-dish 3×4 kitchen tray (Iced Americano, Freeze-Dried Cubes, Grilled Fish, Meat Strip, Berry Cake, Boba Milk Tea, Caramel Popcorn, Crispy Drumstick, Salmon Sushi, Strawberry Donut, Matcha Soufflé, Late-Night Ramen). A blind-box Chef Pet crafts each dish live at a wooden bistro counter (dropping ice, pouring espresso, flipping skillets, piping cream), serves it on a walnut tray, and your pet holds the cup or dish in both paws to visibly drink or eat it down (synced across both 3D and 2D modes).
 - **Cyber Woodfish**: Open **「⋯ 玩法」 (More Play)** → **「🪵 音律 / 木鱼」** — every keystroke pops floating `+1 Merit` / `Bug-Begone` bubbles.
 - **7 Physics Toys**: Click `🧶` to select the Red Laser Dot, yarn ball, or wand and watch your 3D pet actively track and bat at your cursor.
 - **20s Bug-Zapper & 0.15s Boss-Key**: In **「⋯ 玩法」**, launch **「灭Bug」** to smash lit-red keycaps in a 20-second arcade rush, or tap **「老板键」** for a `0.15s` instant stealth disguise.

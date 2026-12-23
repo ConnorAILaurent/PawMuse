@@ -4,6 +4,29 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.1.3] — 2026-12-24
+
+### 🇨🇳 中文更新说明
+
+- **👨‍🍳 全食物「3D/2D 厨师宠现场制作 → 托盘端送 → 宠物亲口吃喝」完整互动剧场**：
+  - 点单投喂任一美食时，一只戴高筒褶皱白厨师帽、系红领巾与咖啡围裙的盲盒小厨师宠会在暖木料理台旁现身，用双厨师手现场完成两步专属工艺，再用胡桃木托盘「叮！」地端到主宠桌边。
+  - **☕ 新增「现萃冰美式」与「🍜 深夜暖胃拉面」，凑齐 12 味 3×4 对称美食盘**：
+    - **现萃冰美式 & 元气奶茶**：厨师宠先投入透亮冰块 / 黑糖珍珠，再举起铜色手冲壶倾斜倾倒浓缩或牛乳茶（透明杯内液面实时涨满并浮起金黄油脂），端给宠物后，宠物会 **双爪捧杯仰头咕嘟咕嘟分三口把液面真实喝光光**！
+    - **全部 10 款固体美食（烤小鱼干 / 秘制肉条 / 黄金鸡腿 / 草莓蛋糕 / 焦糖爆米花 / 三文鱼寿司 / 草莓甜甜圈 / 抹茶舒芙蕾 / 深夜拉面 / 冻干粒）**：逐一配备专属制作工艺（铁板烤盘锅铲翻炒、奶油裱花袋、爆米花铜锅、竹卷寿司垫、拉面热汤勺、密封零食罐等），端上后宠物双爪捧起大口咔嚓享用并逐口缩小飞溅碎屑。
+  - **2D / 3D 双引擎同步 + 厨房专属 WebAudio 音效**：内置清脆加冰、现萃倾倒、铁板滋滋、裱花撒粉、上菜餐铃与咕嘟饮用音效；点击桌面咖啡摆件或打赏冰美式成交后也会立刻触发厨师现萃端杯演出。
+- **🧩 投喂美食盘高度与分阶段旁白优化**：美食盘自动上移避开底部双排操作坞并增加视口安全滚动，全程配合头顶冒泡旁白实时播报制作与吃喝进展。
+
+### 🇺🇸 English Release Highlights
+
+- **Live Chef Pet Cooking → Serving → Self-Drinking/Eating Theater (3D & 2D Synced)**:
+  - Ordering **any** food or drink summons a blind-box Chef Pet (tall pleated white toque hat, red neckerchief, espresso apron & animated chef paws) at a miniature wooden bistro counter to craft the dish in 2 signature steps, carry it over on a walnut serving tray (`ding!`), and hand it to your pet.
+  - **New Signature Menu Items — Fresh Iced Americano & Late-Night Ramen (12 Symmetrical 3×4 Dishes)**:
+    - **Drinks (Iced Americano & Boba Milk Tea)**: Watch 3D/2D ice cubes or pearls drop in, a copper gooseneck pitcher pour a flowing espresso/milk stream as the liquid level rises inside the clear cup, and your pet hold the cup in both paws to **visibly drink the level down gulp by gulp**!
+    - **All 10 Solid Dishes**: Each features bespoke crafting animations (sizzling skillet & spatula flips, cream piping, popping kettle, sushi mat, ramen ladle, treat jar scoop), tray delivery, and bite-by-bite eating with flying crumbs.
+  - **Dedicated Culinary Audio & Polish**: Added WebAudio ice clink, pour, sizzle, sprinkle, serving bell ding, and sipping cues; raised the 12-dish popover above the 2-row bottom dock with safe viewport scrolling and synced live bubbling speech narration.
+
+---
+
 ## [v2.1.2] — 2026-12-24
 
 ### 🇨🇳 中文更新说明
