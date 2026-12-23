@@ -32,7 +32,7 @@
 <img src="assets/preview-demo.gif" alt="PawMuse Live Interactive Preview" width="92%" />
 
 <p>
-  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.3/PawMuse-Official-Launch-16x9.mp4"><strong>Watch / Download Official 3-Minute Launch Film (1080p MP4)</strong></a>
+  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-Official-Launch-16x9.mp4"><strong>Watch / Download Official 3-Minute Launch Film (1080p MP4)</strong></a>
   &nbsp;·&nbsp;
   ⭐ Enjoying PawMuse? Give us a <strong>Star</strong> to support indie development!
 </p>
@@ -43,17 +43,17 @@
 
 ---
 
-## 📦 Download & Try Instantly (`v2.0.3`)
+## 📦 Download & Try Instantly (`v2.0.5`)
 
-Try it right in your browser with zero installation, or download the native Tauri v2 desktop app for macOS and Windows:
+Try it right in your browser with zero installation, or download the native Tauri v2 desktop app for macOS and Windows (sync up to 2 personal devices per account):
 
 | Platform | Direct Link | Size | Notes |
 | :--- | :--- | :---: | :--- |
 | 🌐 **Web App (Zero Install)** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant play in Chrome / Edge / Safari · 20 free 3D/2D pets |
-| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.3/PawMuse-macOS-arm64.dmg)** | `24 MB` | Apple Silicon (M1–M4, macOS 12+) · persistent pet + top Menu Bar switcher |
-| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.3/PawMuse-Windows-x64-setup.exe)** | `24 MB` | Windows 10 / 11 (x64) · persistent pet + System Tray quick switcher |
-| 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.3/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps full feature walkthrough (Chinese VO & subs) |
-| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.3/SHA256SUMS.txt)** | `300 B` | Official SHA-256 hashes for all release binaries |
+| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-macOS-arm64.dmg)** | `23.7 MB` | Apple Silicon (M1–M4, macOS 12+) · persistent pet, Menu Bar switcher & clean fullscreen close |
+| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) · persistent pet + System Tray quick switcher |
+| 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps full feature walkthrough (Chinese VO & subs) |
+| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/SHA256SUMS.txt)** | `340 B` | Official SHA-256 hashes for all release binaries |
 
 > **First-Launch & Persistent Desktop Tip**:
 > - **macOS**: If macOS displays a security prompt on first launch, go to *System Settings → Privacy & Security → Open Anyway*, or run `xattr -cr /Applications/PawMuse.app`.
@@ -132,9 +132,10 @@ PawMuse goes far beyond a static desktop sticker — combining **AI information 
 
 ## 💎 Fair, Indie-Friendly Pricing (Free Forever Starter)
 
-- **Free Forever (`¥0`)**: Zero-install Web app · 20 classic 3D/2D pets · 5 piano tracks · Daily AI Morning Brief PDF · Full stress-relief suite · Nightly summary · Unlimited BYOK.
-- **Optional Micro-Unlocks** (synced across Web / macOS / Windows):
-  - `¥0.99` AI Credit Pack (+50 cloud AI calls) · `¥2.90` Piano Maestro Box (16 songs) · `¥4.90` Pro Monthly or 4-Seat Team Dorm Deed (1 buyer unlocks permanent room for 4 friends) · `¥7.90` All 29 Pets Forever · **`¥16.90` Pro Lifetime Cap** (one-time, never renews).
+- **Free Forever (`¥0`)**: Zero-install Web app · 20 classic 3D/2D pets · 6 verified piano tracks · Lv.1–Lv.10 free bond progression unlocks · Daily AI Morning Brief PDF · Nightly summary · Unlimited BYOK.
+- **3-Tab Shop & Bazaar Micro-Unlocks** (synced across up to 2 personal devices):
+  - **Bazaar from `¥0.99`**: 9 Atmosphere Themes (`¥12.90` all), 8 Fun Keystroke Sound Packs (`¥3.90` all), 6 Keystroke VFX Packs (`¥3.90` all), 52 DIY Wardrobe Items (`¥9.90` all), 33 Piano Hall songs (`¥0.99` single-song unlock), and repeatable pet treats.
+  - **Plus `¥4.90/30d`** (120 AI credits + all 9 themes + featured sound/VFX) · **Pro `¥7.90`** · **`¥16.90` Ultra Lifetime Cap** (one-time, never renews — unlocks all 29 pets, 33 songs, 9 themes, 8 sound packs, 6 VFX packs, 12 clone slots, 4-seat dorm deed, and 300 AI credits).
 - **Earn Pro for Free**: Share your invite code — every **5 new friends** earns a **free 30-day Pro voucher** (repeatable).
 
 ---

@@ -4,6 +4,28 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.0.5] — 2026-12-24
+
+### 🇨🇳 中文更新说明
+
+- **🍖 真实 3D 零食袋抛投接食 & 3D 软陶小手摸头 + 实时亲密度成长 HUD**：点击投喂不再只是飘表情，而是真实弹出 3D 牛皮纸零食袋、按 6 种立体零食模型抛物线抛出，桌宠抬头追踪、稳稳接食并 3 口大咀嚼掉渣；摸头时出现真实 3D 软陶小手轻抚宠物头顶（同步压扁歪头、害羞腮红与弯眼微笑），并实时弹出 `❤️ +亲密度` 与 `Lv.1 → Lv.10` 升级庆贺进度条。
+- **💗 亲密度 Lv.1–Lv.10 逐级真特权解锁体系**：从 Lv.1 到 Lv.10 每升一级均解锁真实可用玩法与装扮——含激光逗宠、高阶钢琴名曲、泡泡纸/水晶八音盒打字音效、樱花/功德+1 敲键粒子特效、奶油甜品屋主题包与 Lv.10 传奇皇冠，养宠越久解锁福利越丰厚。
+- **🛍️ 会员与商场全新三栏布局 + 6 大高颜值微付费品类大上新**：
+  - 清晰划分为 **「会员订阅 | 杂货商场 | 我的订单」** 三栏；**Ultra 终身版（¥16.90）** 全面扩容至全 9 套氛围主题 + 全 8 款趣味解压打字音效 + 全 6 款敲键全屏粒子特效 + 全 33 首琴谱 + 12 克隆位 + 4 席大房子房契 + 300 次 AI 爪力；Plus 月卡（¥4.90）配 120 次云端 AI 与热门音效/特效体验；
+  - **杂货商场** 改版为单条一行清晰货架，每项均支持 **「👁 示例」** 试玩与一键购买：9 套氛围主题（¥1.99 起 / 全包 ¥12.90）、8 款 ¥0.99 趣味解压音效（麻将搓牌/捏泡泡纸/猫咪喵键/复古打字机/8-Bit 吃金币/佛磬等，全包 ¥3.90）、6 款敲键粒子特效（元宝雨/樱花/赛博代码/爱心/锦鲤/功德+1，全包 ¥3.90）、52 件衣帽橱窗 DIY（全包 ¥9.90）、33 首逐音核对琴谱（移除失真旧谱，新增巴赫/勃拉姆斯/蓝色多瑙河/天鹅湖/月光/小夜曲等经典名曲，支持 ¥0.99 单曲买断）以及 ¥0.99/¥1.99 可无限复购的桌宠罐头。
+- **🏠 「萌宠同居小屋」活化升级（2–4 人跨屏空间）**：正式更名为「萌宠同居小屋」，新增顶部用途定位条、每只室友宠物独立可点 **「😜 闹一闹」**（弹跳反应+俏皮对话）与 **「✉️ 写信 / 📨 让 TA 回信」** 双向传信，并新增 **「📅 小屋共同日程与提醒」**（喝水/自习/看剧/纪念日，一键触发全体室友宠蹦跳提醒）。
+- **🔒 同步码最多绑定 2 台常用设备保护 & 桌面端核心修复**：在「我的订单」上线同步码 2 设备绑定管理（支持查看/移除旧设备、近 30 天限换绑 2 次、一键重置码并立即作废旧设备令牌）；彻底修复 macOS 原生全屏关闭黑屏与返回黑边问题、优化桌面端支付收银台弹窗与 `/pay/go` 直达体验、升级右上角钴蓝流光 **「📌 纯净悬浮」** 旗舰主按钮，并用智能 **「上新了」** 提示替代原侧栏数字角标。
+
+### 🇺🇸 English Release Highlights
+
+- **Real 3D Treat-Bag Toss/Catch/Chew & 3D Soft-Clay Petting Hand + Live Bond HUD**: Feeding now spawns a 3D kraft snack pouch that arcs 6 distinct 3D food models to your gaze-tracking pet for a 3-bite chew with crumbs; petting lowers a sculpted 3D soft-clay hand that strokes your pet's head with synchronized head-squish, blush, and live `Lv.1–Lv.10` bond XP growth bar.
+- **Lv.1–Lv.10 Progressive Bond Feature Ladder**: Every level unlocks genuine functional rewards—laser toy, verified piano pieces, bubble-wrap & crystal music-box keystroke sounds, sakura & merit VFX, Cream Bakery theme, and Lv.10 legendary crown.
+- **3-Tab Shop Redesign & 6 Expanded Micro-Unlock Categories**: Clean **Memberships | Bazaar | My Orders** tabs with single-row Bazaar items (each with live **Preview** + **Buy**). Expanded to **9 Atmosphere Themes**, **8 Fun Keystroke Sound Packs**, **6 Keystroke Screen VFX Packs**, **52 DIY Wardrobe Items**, **33 Verified Piano Hall Songs** (with `¥0.99` single-song unlock), and repeatable pet treats; **Ultra (`¥16.90` Lifetime)** now unlocks all 9 themes, all 8 sound packs, all 6 VFX packs, all 33 songs, 4-seat dorm deed, and 300 AI credits.
+- **Interactive Co-Living Pet House (2–4 Friends)**: Renamed & revitalized with a clear purpose strip, clickable roommate **Poke (`闹一闹`)** animations, targeted two-way **Letters & Replies**, and a **Shared Roommate Schedule & Reminders** board.
+- **Max-2-Device Sync-Code Guard & macOS Fullscreen Fix**: Hard 2-device cap per sync code with device management, instant token revocation, and code rotation in My Orders; eliminated macOS native fullscreen close black-screen/border artifacts, upgraded the flagship cobalt-sapphire **Pin to Desktop** button, and replaced the numeric sidebar pill with a smart **New Drop (`上新了`)** badge.
+
+---
+
 ## [v2.0.3] — 2026-12-23
 
 ### 🇨🇳 中文更新说明
