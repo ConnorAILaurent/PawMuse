@@ -4,6 +4,33 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.1.0] — 2026-12-24
+
+### 🇨🇳 中文更新说明
+
+- **✨ 付费即巨大质变 · 史诗 3D 形态进化 / 3D 豪华工位舞台 / 桌面双宠同台**：
+  - 上线 **4 套史诗 3D 形态变身**（`机甲赛博觉醒形态` 全息目镜+脉冲光翼、`24K 鎏金圣宠形态` 悬浮皇冠+旋转星轨、`星月魔法师形态` 悬浮法杖+魔法阵、`京都樱花温泉形态` 浮世绘樱花轮+头顶小柑橘；单套 `¥3.90–¥5.90` / 4 套全包 `¥12.90`）；
+  - 上线 **3 套 3D 立体豪华工位舞台**（`赛博电竞双屏房`、`日落复古咖啡台`、`天文台旋转星球仪`；单套 `¥3.90` / 3 套全包 `¥8.90`）；
+  - 上线 **桌面双宠同台伴班**（召唤第 2 只活体副宠陪主宠同屏值班，`¥4.90`）与 **高阶 AI 六重人格包**（`¥2.90`），Ultra 终身版免费含樱花形态 + 日落咖啡台 + 六重人格，**每一项均支持 10 秒实时 3D 试用**。
+- **🛒 杂货商场清爽左对齐改版 + 真·购物车一键合并支付**：彻底清理居中杂乱卡片与冗余文案，顶部新增 `🛒 购物车` 常驻条与展开清单抽屉，支持把形态、舞台、主题、音效、特效、琴谱、罐头任意加购并 **一笔支付宝订单原子化合并结算**（后端自动跳过已拥有永久项并同步原子发权/退款回滚）。
+- **🐾 萌宠图鉴扩至 36 款网红品种 + 74 件全 3D 衣帽橱窗**：
+  - 新增 **7 款网红 3D/2D 活体萌宠**（马尔济斯·糯米球、西高地白梗·棉花糖、边境牧羊犬·卷王、藏狐·淡定哥、龙猫·灰团子、考拉·抱抱树、柯尔鸭·嘎嘎白），全图鉴达 **36 款**（24 款免费起步 + 12 款限定）；
+  - 衣帽橱窗由 52 件扩充至 **74 件**，并新增通用 3D 部件渲染引擎（天使翼、发光魔杖、宇航头盔、猫耳耳机、博士帽、全息目镜等全 74 件支持真实 3D 立体穿戴）。
+- **💗 V1–V10 长线硬核亲密度中心迁入「档案与亲密度」**：将成长曲线调整为更具含金量的 **V1 (0) → V10 (45,000 XP)** 长线陪伴梯度，增设每日免费互动 30 XP 防刷上限与 **6 条透明获取细则表**，整体置顶于「档案与亲密度」首屏双列清晰展示。
+- **🍗 2.38× 超大号 10 味 3D 食物 & 3/4 立体五指 3D 摸头小手**：投喂菜单扩充至 **10 款立体美食**（新增黄金脆皮鸡腿、三文鱼握寿司、草莓糖霜甜甜圈、抹茶舒芙蕾），模型放大至 `2.38×` 并前移至口鼻前方清晰咀嚼掉渣；彻底重塑 **3/4 立体视角 3D 软陶摸头小手**（暖针织袖口 + 金手链 + 清晰分离弯曲五指），精准轻抚宠物头顶。
+- **🧭 极简零副标题左侧栏 + 独立「邀请好友」页 + 右栏零越界**：全面移除左侧栏所有副标题小字与硬编码数量词，将「邀请好友」独立成栏并优化为精简排版，动态居中右栏底部 Dock 实现全屏零越界。
+
+### 🇺🇸 English Release Highlights
+
+- **Transformative 3D Upgrades (Epic Evolution Forms, 3D Luxury Desk Stages & Dual Desk Buddy)**: Added **4 animated 3D Evolution Forms** (Cyber Mecha Wings, 24K Royal Halo & Crown, Arcane Starlight Staff, Kyoto Sakura Wheel), **3 3D Desk Stages** (Dual-Monitor Esports Room, Sunset Café Bar, Brass Observatory), **Dual Desk Buddy** (2nd live pet on stage), and **6 Advanced AI Personas** — every item includes a **10-second live 3D trial**.
+- **Clean Left-Aligned Bazaar + Atomic Multi-Item Shopping Cart**: Rebuilt the Bazaar into a crisp left-aligned catalog with a sticky `🛒 Cart` bar, expandable drawer, and single-checkout **atomic multi-item Alipay settlement** (`/api/vibe-pay/cart/create` with server-side price validation & automatic deduplication of owned permanent perks).
+- **36 Live Pets & 74 Full-3D Wardrobe Items**: Added **7 viral species** (Maltese, Westie, Border Collie, Tibetan Fox, Chinchilla, Koala, Call Duck → **36 total**, 24 free forever) and expanded the wardrobe to **74 items** with full procedural 3D rendering across all 6 slots.
+- **Hardcore Long-Term `V1–V10` Bond Center Inside Pet Profile**: Rebalanced bond progression (`0 → 45,000 XP` with a transparent 6-rule earning guide and `30 XP/day` anti-cheese cap) and surfaced the entire `V1–V10` ladder prominently at the top of *Profile & Bond*.
+- **2.38× Giant 3D Foods (10 Dishes) & Sculpted 3/4 3D Petting Hand**: Expanded snacks to **10 detailed 3D dishes** (Crispy Drumstick, Salmon Sushi, Strawberry Donut, Matcha Soufflé, etc.) rendered at `2.38×` scale cleanly in front of your pet, plus a resculpted **3/4-angle 3D soft-clay petting hand** with knit cuff, bracelet, and 5 articulated fingers stroking the crown.
+- **Subtitle-Free Minimal Sidebar, Standalone Referral Hub & Zero-Overflow Stage**: Stripped all sidebar subtitles, moved *Invite Friends* to its own top-level navigation page, and dynamically centered the right-rail floating Dock with zero left-edge overflow.
+
+---
+
 ## [v2.0.5] — 2026-12-24
 
 ### 🇨🇳 中文更新说明

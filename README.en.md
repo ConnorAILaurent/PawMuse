@@ -23,7 +23,7 @@
 <p>
   <a href="https://github.com/ConnorAILaurent/PawMuse/stargazers"><img src="https://img.shields.io/github/stars/ConnorAILaurent/PawMuse?style=flat-square&color=fbbf24" alt="GitHub Stars" /></a>
   <a href="https://github.com/ConnorAILaurent/PawMuse/releases"><img src="https://img.shields.io/github/downloads/ConnorAILaurent/PawMuse/total?style=flat-square&color=10b981&label=Downloads" alt="Total Downloads" /></a>
-  <img src="https://img.shields.io/badge/Free_Starter-20_Pets_%2B_AI_Briefs_Forever-ec4899?style=flat-square" alt="Free Starter" />
+  <img src="https://img.shields.io/badge/Free_Starter-24_Pets_%2B_AI_Briefs_Forever-ec4899?style=flat-square" alt="Free Starter" />
   <img src="https://img.shields.io/badge/Privacy-0_Bytes_Keystroke_Text_Uploaded-16a34a?style=flat-square" alt="Local First" />
 </p>
 
@@ -32,7 +32,7 @@
 <img src="assets/preview-demo.gif" alt="PawMuse Live Interactive Preview" width="92%" />
 
 <p>
-  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-Official-Launch-16x9.mp4"><strong>Watch / Download Official 3-Minute Launch Film (1080p MP4)</strong></a>
+  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-Official-Launch-16x9.mp4"><strong>Watch / Download Official 3-Minute Launch Film (1080p MP4)</strong></a>
   &nbsp;·&nbsp;
   ⭐ Enjoying PawMuse? Give us a <strong>Star</strong> to support indie development!
 </p>
@@ -43,17 +43,17 @@
 
 ---
 
-## 📦 Download & Try Instantly (`v2.0.5`)
+## 📦 Download & Try Instantly (`v2.1.0`)
 
 Try it right in your browser with zero installation, or download the native Tauri v2 desktop app for macOS and Windows (sync up to 2 personal devices per account):
 
 | Platform | Direct Link | Size | Notes |
 | :--- | :--- | :---: | :--- |
-| 🌐 **Web App (Zero Install)** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant play in Chrome / Edge / Safari · 20 free 3D/2D pets |
-| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-macOS-arm64.dmg)** | `23.7 MB` | Apple Silicon (M1–M4, macOS 12+) · persistent pet, Menu Bar switcher & clean fullscreen close |
-| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) · persistent pet + System Tray quick switcher |
-| 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps full feature walkthrough (Chinese VO & subs) |
-| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/SHA256SUMS.txt)** | `340 B` | Official SHA-256 hashes for all release binaries |
+| 🌐 **Web App (Zero Install)** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant play in Chrome / Edge / Safari · 24 free 3D/2D pets |
+| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-macOS-arm64.dmg)** | `23.7 MB` | Apple Silicon (M1–M4, macOS 12+) · persistent pet, Menu Bar switcher & clean fullscreen close |
+| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) · persistent pet + System Tray quick switcher |
+| 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps full feature walkthrough (Chinese VO & subs) |
+| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/SHA256SUMS.txt)** | `340 B` | Official SHA-256 hashes for all release binaries |
 
 > **First-Launch & Persistent Desktop Tip**:
 > - **macOS**: If macOS displays a security prompt on first launch, go to *System Settings → Privacy & Security → Open Anyway*, or run `xattr -cr /Applications/PawMuse.app`.
@@ -78,7 +78,7 @@ PawMuse goes far beyond a static desktop sticker — combining **AI information 
 | **01 · AI Frontier Brief** | Stay ahead every morning without doomscrolling | 🐕 **Courier Shiba Daily AI Brief** · ⚡ **15-Minute Micro-Action Breakdown** · 📄 **0-Credit Vector PDF Export** |
 | **02 · Focus & Flow** | Make deep work tactile and rhythmic | 🎹 **Real Yamaha C5 Four-Hand Piano Duet** · ⏱ **Focus Pact & Pomodoro** · 🔔 **4 Honest Desktop Rhythm Reminders** · ✨ **AI Rewrite / Polish** |
 | **03 · Desk Stress-Relief** | Recharge in 60 seconds during breaks | 🎋 **3-Stage Physical Fortune Tube Ritual** · 🪵 **Cyber Woodfish (`+1 Merit`)** · 🧶 **7 Physics Toys (Laser Chase) & 20s Bug-Zapper** · 🕶️ **0.15s Boss-Key & Mini Sketchpad** |
-| **04 · Emotional Bond** | True life-like presence on your desk | 🐾 **29 Live 3D Clay & 2D Hand-Drawn Pets** · 📸 **Local-First Real Pet Photo → 3D Clone (0 Bytes Default)** · 🎩 **31-Piece DIY Wardrobe** · 🎬 **Watch-Show Mode, 5-Combo Petting & 6-Flavor Snacks** |
+| **04 · Emotional Bond** | True life-like presence on your desk | 🐾 **36 Live 3D Clay & 2D Hand-Drawn Pets** · 📸 **Local-First Real Pet Photo → 3D Clone (0 Bytes Default)** · 🎩 **74-Piece Full-3D DIY Wardrobe** · 🍗 **2.38× 10-Dish 3D Food Feeding & 3/4 Sculpted 3D Petting Hand (`V1–V10` Long-Term Bond Center)** |
 | **05 · Social Connection** | Stay close to partners & roommates across devices | 🏠 **2-Seat / 4-Seat Shared Cloud Dorm** · ☁️ **Cloudflare Workers + D1 Live Sync** · 📒 **4-Pet Activities & Shared Diary** · 💌 **Pocket Wax-Sealed Secret Letters** |
 | **06 · Daily Reflection** | Warm nightly closure with zero privacy fear | 🌙 **23:00 Daily / Weekly / Monthly Recap Cards** · 🔒 **Local Memory (0 Bytes Text Uploaded)** · 🔮 **Daily Horoscope & Zodiac** · 🎂 **Birthday Wishes** |
 
@@ -132,18 +132,19 @@ PawMuse goes far beyond a static desktop sticker — combining **AI information 
 
 ## 💎 Fair, Indie-Friendly Pricing (Free Forever Starter)
 
-- **Free Forever (`¥0`)**: Zero-install Web app · 20 classic 3D/2D pets · 6 verified piano tracks · Lv.1–Lv.10 free bond progression unlocks · Daily AI Morning Brief PDF · Nightly summary · Unlimited BYOK.
-- **3-Tab Shop & Bazaar Micro-Unlocks** (synced across up to 2 personal devices):
-  - **Bazaar from `¥0.99`**: 9 Atmosphere Themes (`¥12.90` all), 8 Fun Keystroke Sound Packs (`¥3.90` all), 6 Keystroke VFX Packs (`¥3.90` all), 52 DIY Wardrobe Items (`¥9.90` all), 33 Piano Hall songs (`¥0.99` single-song unlock), and repeatable pet treats.
-  - **Plus `¥4.90/30d`** (120 AI credits + all 9 themes + featured sound/VFX) · **Pro `¥7.90`** · **`¥16.90` Ultra Lifetime Cap** (one-time, never renews — unlocks all 29 pets, 33 songs, 9 themes, 8 sound packs, 6 VFX packs, 12 clone slots, 4-seat dorm deed, and 300 AI credits).
+- **Free Forever (`¥0`)**: Zero-install Web app · 24 classic 3D/2D pets · 6 verified piano tracks · V1–V10 free long-term bond progression unlocks · Daily AI Morning Brief PDF · Nightly summary · Unlimited BYOK.
+- **Left-Aligned Bazaar & Multi-Item Shopping Cart** (synced across up to 2 personal devices):
+  - **Transformative Upgrades & Bazaar from `¥0.99`**: 4 Epic 3D Evolution Forms (`¥12.90` bundle), 3 3D Luxury Desk Stages (`¥8.90` bundle), Dual Desk Buddy (`¥4.90`), 9 Atmosphere Themes (`¥12.90` all), 8 Fun Keystroke Sound Packs (`¥3.90` all), 6 Keystroke VFX Packs (`¥3.90` all), 74 Full-3D Wardrobe Items (`¥9.90` all), 33 Piano Hall songs (`¥0.99` each), and repeatable treats — all with **10-second live 3D trial & single-checkout shopping cart**.
+  - **Plus `¥4.90/30d`** (120 AI credits + all 36 pets + 9 themes + featured sound/VFX) · **Pro `¥7.90`** · **`¥16.90` Ultra Lifetime Cap** (one-time, never renews — unlocks all 36 pets, 33 songs, 9 themes, 8 sound packs, 6 VFX packs, Sakura Form + Sunset Café Stage + 6 AI Personas, 12 clone slots, 4-seat dorm deed, and 300 AI credits).
 - **Earn Pro for Free**: Share your invite code — every **5 new friends** earns a **free 30-day Pro voucher** (repeatable).
 
 ---
 
 ## 🗺️ Roadmap & Feature Wishes
 
-- [x] 29 Live 3D/2D pets with real-time eye tracking & paw physics
-- [x] Real Yamaha C5 four-hand piano duet + 16-track repertoire
+- [x] 36 Live 3D/2D pets with real-time eye tracking & paw physics + 74 full-3D wardrobe items
+- [x] Real Yamaha C5 four-hand piano duet + 33 verified tracks
+- [x] Epic 3D Evolution Forms, 3D Desk Stages, Dual Desk Buddy & Atomic Shopping Cart
 - [x] Daily AI Morning Brief PDF + 23:00 Local Evening Recap + Horoscope
 - [x] 4-Seat Shared Cloud Dorm + Pocket Wax-Sealed Letters
 - [x] Native macOS (`arm64`) & Windows (`x64`) desktop apps with in-app update checker

@@ -32,7 +32,7 @@
 <img src="assets/preview-demo.gif" alt="PawMuse 爪语实机高光动图预览" width="92%" />
 
 <p>
-  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-Official-Launch-16x9.mp4"><strong>观看 / 下载 3 分钟官方有声全功能宣传片（1080p MP4）</strong></a>
+  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-Official-Launch-16x9.mp4"><strong>观看 / 下载 3 分钟官方有声全功能宣传片（1080p MP4）</strong></a>
   &nbsp;·&nbsp;
   ✨ 如果你也喜欢这只陪你码字的 3D 小柴犬，欢迎点亮右上角 <strong>⭐ Star</strong> 支持！
 </p>
@@ -41,17 +41,17 @@
 
 ---
 
-## 📦 立即下载与体验（v2.0.5）
+## 📦 立即下载与体验（v2.1.0）
 
 无需折腾复杂配置，支持**网页免装直玩**与 **macOS / Windows 原生桌面端**（跨端账号权益同步，单账号安全限绑 2 台常用设备）：
 
 | 平台 | 推荐安装包 / 入口 | 大小 | 适用环境与说明 |
 | :--- | :--- | :---: | :--- |
-| 🌐 **Web 网页版** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | 浏览器打开即玩，免安装免费领养 20 款经典 3D/2D 宠物 |
-| 🍎 **macOS 桌面端** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-macOS-arm64.dmg)** | `23.7 MB` | Apple Silicon（M1–M4，macOS 12+）常驻桌面挂件 + 顶栏「爪语」快捷切换 + 全屏零黑边 |
-| 🪟 **Windows 桌面端** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) 常驻桌面挂件 + 系统托盘一键切换 |
-| 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps / 三角色中文人声与字幕全功能演示 |
-| 🔐 **完整性校验** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/SHA256SUMS.txt)** | `340 B` | 全部 Release 资产的官方 SHA-256 校验值 |
+| 🌐 **Web 网页版** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | 浏览器打开即玩，免安装免费领养 24 款经典 3D/2D 宠物 |
+| 🍎 **macOS 桌面端** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-macOS-arm64.dmg)** | `23.7 MB` | Apple Silicon（M1–M4，macOS 12+）常驻桌面挂件 + 顶栏「爪语」快捷切换 + 全屏零黑边 |
+| 🪟 **Windows 桌面端** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) 常驻桌面挂件 + 系统托盘一键切换 |
+| 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps / 三角色中文人声与字幕全功能演示 |
+| 🔐 **完整性校验** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/SHA256SUMS.txt)** | `340 B` | 全部 Release 资产的官方 SHA-256 校验值 |
 
 > **💡 首次安装与常驻提示**：
 > - **macOS** 首次打开如遇系统安全提醒，请前往「系统设置 → 隐私与安全性」点「仍要打开」（如经微信等渠道下载遇网络隔离提醒，在终端执行 `xattr -cr /Applications/PawMuse.app` 即可）；
@@ -76,7 +76,7 @@ PawMuse 不是一只只会发呆的静态贴图挂件，而是覆盖**「信息�
 | **01 · 前沿信息** | 每天睁眼信息过载、没空追 AI 热点 | 🐕 **邮差汪每日 AI 前沿晨报** · ⚡ **15 分钟微行动拆解** · 📄 **0 爪力导出真实中文矢量 PDF** |
 | **02 · 工作效率** | 码字枯燥、容易走神、忘记喝水护眼 | 🎹 **Yamaha C5 采样打字四手联弹** · ⏱ **「一起写完」专注契约与番茄钟** · 🔔 **4 套诚实桌面节律提醒** · ✨ **AI 改写与润色** |
 | **03 · 趣味解压** | 午休纠结吃啥、改 Bug 心态崩、想偷闲 | 🎋 **背后掏签筒展开决策灵签** · 🪵 **赛博木鱼（敲键 `+1 功德`）** · 🧶 **7 款物理逗宠玩具 / 👾 20s 灭 Bug 街机** · 🕶️ **0.15s 老板键秒藏 / 摸鱼画板** |
-| **04 · 情感陪伴** | 传统桌宠千篇一律、没有真实生命感 | 🐾 **29 款 3D 软陶 / 2D 手绘活体追眼** · 📸 **实宠照默认纯端侧 0.1s 克隆 3D** · 🎩 **52 件橱窗 DIY 穿搭** · 🍖 **真实 3D 零食袋抛投咀嚼 & 3D 摸头小手（Lv.1–Lv.10 逐级解锁特权）** |
+| **04 · 情感陪伴** | 传统桌宠千篇一律、没有真实生命感 | 🐾 **36 款 3D 软陶 / 2D 手绘活体追眼** · 📸 **实宠照默认纯端侧 0.1s 克隆 3D** · 🎩 **74 件全 3D 衣帽橱窗 DIY** · 🍗 **2.38× 大号 10 味 3D 美食抛投咀嚼 & 3D 立体五指摸头小手（V1–V10 长线硬核养成）** |
 | **05 · 社交连接** | 异地对象、室友、考研搭子各忙各的 | 🏠 **2–4 人「萌宠同居小屋」** · 😜 **点室友宠「闹一闹」互动** · 📅 **小屋共同日程与同步蹦跳提醒** · 💌 **托宠物兜里双向写信与回信** |
 | **06 · 每日总结** | 忙完一天没成就感、又担心监控隐私 | 🌙 **23:00 定时递送日 / 周 / 月暖心总结卡** · 🔒 **本地近况记忆（正文 0 字节上云）** · 🔮 **每日星座生肖运势** · 🎂 **生日专属祝福** |
 
@@ -147,19 +147,20 @@ PawMuse 不是一只只会发呆的静态贴图挂件，而是覆盖**「信息�
 
 ## 💎 透明轻解锁体系（先免费用，绝无订阅套路）
 
-- **¥0 永久免费起步**：网页免装即玩 · **20 款经典 3D/2D 宠** · **6 首免费逐音钢琴曲** · 每日 AI 晨报真实中文 PDF · Lv.1–Lv.10 亲密度逐级免费解锁高阶玩法 · 晚间暖心总结 · 自带 Key 零限制。
-- **会员与杂货商场透明轻解锁**（跨端 Web / Mac / Windows 同步，支持最多绑定 2 台本人常用设备）：
-  - **杂货商场单项 `¥0.99` 起**：8 款趣味解压打字音效（麻将/泡泡纸/猫咪喵键/8-Bit 等，全包 `¥3.90`）、6 款敲键全屏粒子特效（全包 `¥3.90`）、9 套氛围主题（全包 `¥12.90`）、52 件衣帽橱窗（全包 `¥9.90`）、33 首琴谱单曲 `¥0.99` 永久买断、可复购桌宠美味罐头（`¥0.99`/`¥1.99`）与爪力加油包；
-  - **Plus 月卡 `¥4.90/30天`**：120 次云端真 AI + 全 29 宠 + 33 首琴谱 + 全 9 主题 + 爆款音效/特效体验；
-  - **Pro 买断 `¥7.90`** / **Ultra 终身封顶 `¥16.90`**：一次买断永不续费，Ultra 一步解锁全 29 宠 + 33 首琴谱 + 全 9 主题 + 全 8 音效 + 全 6 特效 + 12 克隆位 + 4 席大房子房契 + 300 次不过期 AI 爪力！
+- **¥0 永久免费起步**：网页免装即玩 · **24 款经典 3D/2D 宠** · **6 首免费逐音钢琴曲** · 每日 AI 晨报真实中文 PDF · V1–V10 长线亲密度逐级免费解锁高阶玩法 · 晚间暖心总结 · 自带 Key 零限制。
+- **会员与清爽左对齐杂货商场（支持 🛒 购物车一键合并支付）**（跨端 Web / Mac / Windows 同步，支持最多绑定 2 台本人常用设备）：
+  - **重磅质变拓展 & 杂货商场 `¥0.99` 起**：4 套史诗 3D 形态变身（机甲悬浮光翼/24K 鎏金/魔法阵权杖/樱花温泉，全包 `¥12.90`）、3 套 3D 豪华工位舞台（电竞双屏房/日落咖啡台/天文台星球仪，全包 `¥8.90`）、桌面双宠同台伴班（`¥4.90`）、8 款趣味解压打字音效（全包 `¥3.90`）、6 款敲键粒子特效（全包 `¥3.90`）、9 套氛围主题（全包 `¥12.90`）、74 件衣帽橱窗（全包 `¥9.90`）、33 首琴谱单曲 `¥0.99` 永久买断与美味罐头；**全部支持 10 秒实时试用与多件加购合并结账**；
+  - **Plus 月卡 `¥4.90/30天`**：120 次云端真 AI + 全 36 宠 + 33 首琴谱 + 全 9 主题 + 爆款音效/特效体验；
+  - **Pro 买断 `¥7.90`** / **Ultra 终身封顶 `¥16.90`**：一次买断永不续费，Ultra 一步解锁全 36 宠 + 33 首琴谱 + 全 9 主题 + 全 8 音效 + 全 6 特效 + 樱花形态 + 日落咖啡台 + 高阶 AI 六重人格 + 12 克隆位 + 4 席大房子房契 + 300 次不过期 AI 爪力！
 - **🎁 零成本白嫖月卡**：分享你的专属邀请码，每成功邀请 **5 位新好友**即可免费领取 **30 天 Pro 会员兑换券**（可循环兑换）。也支持 `¥0.10` 起自愿小额打赏支持独立开发。
 
 ---
 
 ## 🗺️ Roadmap & 社区许愿
 
-- [x] 29 款 3D 软陶 & 2D 手绘活体桌宠与实时眼神/四肢同步
-- [x] Yamaha C5 真实采样四手联弹 + 16 曲大师曲库
+- [x] 36 款 3D 软陶 & 2D 手绘活体桌宠与实时眼神/四肢同步 + 74 件全 3D 衣帽橱窗
+- [x] Yamaha C5 真实采样四手联弹 + 33 曲逐音核对大师曲库
+- [x] 史诗 3D 形态变身 / 3D 豪华工位舞台 / 桌面双宠同台 + 购物车一键合并支付
 - [x] AI 前沿晨报矢量中文 PDF + 晚间 23:00 本地隐私复盘卡 + 每日星运
 - [x] 4 席合租大房子跨端同步 + 兜里红心火漆传信
 - [x] macOS (`arm64 .dmg`) & Windows (`x64 .exe`) 桌面客户端与应用内检查更新

@@ -29,7 +29,7 @@
    - If Windows Defender SmartScreen pops up, click **More info** → **Run anyway**.
 3. Complete the NSIS installer wizard and launch PawMuse. Minimizing or closing the Studio window pins your pet on the desktop, and the Windows System Tray icon gives instant access to modes and settings.
 
-> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.5/SHA256SUMS.txt)**:
+> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/SHA256SUMS.txt)**:
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
 > - Windows (PowerShell): `Get-FileHash PawMuse-Windows-x64-setup.exe -Algorithm SHA256`
 
@@ -52,15 +52,16 @@
 
 ### 03 · Stress-Relief & Fun Suite
 - **Physical Fortune Tube (`🎋签`)**: Click the fortune icon on the pet dock to watch your pet pull a vermilion fortune tube from behind its back, shake out a stick, and unfold a readable slip.
-- **5-Combo Petting & 6-Flavor Snacks**: Click `🤚摸` 5 times rapidly for a heart-burst belly roll; click `🍖喂` to open the 6-flavor snack tray.
+- **3D Soft-Clay Petting Hand & 10 Giant 3D Dishes**: Click `🤚摸` to pet your companion with a sculpted 3/4-angle 3D hand (5 combos trigger a happy belly roll); click `🍖喂` to open the 10-dish tray and toss 2.38× 3D Crispy Drumsticks, Salmon Sushi, Strawberry Donuts, Matcha Soufflé, and more.
 - **Cyber Woodfish**: Open **「⋯ 玩法」 (More Play)** → **「🪵 音律 / 木鱼」** — every keystroke pops floating `+1 Merit` / `Bug-Begone` bubbles.
 - **7 Physics Toys**: Click `🧶` to select the Red Laser Dot, yarn ball, or wand and watch your 3D pet actively track and bat at your cursor.
 - **20s Bug-Zapper & 0.15s Boss-Key**: In **「⋯ 玩法」**, launch **「灭Bug」** to smash lit-red keycaps in a 20-second arcade rush, or tap **「老板键」** for a `0.15s` instant stealth disguise.
 
-### 04 · 29 Live Pets, 0.1s Photo-to-3D Clone & 31-Piece Wardrobe
-- Toggle **「🧊 3D」** and **「2D」** in the top bar; 20 classic pets are free forever.
-- **Real Pet Photo → 3D Clone**: Open **「真宠克隆」**, upload a photo of your real cat or dog, and PawMuse extracts fur tones and ear shape **strictly on-device via Canvas by default (`0 bytes` uploaded)** to summon your custom 3D mini-me (optional cloud 384px refinement is strictly opt-in).
-- **31-Piece DIY Wardrobe**: Open **「宠物橱窗」** to mix hats, glasses, scarves, bows, and aura effects (unlockable via bond levels or optional perks).
+### 04 · 36 Live Pets, 0.1s Photo-to-3D Clone, 74-Piece 3D Wardrobe & V1–V10 Bond Center
+- Toggle **「🧊 3D」** and **「2D」** in the top bar; 24 classic & viral pets are free forever (36 total, including Maltese, Westie, Border Collie, Tibetan Fox, Chinchilla, Koala, and Call Duck).
+- **Real Pet Photo → 3D Clone**: Open **「真宠 3D 克隆」**, upload a photo of your real cat or dog, and PawMuse extracts fur tones and ear shape **strictly on-device via Canvas by default (`0 bytes` uploaded)** to summon your custom 3D mini-me (optional cloud 384px refinement is strictly opt-in).
+- **74-Piece Full-3D Wardrobe & V1–V10 Bond Center**: Open **「衣帽橱窗」** to mix 74 3D-rendered accessories across 6 slots, and open **「档案与亲密度」** to view the full `V1–V10` progression ladder (`0–45,000 XP`) and 6 transparent earning rules right at the top.
+- **Epic 3D Forms, Luxury Stages & Shopping Cart**: Try Cyber Mecha Wings, 24K Royal Halo, Esports Room, and Dual Desk Buddy for 10 seconds live inside the left-aligned Bazaar, and add multiple items to your cart for one-click combined checkout.
 - **Watch-Show Mode**: Switch scene mode to **「🎬 陪看剧」** — your pet lies down cozily and gazes toward the side of your screen where your video is playing.
 
 ### 05 · 2-Seat / 4-Seat Shared Cloud Dorm & Pocket Letters
