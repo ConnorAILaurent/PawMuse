@@ -29,7 +29,7 @@
    - If Windows Defender SmartScreen pops up, click **More info** → **Run anyway**.
 3. Complete the NSIS installer wizard and launch PawMuse. Minimizing or closing the Studio window pins your pet on the desktop, and the Windows System Tray icon gives instant access to modes and settings.
 
-> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.3/SHA256SUMS.txt)**:
+> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.4/SHA256SUMS.txt)**:
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
 > - Windows (PowerShell): `Get-FileHash PawMuse-Windows-x64-setup.exe -Algorithm SHA256`
 
@@ -78,7 +78,7 @@
 ## 3. Bring Your Own Key (BYOK) & Updating
 
 - **BYOK**: Enter your own OpenAI-compatible or Gemini API key inside **「AI 工坊与模型」** to run AI actions directly without spending cloud credits.
-- **In-App Updates**: Open **「设置 → 桌面端与版本 → 检查更新」 (Settings → Desktop & Version → Check Updates)** to compare versions and jump straight to the matching OS installer. Installing over an existing version preserves your local memories, bond levels, and unlocked perks.
+- **Auto / Manual Update Modes & Seamless Upgrade**: Inside **「设置 → 桌面端与版本」** or **「版本查看与检查更新」**, choose between **⚡ Auto Update** (automatically downloads official installers when online, verifies exact 64-hex SHA-256 integrity, and launches the installer) and **🖐️ Manual Update** (notifies you and waits for your click). Older installations also receive cloud update alerts automatically upon launch/reconnect, and installing over an existing version preserves all local memories, bond levels, and unlocked perks.
 
 ---
 

@@ -4,6 +4,29 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.1.4] — 2026-12-24
+
+### 🇨🇳 中文更新说明
+
+- **⚡ 用户自由选择「自动更新 / 手动更新」双模式引擎**：
+  - 在 **「设置 → 桌面端与版本」** 与 **「版本查看与检查更新」** 卡片中新增清晰的分段偏好开关，默认开启 **「⚡ 自动更新」**，也可一键切为 **「🖐️ 手动更新」**（仅提示新版，完全由你决定何时下载）。
+  - **联网自动检测 + 64 位 SHA-256 强制校验**：在自动更新模式下，应用启动、断网重连及每 30 分钟联网检测到新版时，桌面端原生 Rust 更新引擎会自动从官方白名单源下载安装包，**严格比对 64 位 SHA-256 校验码**（校验不通过立即自动删除文件绝不运行），验证无误后自动拉起安装器；Web 端则温和倒计时刷新加载最新版本。
+- **📢 云端全员旧版本更新提醒通道**：
+  - 历史旧版本用户在打开应用或联网恢复时，将自动收到新版更新提示卡片与系统桌面通知（严格遵守 0 隐私采集底线，无需填写手机号或邮箱），点击一键即可直达新版安装包。
+  - 覆盖安装全程自动保留本地宠物记忆护照、亲密度阶梯与全部已购权益。
+- **🍳 完整保留 v2.1.3 全部互动剧场**：全 12 味厨师宠现场制作/端盘/亲口喝光吃光剧场（含现萃冰美式与深夜暖胃拉面）、底部双排对称操作坞与贴头顶冒泡气泡持续稳定优化。
+
+### 🇺🇸 English Release Highlights
+
+- **User-Selectable Auto Update / Manual Update Engine**:
+  - Added a clean segmented preference toggle (`⚡ Auto Update` / `🖐️ Manual Update`) inside both *Settings → Desktop & Version* and *Version & Updates*.
+  - **Network-Aware Auto-Updater with Mandatory SHA-256 Verification**: In Auto Update mode, whenever online (on launch, reconnect, or 30-minute checks), the native Tauri/Rust updater automatically downloads the official installer from an allowlisted origin, verifies the exact 64-hex SHA-256 digest before launching (deleting the file immediately on any mismatch), and gently reloads the Web edition when a newer build ships.
+- **Cloud Update Notice Delivery for Previous Versions**:
+  - Users running older installations automatically receive a clean floating update notice card and optional OS notification upon launch or reconnection — with zero email/phone collection — and upgrading in place preserves all memories, bond progress, and unlocked perks.
+- **Full v2.1.3 Culinary Theater Preserved**: Includes all 12 live 3D/2D Chef Pet dishes (Iced Americano, Late-Night Ramen, etc.), unified 2-row bottom dock, and head-hugging comic speech bubbles.
+
+---
+
 ## [v2.1.3] — 2026-12-24
 
 ### 🇨🇳 中文更新说明

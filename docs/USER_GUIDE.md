@@ -29,7 +29,7 @@
    - 若出现 Windows Defender SmartScreen 保护提示，点击左侧 **「更多信息」** → **「仍要运行」**。
 3. 按安装向导完成安装后启动；点击最小化/关闭会自动缩回桌面右下角常驻，右下角系统托盘图标可一键切回工作台或切换伴奏模式。
 
-> **校验下载文件安全性（可选）**：你可以在 **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.3/SHA256SUMS.txt)** 核对安装包哈希：
+> **校验下载文件安全性（可选）**：你可以在 **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.4/SHA256SUMS.txt)** 核对安装包哈希：
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
 > - Windows (PowerShell): `Get-FileHash PawMuse-Windows-x64-setup.exe -Algorithm SHA256`
 
@@ -78,7 +78,7 @@
 ## 3. 自带 API Key（BYOK）与版本更新
 
 - **自带 API Key**：在 **「AI 工坊与模型」** 中可填写你自己的 OpenAI 兼容接口或 Gemini API Key，本地保存直连，免消耗云端爪力。
-- **检查更新与数据保留**：点击左侧 **「设置 → 桌面端与版本 → 检查更新」** 即可自动比对最新版本；下载新版覆盖安装时，你的宠物记忆、亲密度与已购权益会自动完整保留。
+- **自动更新 / 手动更新自由切换与数据保留**：可在 **「设置 → 桌面端与版本」** 或 **「版本查看与检查更新」** 中自由选择 **「⚡ 自动更新」**（联网发现新版自动从官方源下载、完成 64 位 SHA-256 完整性核验后拉起安装器）或 **「🖐️ 手动更新」**（仅提醒，按需自行点击更新）。旧版本联网时亦会收到新版升级提醒卡片；下载新版覆盖安装时，你的宠物记忆、亲密度与已购权益会自动完整保留。
 - **邀 5 友免费领月卡**：在账户/福利区复制你的专属邀请码，每成功邀请 5 位新好友注册验证即可获赠 30 天 Pro 会员兑换券。
 
 ---
