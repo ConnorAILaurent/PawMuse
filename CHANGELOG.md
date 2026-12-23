@@ -12,7 +12,7 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 - **🔒 实宠克隆默认纯端侧（`0 字节` 照片上传）**：实宠照片转 3D 默认采用浏览器/桌面端本地 Canvas 特征提取（原始照片完全不离开本机）；仅当用户显式开启「云端 AI 精识」时，才会发送 `<=384px` 缩略图作无状态识别且不落盘。
 - **🎁 1vN 邀友换月卡升级 & 840×500 裂变海报卡**：支持一键导出带个人专属邀请码（`MUSE-XXXX`）的高清 PNG 邀友卡，每日战报卡亦支持自动嵌入邀请码与累计陪伴天数；后端采用 D1 单事务原子化绑定与月卡券核销。
 - **📈 跨日亲密度里程碑与桌面内核加固**：主宠卡新增可视化下一级装扮解锁进度条；修复灭 Bug 街机计分条遮挡与点击拦截、赛博木鱼提示气泡被覆盖问题，并全面优化 macOS/Windows 全局键鼠权限检测、多屏悬浮窗定位与拖拽体验。
-- **🔄 三端版本完全统一**：Web、macOS Apple Silicon (`.dmg`) 与 Windows x64 (`.exe`) 全部同步至 `v2.0.2`。
+- **🔄 三端版本完全统一 & macOS 深层封签修复（2026-12-23 补丁）**：Web、macOS Apple Silicon (`.dmg`) 与 Windows x64 (`.exe`) 全部同步至 `v2.0.2`；修复 macOS `.app` 未做整包深层封签（缺少 `_CodeSignature/CodeResources` 与 `Info.plist` 绑定）导致 M 芯片 Mac 误判「已损坏」的问题，镜像内新增《首次打开必看.txt》且官网新增一键放行安装指引弹窗。
 
 ### 🇺🇸 English Release Highlights
 

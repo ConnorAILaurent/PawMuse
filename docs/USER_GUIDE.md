@@ -11,15 +11,15 @@
 2. 在首页体验 3D 小柴犬实时眼神追随，点击 **「立刻免费领养」** 即可直接进入工作台。
 
 ### 方式二：macOS 原生桌面客户端（Apple Silicon M1–M4）
-1. 前往 **[GitHub Releases](https://github.com/ConnorAILaurent/PawMuse/releases/latest)** 下载 `PawMuse-macOS-arm64.dmg`。
-2. 双击打开 `.dmg`，将 `PawMuse.app` 拖入 `Applications（应用程序）` 文件夹。
-3. **首次打开放行说明**（因独立开发版本暂未购买 Apple 开发者公证）：
-   - 如系统弹出「无法验证开发者」：打开 **系统设置 → 隐私与安全性**，滑到底部点击 **「仍要打开」**；
-   - 如提示「应用已损坏，无法打开」：打开终端执行以下命令解除下载隔离标记后即可正常启动：
+1. 前往 **[GitHub Releases](https://github.com/ConnorAILaurent/PawMuse/releases/latest)** 或官网下载 `PawMuse-macOS-arm64.dmg`（已完成完整整包深层封签 `codesign --verify --deep --strict` 校验，镜像内自带《首次打开必看.txt》）。
+2. 双击打开 `.dmg`，将 `PawMuse.app` 拖入右侧 `Applications（应用程序）` 文件夹。
+3. **首次打开放行说明**（因独立参赛版本暂未购买 Apple ¥688/年 官方公证）：
+   - **常规 2 步免命令行放行**：首次双击若弹出「无法验证开发者」，先点「完成 / 取消」→ 打开 **系统设置 → 隐私与安全性** → 滑到底部点击 **「仍要打开」** 即可永久放行；
+   - **微信/部分浏览器下载偶发提示「已损坏」兜底**：并非文件损坏，而是网络下载隔离标导致；按 `Cmd + 空格` 搜「终端」打开，复制粘贴下面一行回车即可秒解：
      ```bash
      xattr -cr /Applications/PawMuse.app
      ```
-4. **开启全局键鼠联动**：桌面端浮窗在全系统其他软件打字时同步动作，按系统引导在 **系统设置 → 隐私与安全性 → 辅助功能 / 输入监控** 中勾选 `PawMuse` 即可（仅监听按键节奏与计数，绝不读取正文）。
+4. **开启全局键鼠联动（让桌宠在微信/Word/浏览器打字时同步动起来）**：打开应用后按界面引导，前往 **系统设置 → 隐私与安全性 → 辅助功能** 与 **输入监控** 中勾选 `PawMuse` 即可（仅监听按键节奏与计数，打字正文 0 字节上云，应用内随时可一键暂停监听）。
 
 ### 方式三：Windows 原生桌面客户端（Windows 10 / 11 x64）
 1. 前往 **[GitHub Releases](https://github.com/ConnorAILaurent/PawMuse/releases/latest)** 下载 `PawMuse-Windows-x64-setup.exe`。
