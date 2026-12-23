@@ -19,15 +19,17 @@
      ```bash
      xattr -cr /Applications/PawMuse.app
      ```
-4. **开启全局键鼠联动（让桌宠在微信/Word/浏览器打字时同步动起来）**：打开应用后按界面引导，前往 **系统设置 → 隐私与安全性 → 辅助功能** 与 **输入监控** 中勾选 `PawMuse` 即可（仅监听按键节奏与计数，打字正文 0 字节上云，应用内随时可一键暂停监听）。
+4. **开启全局键鼠联动与常驻桌面**：
+   - 打开应用后按引导在 **系统设置 → 隐私与安全性 → 辅助功能 / 输入监控** 勾选 `PawMuse`，即可在微信/Word/浏览器打字时实时弹琴追眼（正文 0 字节采集与上传）。
+   - 点击窗口 **最小化 (`-`)**、**关闭 (`×`)** 或右上角 **「📌 挂到桌面」**，工作台会收起且伴宠自动常驻桌面右下角（跨所有 macOS 桌面空间置顶）；随时可通过 **屏幕顶部菜单栏「爪语」**（紧邻输入法切换区）一键切换四手联弹 / 赛博木鱼 / 安静模式、重新打开工作台或退出。
 
 ### 方式三：Windows 原生桌面客户端（Windows 10 / 11 x64）
 1. 前往 **[GitHub Releases](https://github.com/ConnorAILaurent/PawMuse/releases/latest)** 下载 `PawMuse-Windows-x64-setup.exe`。
-2. **首次安装放行说明**（因未购商业代码签名）：
-   - 若出现 Windows Defender SmartScreen 蓝屏提示，请点击左侧 **「更多信息」** → 点击 **「仍要运行」**。
-3. 按安装向导完成安装，桌面启动即可使用。
+2. **首次安装提示**：
+   - 若出现 Windows Defender SmartScreen 保护提示，点击左侧 **「更多信息」** → **「仍要运行」**。
+3. 按安装向导完成安装后启动；点击最小化/关闭会自动缩回桌面右下角常驻，右下角系统托盘图标可一键切回工作台或切换伴奏模式。
 
-> **校验下载文件安全性（可选）**：你可以在 **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/SHA256SUMS.txt)** 核对安装包哈希：
+> **校验下载文件安全性（可选）**：你可以在 **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.3/SHA256SUMS.txt)** 核对安装包哈希：
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
 > - Windows (PowerShell): `Get-FileHash PawMuse-Windows-x64-setup.exe -Algorithm SHA256`
 

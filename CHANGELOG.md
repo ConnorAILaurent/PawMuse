@@ -4,6 +4,24 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.0.3] — 2026-12-23
+
+### 🇨🇳 中文更新说明
+
+- **📌 真正独立的桌面常驻体验（最小化/关闭绝不消失 + 跨桌面置顶）**：点击工作台窗口**最小化 (`-`)** 或 **关闭 (`×`)** 不再把宠物藏进程序坞/任务栏或退出，而是自动收敛为屏幕右下角透明无边框常驻挂件，且支持 **跨所有 macOS 桌面空间 / Windows 虚拟桌面置顶**，在微信、Word、浏览器任意切屏打字始终跟随陪伴；顶栏新增直观的 **「📌 挂到桌面」** 按钮。
+- **🧭 原生顶部菜单栏（macOS「爪语」紧邻输入法区）与 Windows 系统托盘快捷切换**：无需展开大窗口，点击屏幕顶部菜单栏「爪语」或 Windows 系统托盘图标即可一键切换：四手联弹钢琴 / 赛博木鱼 / 安静陪伴、换班伴宠、暂停/恢复全局跟随、打开工作台或退出应用（完美保留你常用的拼音输入法，继续坚持打字正文 `0` 字节采集）。
+- **✨ 内置智能自适应排版修复引擎**：引入 CSS Container Queries（`@container studio-stage`）与运行时 `ResizeObserver` 自愈守护双层引擎，任意缩放窗口（`960×660`–`2560`）时自动重排商城卡片、折行大按钮并智能收拢右栏，实现全尺寸零横向溢出、零文字裁切。
+- **🎯 交互精修与大白话全面升级**：将「会员·盲盒·小卖部」置顶至左侧栏第 1 位；左下角新增 Codex 风格极简更新胶囊（平时静默显示版本，有新版时一点即下并覆盖保留全部记忆与权益）；将「桌面端与关于」合并进通用设置页；删除顶栏多余装饰圆点；将热力体检与记忆图谱全面改写为一眼看懂的大白话（《分数怎么算出来的？》《此刻状态小体检》《桌宠记住了你哪些习惯？》）。
+
+### 🇺🇸 English Release Highlights
+
+- **True Persistent Desktop Companion (Survives Minimize/Close + All Spaces)**: Minimizing (`-`) or closing (`×`) the Studio window now seamlessly folds into the transparent, frameless, always-on-top desktop pet across all macOS Spaces and Windows virtual desktops, plus a clear top-bar **Pin to Desktop** button.
+- **Native macOS Top Menu Bar (`爪语`) & Windows System Tray Quick Switcher**: Lives right beside the macOS top-right input source indicator (preserving your favorite IME and 0-byte text privacy) for one-click mode switching (Piano Duet / Cyber Woodfish / Quiet), pet cycling, pause/resume, Studio restore, or clean exit.
+- **Built-In Adaptive Layout Self-Healing Engine**: Combines CSS Container Queries (`@container studio-stage`) with a runtime `ResizeObserver` overflow guard to guarantee zero clipped payment buttons or horizontal overflow across every window size (`960×660` to ultrawide).
+- **UX Polish & Minimalist Updater**: Pinned Shop to #1 in the left sidebar, added a Codex-style minimalist bottom-left update pill, consolidated desktop info into General Settings, removed redundant decorative traffic lights, and rewrote analytics & memory graph cards into clear everyday language.
+
+---
+
 ## [v2.0.2] — 2026-12-22
 
 ### 🇨🇳 中文更新说明
