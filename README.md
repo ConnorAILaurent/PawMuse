@@ -53,9 +53,9 @@
 | 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps / 三角色中文人声与字幕全功能演示 |
 | 🔐 **完整性校验** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.0.2/SHA256SUMS.txt)** | `285 B` | 全部 Release 资产的官方 SHA-256 校验值 |
 
-> **💡 首次安装提示**：桌面预览包为独立开发者直出版本，暂未购买 Apple 开发者公证与 Windows 商业代码签名：
-> - **macOS** 首次打开若提示「无法验证开发者」或「已损坏」，请前往「系统设置 → 隐私与安全性」点「仍要打开」，或在终端执行 `xattr -cr /Applications/PawMuse.app`；
-> - **Windows** 首次运行若弹出 SmartScreen 蓝屏保护，点击 **「更多信息 → 仍要运行」** 即可。详见 **[📖 完整安装与使用指南](docs/USER_GUIDE.md)**。
+> **💡 首次安装提示**：
+> - **macOS** 首次打开如遇系统安全提醒，请前往「系统设置 → 隐私与安全性」点「仍要打开」（如经微信等渠道下载遇网络隔离提醒，在终端执行 `xattr -cr /Applications/PawMuse.app` 即可）；
+> - **Windows** 首次运行若弹出 SmartScreen 保护提示，点击 **「更多信息 → 仍要运行」** 即可。详见 **[📖 完整安装与使用指南](docs/USER_GUIDE.md)**。
 > - 客户端内置 **「设置 → 桌面端与版本 → 检查更新」**，后续覆盖安装自动保留宠物记忆、亲密度与已购权益。
 
 ---
