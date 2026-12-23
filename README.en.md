@@ -32,7 +32,7 @@
 <img src="assets/preview-demo.gif" alt="PawMuse Live Interactive Preview" width="92%" />
 
 <p>
-  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-Official-Launch-16x9.mp4"><strong>Watch / Download Official 3-Minute Launch Film (1080p MP4)</strong></a>
+  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.1/PawMuse-Official-Launch-16x9.mp4"><strong>Watch / Download Official 3-Minute Launch Film (1080p MP4)</strong></a>
   &nbsp;·&nbsp;
   ⭐ Enjoying PawMuse? Give us a <strong>Star</strong> to support indie development!
 </p>
@@ -43,17 +43,17 @@
 
 ---
 
-## 📦 Download & Try Instantly (`v2.1.0`)
+## 📦 Download & Try Instantly (`v2.1.1`)
 
-Try it right in your browser with zero installation, or download the native Tauri v2 desktop app for macOS and Windows (sync up to 2 personal devices per account):
+Try it right in your browser with zero installation, or download the native Tauri v2 desktop app for macOS and Windows (full responsive scaling down to `720×580` split-screen; sync up to 2 personal devices per account):
 
 | Platform | Direct Link | Size | Notes |
 | :--- | :--- | :---: | :--- |
 | 🌐 **Web App (Zero Install)** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant play in Chrome / Edge / Safari · 24 free 3D/2D pets |
-| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-macOS-arm64.dmg)** | `23.7 MB` | Apple Silicon (M1–M4, macOS 12+) · persistent pet, Menu Bar switcher & clean fullscreen close |
-| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) · persistent pet + System Tray quick switcher |
-| 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps full feature walkthrough (Chinese VO & subs) |
-| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.0/SHA256SUMS.txt)** | `340 B` | Official SHA-256 hashes for all release binaries |
+| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.1/PawMuse-macOS-arm64.dmg)** | `23.7 MB` | Apple Silicon (M1–M4, macOS 12+) · persistent pet, Menu Bar switcher & full responsive scaling |
+| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.1/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) · persistent pet + System Tray quick switcher & full responsive scaling |
+| 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.1/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps full feature walkthrough (Chinese VO & subs) |
+| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.1/SHA256SUMS.txt)** | `340 B` | Official SHA-256 hashes for all release binaries |
 
 > **First-Launch & Persistent Desktop Tip**:
 > - **macOS**: If macOS displays a security prompt on first launch, go to *System Settings → Privacy & Security → Open Anyway*, or run `xattr -cr /Applications/PawMuse.app`.

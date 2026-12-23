@@ -4,6 +4,26 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.1.1] — 2026-12-24
+
+### 🇨🇳 中文更新说明
+
+- **📐 网页官网 + 桌面客户端全尺寸窗口自适应架构重构**：
+  - **网页官网（`1440 → 1024 → 780 → 430px`）**：彻底修复 `1024px` 顶栏导航折行变胖与 `430px` 按钮竖排冲出顶栏问题；引入 `text-wrap: balance` 消灭 Hero 标题/副标题单字孤行；`<=980px` 自动隐藏独立占行的装饰徽章；`<=540px` 预览卡头部安全折行，彻底消除右侧裁切。
+  - **桌面端与网页工作台（`1280 → 1080 → 900 → 740 → 560px`）**：桌面客户端最小可缩放尺寸下放至 **`720×580`**（完美支持笔记本半屏分屏）；顶栏采用三级优先级平滑收起，彻底消除窄窗截断与左端 `2px` 残影；左侧栏在 `640px` 短屏下独立滚动绝不腰斩「萌宠同居小屋」，并在 `<=680px` 自动切换为 **58px 原生极简图标轨**（所有图标严整中轴居中，释放超大主操作区）。
+  - **窄窗智能伴宠避让**：当窗口缩至 `<=1080px` 隐藏右栏时，3D 桌宠自动收纳为右下角精致高对比小胶囊（`● 展开 3D 舞台`，随时一点展开/收起），彻底不再遮挡价格、会员卡、图鉴与 `+ 购物车` 按钮；底栏控制条锁定单行不折碎。
+  - **全站排版细节精修**：全局启用 `lining-nums tabular-nums` 彻底消除老式不齐线跳动数字（`¥4.90` / `¥16.90` / 统计数基线平齐）；杂货商场窄屏自动切为清爽双行卡告别硬断词；会员卡在 `500–920px` 稳守 2×2 双列；替换深黑激活按钮内的暗色 Emoji 为高对比亮白符号。
+
+### 🇺🇸 English Release Highlights
+
+- **Full-Viewport Responsive Architecture Overhaul (Web Landing + Desktop Studio)**:
+  - **Web Landing (`1440 → 1024 → 780 → 430px`)**: Eliminated topbar button squishing/vertical wrapping at `1024px` and `430px`, added `text-wrap: balance` to eliminate orphan characters, removed the standalone mobile ribbon icon spacer, and prevented right-edge clipping on the live 3D preview header.
+  - **Desktop & Web Studio (`1280 → 1080 → 900 → 740 → 560px`)**: Lowered desktop minimum window size to **`720×580`** for half-screen multitasking; added 3-tier priority topbar collapsing (zero left clipping artifacts), short-height independent sidebar scrolling, and an automatic **`58px` centered icon rail below `680px`**.
+  - **Smart Narrow-Window Pet Auto-Tuck**: Below `1080px` (when the right stage column hides), the 3D pet automatically tucks into a sleek bottom-right expand pill (`展开 3D 舞台`) so prices, cards, and cart buttons are 100% unobstructed; locked single-row Dock toolbar.
+  - **Typography & Contrast Polish**: Enforced `lining-nums tabular-nums` globally (zero jumping price figures), clean 2-row narrow Bazaar cards, balanced 2×2 membership cards, and crisp white glyphs on dark active buttons.
+
+---
+
 ## [v2.1.0] — 2026-12-24
 
 ### 🇨🇳 中文更新说明
