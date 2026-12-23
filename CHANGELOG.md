@@ -4,6 +4,22 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.1.2] — 2026-12-24
+
+### 🇨🇳 中文更新说明
+
+- **☕ 温情防打扰冰美式机制重构**：彻底取消高频 80 键弹窗，改为仅在 **连续高强度码字满 2 小时**（停顿超 10 分钟自动重置计时）或 **单日累计敲键达 20,000 键** 时才温柔建议休息并请它来杯冰美式，且 **每日严格最多触发 1 次**；同步修复提醒横条排版，让 `×` 关闭按钮紧贴同行右侧绝不掉行。
+- **🎛️ 底部合并双排对称操作坞**：移除原本割裂在宠物头顶的悬浮工具条，将场景切换（`工作 / 陪看 / 联弹 / 小憩`）、缩放（`- 100% +`）与 `⋯玩法` 下移至键盘正下方，与主互动栏合并为居中对称的 **底部双排操作坞**，去重冗余拖拽柄与按钮，`⋯玩法` 抽屉自动向上展开且与亲密度条互斥防遮挡。
+- **💬 贴头顶冒泡式对话气泡**：修复宠物缩小（如 `40%–45%`）时主动交流气泡飘远压住番茄钟的问题；改为随缩放比动态锚定在宠物头顶正上方，并配备 **双层递进冒泡小圆点（● ·）** 指向宠物额头，交流更亲近自然。
+
+### 🇺🇸 English Release Highlights
+
+- **Respectful Heavy-Work Coffee Tip Guard**: Replaced the low-threshold prompt with a genuine work-session guard — triggers **only** after **2+ hours of continuous typing** (resets after a 10-minute break) or **20,000+ daily keystrokes**, strictly capped at **once per day**, with a clean single-row banner where `×` stays aligned on the right.
+- **Unified Symmetrical 2-Row Bottom Control Dock**: Eliminated the split floating toolbar over the pet's ears and merged Scene Modes (`Work / Watch / Duet / Chill`), Scale (`- % +`), and `More Play` directly beneath the main dock into a centered 2-row bottom hub, with an upward-opening drawer that auto-clears the bond HUD.
+- **Head-Hugging Comic Bubbling Speech**: Fixed scaled-down (`40%–45%`) speech bubbles drifting upward over the Pomodoro card; bubbles now dynamically hug right above the pet's ears at every scale with cascading comic thought-bubble dots (`● ·`) pointing straight down to your companion.
+
+---
+
 ## [v2.1.1] — 2026-12-24
 
 ### 🇨🇳 中文更新说明

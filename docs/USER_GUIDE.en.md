@@ -29,7 +29,7 @@
    - If Windows Defender SmartScreen pops up, click **More info** → **Run anyway**.
 3. Complete the NSIS installer wizard and launch PawMuse. Minimizing or closing the Studio window pins your pet on the desktop, and the Windows System Tray icon gives instant access to modes and settings.
 
-> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.1/SHA256SUMS.txt)**:
+> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.2/SHA256SUMS.txt)**:
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
 > - Windows (PowerShell): `Get-FileHash PawMuse-Windows-x64-setup.exe -Algorithm SHA256`
 

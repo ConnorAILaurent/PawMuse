@@ -29,7 +29,7 @@
    - 若出现 Windows Defender SmartScreen 保护提示，点击左侧 **「更多信息」** → **「仍要运行」**。
 3. 按安装向导完成安装后启动；点击最小化/关闭会自动缩回桌面右下角常驻，右下角系统托盘图标可一键切回工作台或切换伴奏模式。
 
-> **校验下载文件安全性（可选）**：你可以在 **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.1/SHA256SUMS.txt)** 核对安装包哈希：
+> **校验下载文件安全性（可选）**：你可以在 **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.2/SHA256SUMS.txt)** 核对安装包哈希：
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
 > - Windows (PowerShell): `Get-FileHash PawMuse-Windows-x64-setup.exe -Algorithm SHA256`
 
