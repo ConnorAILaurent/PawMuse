@@ -4,6 +4,32 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.1.6] — 2026-12-25
+
+### 🇨🇳 中文更新说明
+
+- **🎨 9 套「氛围场景主题整包」全舞台六合一强感知换肤 + 商场单行左对齐**：
+  - 彻底修复杂货商场主题整包被旧样式强行竖排居中的排版问题，统一为与上方商品完全一致的水平左对齐卡片，并新增 3 色舞台预览色卡与一键切换/恢复默认控制。
+  - 穿戴或 10 秒试穿任一主题整包（深夜影院、爵士雨夜咖啡馆、鎏金招财工位、樱花京都茶室、赛博霓虹极客舱、魔法古堡图书馆、济州海风假日桌、奶油治愈烘焙屋、锦鲤暴富好运局），即同步切换 **舞台沉浸光影背景 + 专属 3D 立体场景布景（爆米花桶/旋转黑胶/朱红鸟居/赛博双塔/水晶球/蛋糕架等）+ Three.js 三维色温光照 + 成套潮流穿搭 + 炫彩 RGB 键鼠 + 12 枚专属主题粒子雨**，一眼焕然一新。
+- **💗「档案与亲密度」页亲密度成长工作坊视觉重塑与位置下移**：
+  - 将亲密度成长模块移至桌宠护照、主人档案与长期记忆库之后，首屏优先呈现核心宠物档案；顶栏「V1 初遇萌芽 ↓」胶囊支持一键平滑直达下方成长阶梯。
+  - 摒弃高密方格框墙，改用 **深金圆形等级徽章 + 平滑香槟金进度条 + V1–V10 横向 10 节点进度轨 + 通透细线 2×5 双列里程碑清单 + 无边框 3×2 获取方式指南**，简洁耐看。
+- **🧭 左侧栏垂直间距精密校准（9 项完整固定、零裁切）**：
+  - 精细校准常规桌面窗（`1240×800`）与矮屏笔记本（`≤780px` / `≤700px` 高度）下的侧栏行高与分组留白，全部 9 项入口稳稳固定在底部宠物状态舱上方，空间恰到好处、彻底告别裁切与隐藏。
+
+### 🇺🇸 English Release Highlights
+
+- **9 Full-Stage 3D Theme Packs & Left-Aligned Bazaar Rows**:
+  - Fixed legacy column centering on Theme Pack rows in the Bazaar — every row now renders as a crisp, single-row left-aligned card with 3-color stage swatches and instant toggle/reset.
+  - Equipping or 10-second previewing any of the 9 Theme Packs now transforms **6 layers at once**: full-stage backdrop gradient & glow, bespoke animated **3D scenic backdrop props** (cinema marquee & popcorn tub, spinning vinyl deck, Kyoto torii & sakura bonsai, cyber neon monoliths & holo ring, magic crystal orb, beach parasol, bakery cake stand, lucky fortune wheel), dynamic Three.js rim lighting, coordinated full wardrobe outfit, RGB keyboard/mouse glow, and 12 custom themed particles.
+- **Redesigned Apple-Craft Bond Progression Atelier (Moved Below Profiles)**:
+  - Relocated the V1–V10 Bond Progression section cleanly beneath the Pet Passport, Owner Profile, and Memory Vault, with a clickable top-bar jump pill (`V1 ↓`).
+  - Rebuilt with a sculptural crest medallion, champagne-gold progress bar, 10-node horizontal horizon rail, airy 2-column hairline milestone list, and borderless 3×2 earning guide tiles.
+- **Precision Left Sidebar Spacing (All 9 Items Fixed Above Pet Card)**:
+  - Tuned vertical cadence across standard (`800px`) and compact laptop (`≤780px` / `≤700px`) heights so all 9 navigation items sit cleanly fixed right above the bottom pet status dock with zero clipping or overflow.
+
+---
+
 ## [v2.1.5] — 2026-12-24
 
 ### 🇨🇳 中文更新说明
