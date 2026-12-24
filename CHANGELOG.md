@@ -4,6 +4,27 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.1.5] — 2026-12-24
+
+### 🇨🇳 中文更新说明
+
+- **🧭 主流旗舰级极简侧栏重构（11 项 → 9 项，一屏铺满零重复）**：
+  - 借鉴微信、小红书、抖音、支付宝与 Apple HIG 桌面端信息架构原则，收束重复与分散入口：将「真宠 3D 克隆」直接提拔为「萌宠图鉴」页内第二分段标签，合并「状态体检 + 专注与记忆」为统一的 **「状态与专注」**（`📊 今日状态` \| `🎯 专注与记忆`），并将「萌宠同居小屋」精简为 **「同居小屋」**。
+  - **9 大侧栏入口与页内大标题 100% 严格同名**：`会员与商场`、`邀请好友`、`萌宠图鉴`、`衣帽橱窗`、`档案与亲密度`、`钢琴联弹`、`同居小屋`、`AI 助手与晨报`、`状态与专注`。
+- **✍️ 全站消费级文案统一与品牌词保留**：
+  - 全面清理全站界面与提示语中的开发黑话、生硬缩写与旧数量词，全站统一同步最新 **36 款萌宠、74 件衣帽穿搭与 33 首完整钢琴曲**，并把技术缩写改写为更自然的大白话（如 `自带 API Key`、`快捷短语与中英提示`、`帮写与晨报`、`查看一周示例`）。
+  - 完整保留 **「🎬 伴奏舱」「✉️ 爪爪递信」「AI 爪力」「记忆护照」「邮差汪」** 等核心特色品牌词。
+
+### 🇺🇸 English Release Highlights
+
+- **Streamlined 9-Item Mainstream Desktop Sidebar (Down from 11, Zero Duplicates)**:
+  - Inspired by leading super-apps and Apple HIG desktop navigation patterns: promoted *Real Pet 3D Clone* to the 2nd segmented tab inside *Pet Gallery*, unified *Status Checkup* + *Focus & Memory* into one clean **Status & Focus** hub (`Today's Status` \| `Focus & Memory`), and simplified *Shared House* naming.
+  - **100% Sidebar-to-Header Title Parity**: Every single one of the 9 sidebar entries now matches its exact in-page heading verbatim.
+- **App-Wide Consumer Copy Polish & Brand Identity**:
+  - Replaced technical jargon, internal placeholders, and outdated counts across all screens with clear, human-friendly wording reflecting all **36 live pets, 74 wardrobe items, and 33 full piano songs**, while preserving signature PawMuse brand terms (*Concert Stage*, *Paw Letter*, *Memory Passport*, *Courier Shiba*).
+
+---
+
 ## [v2.1.4] — 2026-12-24
 
 ### 🇨🇳 中文更新说明
