@@ -32,7 +32,7 @@
 <img src="assets/preview-demo.gif" alt="PawMuse 爪语实机高光动图预览" width="92%" />
 
 <p>
-  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/PawMuse-Official-Launch-16x9.mp4"><strong>观看 / 下载 3 分钟官方有声全功能宣传片（1080p MP4）</strong></a>
+  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/PawMuse-Official-Launch-16x9.mp4"><strong>观看 / 下载 3 分 22 秒官方有声全功能宣传片（1080p MP4）</strong></a>
   &nbsp;·&nbsp;
   ✨ 如果你也喜欢这只陪你码字的 3D 小柴犬，欢迎点亮右上角 <strong>⭐ Star</strong> 支持！
 </p>
@@ -50,7 +50,7 @@
 | 🌐 **Web 网页版** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | 浏览器打开即玩，免安装免费领养 24 款经典 3D/2D 宠物 |
 | 🍎 **macOS 桌面端** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/PawMuse-macOS-arm64.dmg)** | `23.8 MB` | Apple Silicon（M1–M4，macOS 12+）常驻桌面挂件 + 自动/手动更新切换 + 顶栏「爪语」快捷切换 |
 | 🪟 **Windows 桌面端** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) 常驻桌面挂件 + 自动/手动更新切换 + 系统托盘一键切换 |
-| 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/PawMuse-Official-Launch-16x9.mp4)** | `77 MB` | 1920×1080 / 30fps / 三角色中文人声与字幕全功能演示 |
+| 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/PawMuse-Official-Launch-16x9.mp4)** | `106 MB` | 1920×1080 / 30fps / 3 分 22 秒三角色有声全功能演示（v2.1.6 最新实录） |
 | 🔐 **完整性校验** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/SHA256SUMS.txt)** | `285 B` | 全部 Release 资产的官方 SHA-256 校验值 |
 
 > **💡 首次安装与常驻提示**：
