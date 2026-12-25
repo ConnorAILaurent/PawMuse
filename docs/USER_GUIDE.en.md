@@ -15,12 +15,8 @@
 ### Option B: macOS Desktop App (Apple Silicon M1–M4)
 1. Download `PawMuse-macOS-arm64.dmg` from **[GitHub Releases](https://github.com/ConnorAILaurent/PawMuse/releases/latest)**.
 2. Open the `.dmg` and drag `PawMuse.app` into your `Applications` folder.
-3. **First-Launch Guide**:
-   - If macOS shows a security prompt, open **System Settings → Privacy & Security** and click **Open Anyway**.
-   - If macOS reports the app is "damaged", clear the quarantine attribute in Terminal:
-     ```bash
-     xattr -cr /Applications/PawMuse.app
-     ```
+3. **First-Launch Official Authorization**:
+   - If macOS shows a security prompt on first launch, open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** (you can also view step-by-step setup instructions inside the app's **System & Permissions** tab).
 4. **Global Sync & Persistent Desktop Mode**: Enable `PawMuse` under **System Settings → Privacy & Security → Accessibility / Input Monitoring** so your pet reacts while typing in any app (0 bytes of typed text collected). Minimizing (`-`) or closing (`×`) the Studio window pins your pet permanently to the bottom-right corner across all macOS Spaces, and the **top Menu Bar (`爪语`) icon** lets you switch modes or quit anytime.
 
 ### Option C: Windows Desktop App (Windows 10 / 11 x64)
@@ -29,7 +25,7 @@
    - If Windows Defender SmartScreen pops up, click **More info** → **Run anyway**.
 3. Complete the NSIS installer wizard and launch PawMuse. Minimizing or closing the Studio window pins your pet on the desktop, and the Windows System Tray icon gives instant access to modes and settings.
 
-> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/SHA256SUMS.txt)**:
+> **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/SHA256SUMS.txt)**:
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
 > - Windows (PowerShell): `Get-FileHash PawMuse-Windows-x64-setup.exe -Algorithm SHA256`
 

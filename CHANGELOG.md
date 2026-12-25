@@ -4,6 +4,34 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.1.7] — 2026-12-25
+
+### 🇨🇳 中文更新说明
+
+- **📰 「PawMuse · AI 日报」全面升级（前沿资讯 × 每日一练）**：
+  - 全新极简白纸编辑版式：顶部蓝紫竖杠「今日 AI 导语综述」主卡 + 行内彩色分类胶囊（`AI圈大事件` / `AI产品新解` / `行业风向标` / `开源新模型` / `前沿论文 · 预印本`）+ 高信息密度中文洞察与原文溯源直达。
+  - 新增并打通 **量子位 AI、TechCrunch AI、Hugging Face、Hacker News AI 与 arXiv** 五路真实公开 AI 前沿信息源，内置严格 AI 主题过滤与诚实溯源标注，并同步升级 0 爪力中文矢量 PDF 导出。
+  - 底部新增互动 **「每日一练（15 分钟）」** 实战卡片（如 Prompt / RAG / Agent 选型题），支持一键展开三步思考拆解并召唤桌宠陪跑 15 分钟专注计时。
+- **⚙️ 左侧栏新增第 10 项「系统与权限」中心（自适应零裁切）**：
+  - 精准填补底舱上方留白，10 项导航在 1440×900 与 1280×760 桌面视口下均自适应舒展、零滚动零裁切。
+  - 内置 **macOS / Windows 双端官方权限与安装分步引导**（严格遵循系统设置 → 隐私与安全性官方路径）、桌面通知权限实时检测与测试按钮、3D/2D 渲染引擎与桌宠尺寸快捷偏好、隐私透明说明以及自动/手动版本更新管理。
+- **💗 每日亲密度上限提升至 200/天 + 会员期阶梯提额**：
+  - 基础免费每日互动亲密度上限由 30 全面提升至 **200 / 天**；不同会员有效期内自动享受阶梯提额：**Plus 月度会员 350 / 天（+150）**、**Pro 永久全图鉴 500 / 天（+300）**、**Ultra 终身会员 800 / 天（4× 极速）**，月卡到期自动平稳恢复基础额度，并在「档案与亲密度」与「会员订阅」页清晰呈现。
+
+### 🇺🇸 English Release Highlights
+
+- **PawMuse AI Daily Editorial Overhaul & 15-Min Daily Practice**:
+  - Redesigned into a crisp white editorial newspaper layout with an indigo-accented Daily Executive Digest, inline colored category pills, clickable source links, and upgraded 0-credit searchable Chinese vector PDF export.
+  - Aggregates 5 live public AI frontier feeds (QbitAI, TechCrunch AI, Hugging Face Blog, Hacker News AI, and arXiv) with strict AI-topic filtering and transparent live/cached/curated provenance labels.
+  - Added an interactive **Daily Practice (15-Min)** scenario card with expandable 3-step thinking frameworks and one-click pet Pomodoro launch.
+- **New 10th Sidebar Item: System & Permissions Center**:
+  - Responsively calibrated 10-item sidebar with zero clipping or awkward whitespace across desktop heights.
+  - Built-in Apple-Settings-style **macOS / Windows official setup & permissions guides**, live Notification permission checker/tester, quick 3D/2D & scale preferences, and integrated Auto/Manual updater.
+- **Raised Daily Bond XP Cap (200/day) + Tiered Membership Boosts**:
+  - Raised base daily interaction bond XP cap to **200/day**, with active membership boosts: **Plus 350/day (+150 during active term)**, **Pro 500/day (+300 permanent)**, and **Ultra 800/day (4× lifetime)**, automatically reverting cleanly to 200/day if a monthly term expires.
+
+---
+
 ## [v2.1.6] — 2026-12-25
 
 ### 🇨🇳 中文更新说明

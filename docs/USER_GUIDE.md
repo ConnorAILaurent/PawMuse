@@ -13,12 +13,8 @@
 ### 方式二：macOS 原生桌面客户端（Apple Silicon M1–M4）
 1. 前往 **[GitHub Releases](https://github.com/ConnorAILaurent/PawMuse/releases/latest)** 或官网下载 `PawMuse-macOS-arm64.dmg`（已完成完整整包深层封签 `codesign --verify --deep --strict` 校验，镜像内自带《首次打开必看.txt》）。
 2. 双击打开 `.dmg`，将 `PawMuse.app` 拖入右侧 `Applications（应用程序）` 文件夹。
-3. **首次打开安装指引**：
-   - **系统安全放行（2 步完成）**：首次打开若弹出系统安全提示，点「完成 / 取消」→ 打开 **系统设置 → 隐私与安全性** → 滑到底部点击 **「仍要打开」** 即可正常启动；
-   - **解除网络下载隔离标（如经微信/部分浏览器下载后仍有异常提示）**：按 `Cmd + 空格` 搜「终端」打开，复制粘贴下面一行回车即可：
-     ```bash
-     xattr -cr /Applications/PawMuse.app
-     ```
+3. **首次打开官方信任授权**：
+   - 首次打开若弹出系统安全提示，点「完成 / 取消」→ 打开 **系统设置 → 隐私与安全性** → 滑到底部点击 **「仍要打开」** 即可正常启动（应用内「⚙️ 系统与权限」也内置了图文分步引导）。
 4. **开启全局键鼠联动与常驻桌面**：
    - 打开应用后按引导在 **系统设置 → 隐私与安全性 → 辅助功能 / 输入监控** 勾选 `PawMuse`，即可在微信/Word/浏览器打字时实时弹琴追眼（正文 0 字节采集与上传）。
    - 点击窗口 **最小化 (`-`)**、**关闭 (`×`)** 或右上角 **「📌 挂到桌面」**，工作台会收起且伴宠自动常驻桌面右下角（跨所有 macOS 桌面空间置顶）；随时可通过 **屏幕顶部菜单栏「爪语」**（紧邻输入法切换区）一键切换四手联弹 / 赛博木鱼 / 安静模式、重新打开工作台或退出。
@@ -29,7 +25,7 @@
    - 若出现 Windows Defender SmartScreen 保护提示，点击左侧 **「更多信息」** → **「仍要运行」**。
 3. 按安装向导完成安装后启动；点击最小化/关闭会自动缩回桌面右下角常驻，右下角系统托盘图标可一键切回工作台或切换伴奏模式。
 
-> **校验下载文件安全性（可选）**：你可以在 **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/SHA256SUMS.txt)** 核对安装包哈希：
+> **校验下载文件安全性（可选）**：你可以在 **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/SHA256SUMS.txt)** 核对安装包哈希：
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
 > - Windows (PowerShell): `Get-FileHash PawMuse-Windows-x64-setup.exe -Algorithm SHA256`
 

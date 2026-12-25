@@ -32,7 +32,7 @@
 <img src="assets/preview-demo.gif" alt="PawMuse 爪语实机高光动图预览" width="92%" />
 
 <p>
-  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/PawMuse-Official-Launch-16x9.mp4"><strong>观看 / 下载 3 分 22 秒官方有声全功能宣传片（1080p MP4）</strong></a>
+  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Official-Launch-16x9.mp4"><strong>观看 / 下载官方有声宣传片（1080p MP4）</strong></a>
   &nbsp;·&nbsp;
   ✨ 如果你也喜欢这只陪你码字的 3D 小柴犬，欢迎点亮右上角 <strong>⭐ Star</strong> 支持！
 </p>
@@ -41,20 +41,20 @@
 
 ---
 
-## 📦 立即下载与体验（v2.1.6）
+## 📦 立即下载与体验（v2.1.7）
 
-无需折腾复杂配置，支持**网页免装直玩**与 **macOS / Windows 原生桌面端**（全新 **9 套氛围主题整包全舞台 3D 换肤与商场单行左对齐** · **苹果级亲密度成长工作坊**移至档案下方并配 V1–V10 横向进度轨 · **左侧 9 项侧栏间距精密收紧零裁切** · 内置 **⚡ 自动更新 / 🖐️ 手动更新** 与 64 位 SHA-256 强制校验 · 全 12 味厨师宠现场制作美食剧场 · 36 款萌宠 × 74 件衣帽穿搭 × 33 首钢琴联弹）：
+无需折腾复杂配置，支持**网页免装直玩**与 **macOS / Windows 原生桌面端**（全新 **「PawMuse · AI 日报」** 极简白纸编辑版式实时聚合量子位/TechCrunch AI/Hugging Face/HN/arXiv 前沿资讯并附 **15 分钟「每日一练」** · 侧栏新增第 10 项 **「⚙️ 系统与权限」中心** 并自适应校准零裁切间距 · **每日亲密度基础上限提升至 200/天** 且支持 Plus 350 / Pro 500 / Ultra 800 会员期阶梯提额 · 9 套氛围主题全舞台 3D 换肤 · 内置 **⚡ 自动更新 / 🖐️ 手动更新** 与 64 位 SHA-256 强制校验 · 全 12 味厨师宠现场制作美食剧场 · 36 款萌宠 × 74 件衣帽穿搭 × 33 首钢琴联弹）：
 
 | 平台 | 推荐安装包 / 入口 | 大小 | 适用环境与说明 |
 | :--- | :--- | :---: | :--- |
 | 🌐 **Web 网页版** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | 浏览器打开即玩，免安装免费领养 24 款经典 3D/2D 宠物 |
-| 🍎 **macOS 桌面端** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/PawMuse-macOS-arm64.dmg)** | `23.8 MB` | Apple Silicon（M1–M4，macOS 12+）常驻桌面挂件 + 自动/手动更新切换 + 顶栏「爪语」快捷切换 |
-| 🪟 **Windows 桌面端** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) 常驻桌面挂件 + 自动/手动更新切换 + 系统托盘一键切换 |
-| 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/PawMuse-Official-Launch-16x9.mp4)** | `106 MB` | 1920×1080 / 30fps / 3 分 22 秒三角色有声全功能演示（v2.1.6 最新实录） |
-| 🔐 **完整性校验** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.6/SHA256SUMS.txt)** | `285 B` | 全部 Release 资产的官方 SHA-256 校验值 |
+| 🍎 **macOS 桌面端** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-macOS-arm64.dmg)** | `24.9 MB` | Apple Silicon（M1–M4，macOS 12+）常驻桌面挂件 + 自动/手动更新切换 + 顶栏「爪语」快捷切换 |
+| 🪟 **Windows 桌面端** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) 常驻桌面挂件 + 自动/手动更新切换 + 系统托盘一键切换 |
+| 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Official-Launch-16x9.mp4)** | `1080p MP4` | 1920×1080 高清官方有声宣传片 |
+| 🔐 **完整性校验** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/SHA256SUMS.txt)** | `285 B` | 全部 Release 资产的官方 SHA-256 校验值 |
 
 > **💡 首次安装与常驻提示**：
-> - **macOS** 首次打开如遇系统安全提醒，请前往「系统设置 → 隐私与安全性」点「仍要打开」（如经微信等渠道下载遇网络隔离提醒，在终端执行 `xattr -cr /Applications/PawMuse.app` 即可）；
+> - **macOS** 首次打开如遇系统安全提醒，请前往 **「系统设置 → 隐私与安全性」** 下滑到底部点击 **「仍要打开」** 完成官方信任授权；按需开启「辅助功能」与「输入监控」即可体验全系统跨窗口键鼠同步（正文 0 字节采集）；
 > - **Windows** 首次运行若弹出 SmartScreen 保护提示，点击 **「更多信息 → 仍要运行」** 即可。详见 **[📖 完整安装与使用指南](docs/USER_GUIDE.md)**。
 > - **常驻桌面与顶栏切换**：点击窗口**最小化 (`-`) / 关闭 (`×`)** 或右上角 **「📌 挂到桌面」** 均会自动收至右下角跨桌面空间常驻；通过 **macOS 顶部菜单栏「爪语」** 或 **Windows 系统托盘** 可随时一键切模式或退出。
 > - 客户端左下角内置极简版本更新胶囊，发现新版一键下载覆盖安装，自动保留宠物记忆、亲密度与已购权益。
