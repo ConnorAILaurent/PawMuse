@@ -48,7 +48,7 @@
 
 | 平台 | 推荐安装包 / 入口 | 大小 | 适用环境与说明 |
 | :--- | :--- | :---: | :--- |
-| 🌐 **Web 网页版** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | 浏览器打开即玩，免安装免费领养 24 款经典 3D/2D 宠物 |
+| 🌐 **Web 网页版** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | 浏览器打开即玩，免安装免费领养 25 款经典+网红 3D/2D 宠物 |
 | 🍎 **macOS 桌面端** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-macOS-arm64.dmg)** | `24.9 MB` | Apple Silicon（M1–M4，macOS 12+）常驻桌面挂件 + 自动/手动更新切换 + 顶栏「爪语」快捷切换 |
 | 🪟 **Windows 桌面端** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) 常驻桌面挂件 + 自动/手动更新切换 + 系统托盘一键切换 |
 | 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Official-Launch-16x9.mp4)** | `1080p MP4` | 1920×1080 高清官方有声宣传片 |

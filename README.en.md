@@ -49,7 +49,7 @@ Try it right in your browser with zero installation, or download the native Taur
 
 | Platform | Direct Link | Size | Notes |
 | :--- | :--- | :---: | :--- |
-| 🌐 **Web App (Zero Install)** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant play in Chrome / Edge / Safari · 24 free 3D/2D pets |
+| 🌐 **Web App (Zero Install)** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant play in Chrome / Edge / Safari · 25 free 3D/2D pets |
 | 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-macOS-arm64.dmg)** | `24.9 MB` | Apple Silicon (M1–M4, macOS 12+) · Auto/Manual updates, persistent pet & Menu Bar switcher |
 | 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) · Auto/Manual updates, persistent pet & System Tray switcher |
 | 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Official-Launch-16x9.mp4)** | `1080p MP4` | 1920×1080 Official Launch Commercial |
