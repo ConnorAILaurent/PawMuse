@@ -4,6 +4,26 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.2.1] — 2026-12-26
+
+### 🇨🇳 中文更新说明
+
+- **🧊 2–4 人「同居小屋」全员升级真 Three.js 3D 活体宠物与完整 3D 互动动画**：
+  - 彻底将同居小屋（双人小窝 & 4 席宿舍大房子 + 入住引导预览）升级为与主桌宠同源的 **实时 Three.js 3D WebGL 活体舞台**（告别静态图），支持每只 3D 宠物实时眨眼、呼吸、摇尾、朝向室友张望及自主动作循环。
+  - 全部跨宠互动按钮（**🖐️ 摸摸头 / 🐟 喂鱼干 / 🧶 逗它玩 / 😜 闹一闹**）与 4 格全体互动（**贴贴打盹 / 互喂鱼干 / 追毛线球 / 全寝四重奏**）全面接入真实 3D 动画：**3D 软陶抚摸大手**轻揉头顶、**3D 小熊厨师现场烤鱼/冲冰美式并亲口喂食**、**3D 旋转珊瑚毛线球**在胸前爪下扑抓互动、以及 **3D 热舞/贴贴/四重奏合奏**，同时向对方主人推送实时互动通知。
+- **📜 修复「使用手册」与「意见反馈」滚动锁死问题**：
+  - 为最左侧「📚 使用手册 · 智能查」与「💬 意见反馈」补齐弹性纵向滚动容器约束，全站 12 个导航页全部通过真实滚轮滑动验收，长指南与反馈历史均可顺滑浏览。
+
+### 🇺🇸 English Release Highlights
+
+- **Full Live Three.js 3D Pets & 3D Interactions in the 2–4 Person Co-Living Room**:
+  - Replaced static room thumbnails with real-time **Three.js WebGL 3D `Pet3DCanvas`** rigs across 2-seat, 4-seat, and onboarding previews — matching the main desktop pet's full 3D visual fidelity and animations.
+  - Wired **Pet Head (`3D sculpted petting hand`), Feed (`3D bear chef grilling & serving dishes`), Play Toy (`3D spinning coral yarn ball` swatted by 3D paws), Tease (`3D playful dance`)**, plus group **Cuddle / Share Snack / Yarn Play / Quartet Ensemble** to real 3D animations with instant owner notifications.
+- **Scroll Fix for User Manual & Feedback Panels**:
+  - Fixed flex vertical scroll containers on **User Manual** and **Feedback** panels and verified smooth wheel scrolling across all 12 sidebar views.
+
+---
+
 ## [v2.2.0] — 2026-12-26
 
 ### 🇨🇳 中文更新说明
