@@ -21,8 +21,9 @@
 
 ### Option C: Windows Desktop App (Windows 10 / 11 x64)
 1. Download `PawMuse-Windows-x64-setup.exe` from **[GitHub Releases](https://github.com/ConnorAILaurent/PawMuse/releases/latest)**.
-2. **First-Launch SmartScreen Guide**:
-   - If Windows Defender SmartScreen pops up, click **More info** → **Run anyway**.
+2. **First-Launch Windows Security Prompts**:
+   - **Blue SmartScreen ("Windows protected your PC")**: Click **More info** → **Run anyway**.
+   - **Windows 11 White Dialog ("Smart App Control blocked an app that may be unsafe")**: Because PawMuse is an indie open-source release without a commercial Authenticode cert yet, Smart App Control blocks unsigned `.exe` files without a "Run anyway" button. You have two official options: (a) **Zero-change recommended**: open `pawmuse.feixucoffee.xyz` in Edge/Chrome and click **"Install PawMuse"** in the address bar for a standalone desktop window with zero blocks; or (b) **Native global keystroke sync**: open **Windows Security → App & browser control → Smart App Control settings**, set it to **Off** (Microsoft Defender antivirus stays enabled), then run the installer. See [WINDOWS_INSTALL_GUIDE.md](WINDOWS_INSTALL_GUIDE.md) for full details.
 3. Complete the NSIS installer wizard and launch PawMuse. Minimizing or closing the Studio window pins your pet on the desktop, and the Windows System Tray icon gives instant access to modes and settings.
 
 > **Optional SHA-256 Verification**: Compare your download against **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/SHA256SUMS.txt)**:

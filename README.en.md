@@ -57,7 +57,7 @@ Try it right in your browser with zero installation, or download the native Taur
 
 > **First-Launch & Persistent Desktop Tip**:
 > - **macOS**: If macOS displays a security prompt on first launch, open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**; optionally enable Accessibility & Input Monitoring for cross-app keystroke sync (0 bytes of typed text collected).
-> - **Windows**: If Windows SmartScreen appears, click **More info → Run anyway**.
+> - **Windows**: If Windows SmartScreen appears, click **More info → Run anyway**. On newer Windows 11 PCs showing **"Smart App Control blocked an app that may be unsafe"**, either install **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** directly as an Edge/Chrome desktop app (zero blocks, synced account) or follow **[docs/WINDOWS_INSTALL_GUIDE.md](docs/WINDOWS_INSTALL_GUIDE.md)** to adjust Smart App Control in Windows Security before running the native installer.
 > - Minimizing (`-`) or closing (`×`) the Studio window automatically pins the pet to your desktop bottom-right across all workspaces; use the **macOS Top Menu Bar (`爪语`)** or **Windows System Tray** to switch modes or quit anytime.
 > - Full walkthrough with Chinese-to-English button mappings: **[docs/USER_GUIDE.en.md](docs/USER_GUIDE.en.md)**.
 
@@ -135,7 +135,7 @@ PawMuse goes far beyond a static desktop sticker — combining **AI information 
 - **Free Forever (`¥0`)**: Zero-install Web app · 24 classic 3D/2D pets · 6 verified piano tracks · V1–V10 free long-term bond progression unlocks · Daily AI Morning Brief PDF · Nightly summary · Unlimited BYOK.
 - **Left-Aligned Bazaar & Multi-Item Shopping Cart** (synced across up to 2 personal devices):
   - **Transformative Upgrades & Bazaar from `¥0.99`**: 4 Epic 3D Evolution Forms (`¥12.90` bundle), 3 3D Luxury Desk Stages (`¥8.90` bundle), Dual Desk Buddy (`¥4.90`), 9 Atmosphere Themes (`¥12.90` all), 8 Fun Keystroke Sound Packs (`¥3.90` all), 6 Keystroke VFX Packs (`¥3.90` all), 74 Full-3D Wardrobe Items (`¥9.90` all), 33 Piano Hall songs (`¥0.99` each), and repeatable treats — all with **10-second live 3D trial & single-checkout shopping cart**.
-  - **Plus `¥4.90/30d`** (120 AI credits + all 36 pets + 9 themes + featured sound/VFX) · **Pro `¥7.90`** · **`¥16.90` Ultra Lifetime Cap** (one-time, never renews — unlocks all 36 pets, 33 songs, 9 themes, 8 sound packs, 6 VFX packs, Sakura Form + Sunset Café Stage + 6 AI Personas, 12 clone slots, 4-seat dorm deed, and 300 AI credits).
+  - **Plus `¥4.90/30d`** (120 AI credits + all 36 pets + 3 curated themes + featured sound/VFX) · **Pro `¥7.90`** · **`¥16.90` Ultra Lifetime Cap** (one-time, never renews — unlocks all 36 pets, 33 songs, 5 curated themes, 2 3D luxury stages, 8 sound packs, 6 VFX packs, Sakura Form + 6 AI Personas, 12 clone slots, 4-seat dorm deed, and 300 AI credits; existing legacy Ultra owners keep 100% of their original perks).
 - **Earn Pro for Free**: Share your invite code — every **5 new friends** earns a **free 30-day Pro voucher** (repeatable).
 
 ---

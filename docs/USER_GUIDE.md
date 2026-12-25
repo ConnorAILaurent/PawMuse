@@ -20,10 +20,14 @@
    - 点击窗口 **最小化 (`-`)**、**关闭 (`×`)** 或右上角 **「📌 挂到桌面」**，工作台会收起且伴宠自动常驻桌面右下角（跨所有 macOS 桌面空间置顶）；随时可通过 **屏幕顶部菜单栏「爪语」**（紧邻输入法切换区）一键切换四手联弹 / 赛博木鱼 / 安静模式、重新打开工作台或退出。
 
 ### 方式三：Windows 原生桌面客户端（Windows 10 / 11 x64）
+> 📎 独立完整图文版请参阅：**[🪟 Windows 安装与使用完整指南](WINDOWS_INSTALL_GUIDE.md)**
 1. 前往 **[GitHub Releases](https://github.com/ConnorAILaurent/PawMuse/releases/latest)** 下载 `PawMuse-Windows-x64-setup.exe`。
-2. **首次安装提示**：
-   - 若出现 Windows Defender SmartScreen 保护提示，点击左侧 **「更多信息」** → **「仍要运行」**。
-3. 按安装向导完成安装后启动；点击最小化/关闭会自动缩回桌面右下角常驻，右下角系统托盘图标可一键切回工作台或切换伴奏模式。
+2. **首次安装常见两种系统提示处理**：
+   - **蓝色 SmartScreen「Windows 已保护你的电脑」**：点击左侧 **「更多信息」** → **「仍要运行」** 即可。
+   - **Win11 白色「智能应用控制已阻止可能不安全的应用」**（无「仍要运行」按钮）：
+     - *推荐零修改方案*：用 Edge / Chrome 打开官网 `pawmuse.feixucoffee.xyz` → 点地址栏右侧 **「安装 PawMuse」** 生成独立桌面应用（0 拦截、账号互通）；
+     - *原生全局跟手敲键方案*：打开 **Windows 安全中心 → 应用和浏览器控制 → 智能应用控制设置** 选择 **「关闭」**（Defender 防病毒仍保持开启），再双击运行安装程序。
+3. 按安装向导完成安装后启动；点击最小化/关闭会自动缩回桌面右下角常驻，右键右下角系统托盘图标可一键切回工作台或切换伴奏模式；若需在管理员权限终端/IDE 内联动敲键，右键图标选择「以管理员身份运行」即可。
 
 > **校验下载文件安全性（可选）**：你可以在 **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/SHA256SUMS.txt)** 核对安装包哈希：
 > - macOS: `shasum -a 256 PawMuse-macOS-arm64.dmg`
