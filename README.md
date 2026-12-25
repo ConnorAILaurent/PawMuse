@@ -42,17 +42,17 @@
 
 ---
 
-## 📦 立即下载与体验（v2.1.7）
+## 📦 立即下载与体验（v2.2.0）
 
-无需折腾复杂配置，支持**网页免装直玩（已同步至 v2.1.8）**与 **macOS / Windows 原生桌面端**（全新 **桌宠三栏操作栏** 第 3 行一键直达 AI 晨报 / 每日总结信 / 星座运势 · **40 宠分物种温柔短拟声摸头音效** · 侧栏升级 **「键盘音效与钢琴联弹」** 与 **4 大趣味钢琴玩法** · **47 首全曲真·四手联弹大师曲库**含李斯特《匈牙利狂想曲 3/6/2》《钟》《爱之梦》与肖邦全系名曲 · **桌面悬浮贴宠读信防裁切与贴头顶发言框** · 全新 **「PawMuse · AI 日报」** 与 **15 分钟「每日一练」**）：
+无需折腾复杂配置，支持**网页免装直玩（v2.2.0）**与 **macOS / Windows 原生桌面端**（全新 **灵笺轻记深度融合**：桌宠第 3 栏「📋 今日任务」多任务口语拆解 + 对话减负 + 2 分钟破冰 + 浓缩黑磨砂临期提醒卡与轻声语音 · 最左侧 **「📚 使用手册 · 智能查」** 22 条全功能指南与一键直达 · **2–4 人活体同居小屋**：全员自主动作 + 成员今日亲密等级/字数名片 + 跨宠互动主人即时通知 + 指定收件人私密火漆邮件 · **桌面真·原地覆盖自更新**与左侧 **「💬 意见反馈」**）：
 
 | 平台 | 推荐安装包 / 入口 | 大小 | 适用环境与说明 |
 | :--- | :--- | :---: | :--- |
 | 🌐 **Web 网页版** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | 浏览器打开即玩，免安装免费领养 25 款经典+网红 3D/2D 宠物 |
-| 🍎 **macOS 桌面端** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-macOS-arm64.dmg)** | `24.9 MB` | Apple Silicon（M1–M4，macOS 12+）常驻桌面挂件 + 自动/手动更新切换 + 顶栏「爪语」快捷切换 |
-| 🪟 **Windows 桌面端** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) 常驻桌面挂件 + 自动/手动更新切换 + 系统托盘一键切换 |
+| 🍎 **macOS 桌面端** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.0/PawMuse-macOS-arm64.dmg)** | `24.3 MB` | Apple Silicon（M1–M4，macOS 12+）常驻桌面挂件 + 原地覆盖自更新 + 顶栏「爪语」快捷切换 |
+| 🪟 **Windows 桌面端** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.0/PawMuse-Windows-x64-setup.exe)** | `24.0 MB` | Windows 10 / 11 (x64) 常驻桌面挂件 + 自动/手动更新 + 系统托盘一键切换 |
 | 🎬 **官方有声宣传片** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Official-Launch-16x9.mp4)** | `1080p MP4` | 1920×1080 高清官方有声宣传片 |
-| 🔐 **完整性校验** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/SHA256SUMS.txt)** | `285 B` | 全部 Release 资产的官方 SHA-256 校验值 |
+| 🔐 **完整性校验** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.0/SHA256SUMS.txt)** | `SHA-256` | 全部 Release 资产的官方 SHA-256 校验值 |
 
 > **💡 首次安装与常驻提示**：
 > - **macOS** 首次打开如遇系统安全提醒，请前往 **「系统设置 → 隐私与安全性」** 下滑到底部点击 **「仍要打开」** 完成官方信任授权；按需开启「辅助功能」与「输入监控」即可体验全系统跨窗口键鼠同步（正文 0 字节采集）；

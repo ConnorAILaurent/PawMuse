@@ -43,17 +43,17 @@
 
 ---
 
-## 📦 Download & Try Instantly (`v2.1.7`)
+## 📦 Download & Try Instantly (`v2.2.0`)
 
-Try it right in your browser with zero installation, or download the native Tauri v2 desktop app for macOS and Windows (upgraded **PawMuse AI Daily** editorial brief aggregating live QbitAI / TechCrunch AI / Hugging Face / HN / arXiv frontier news + **15-min Daily Practice**, new 10th sidebar **System & Permissions Center** with macOS/Windows official setup guides & live notification checker, raised **200/day base bond XP cap** with tiered membership boosts **Plus 350 / Pro 500 / Ultra 800**, plus 9 Full-Stage 3D Theme Packs, Auto/Manual updates with SHA-256 verification, and the 12-dish Chef Pet theater):
+Try it right in your browser with zero installation, or download the native Tauri v2 desktop app for macOS and Windows (featuring **Lingjian v2 Light-Planner** with multi-clause Chinese NLP, gentle overload replanning, 2-min icebreaker & Espresso-Noir pet reminder card + soft voice; new leftmost **Smart Interactive User Manual** with 22 direct-action guides; **Living 2–4 Person Co-Living Room** with autonomous pet animations, live daily bond/word-count status cards, cross-pet interaction notifications & recipient-scoped AES-GCM private mail; atomic in-place desktop auto-updater; and direct in-app Feedback Inbox):
 
 | Platform | Direct Link | Size | Notes |
 | :--- | :--- | :---: | :--- |
 | 🌐 **Web App (Zero Install)** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant play in Chrome / Edge / Safari · 25 free 3D/2D pets |
-| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-macOS-arm64.dmg)** | `24.9 MB` | Apple Silicon (M1–M4, macOS 12+) · Auto/Manual updates, persistent pet & Menu Bar switcher |
-| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Windows-x64-setup.exe)** | `23.5 MB` | Windows 10 / 11 (x64) · Auto/Manual updates, persistent pet & System Tray switcher |
+| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.0/PawMuse-macOS-arm64.dmg)** | `24.3 MB` | Apple Silicon (M1–M4, macOS 12+) · Atomic in-place updates, persistent pet & Menu Bar switcher |
+| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.0/PawMuse-Windows-x64-setup.exe)** | `24.0 MB` | Windows 10 / 11 (x64) · Auto/Manual updates, persistent pet & System Tray switcher |
 | 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Official-Launch-16x9.mp4)** | `1080p MP4` | 1920×1080 Official Launch Commercial |
-| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/SHA256SUMS.txt)** | `285 B` | Official SHA-256 hashes for all release binaries |
+| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.0/SHA256SUMS.txt)** | `SHA-256` | Official SHA-256 hashes for all release binaries |
 
 > **First-Launch & Persistent Desktop Tip**:
 > - **macOS**: If macOS displays a security prompt on first launch, open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**; optionally enable Accessibility & Input Monitoring for cross-app keystroke sync (0 bytes of typed text collected).

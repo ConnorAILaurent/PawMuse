@@ -4,6 +4,47 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.2.0] — 2026-12-26
+
+### 🇨🇳 中文更新说明
+
+- **📋 「灵笺轻记」深度融入桌宠第 3 栏「今日任务」与浓缩黑磨砂临期提醒卡**：
+  - 全新 PawMuse 暖奶油×深炭黑×焦糖琥珀杂志级「今日轻记」弹窗：顶栏「心力四区预算（绿/黄/橙/红区）」×「此刻最先的一件」AI 聚焦卡，恢复性安排（健康/社交/休闲）不透支心力并受减负保护。
+  - 深度复刻原版「灵笺」自然语言理解引擎：支持整段中文口语自动拆分为多条日程（自动剥离口水词并继承日期上下文）、对话式指令（「今天好累帮我减负」「把周报挪到明天下午」）、实时具体化改写联想、一键拆出 3 个低门槛可勾选微步骤，以及内嵌 2 分钟破冰倒计时与独立「提醒节奏」页（提前提醒窗口 / 轻声语音 / 夜间免打扰）。
+  - 桌宠头顶临期提醒升级为 **浓缩黑磨砂灵动提醒卡**：高对比暖金脉冲倒计时 + 轻柔物种叫声 & 温和中文语音提醒 + 一键「完成 / 推迟10分 / 知道了」，老板键 `Alt+B` 与夜间免打扰自动静默。
+- **📚 最左侧栏新增智能「使用手册 · 智能查」**：
+  - 内置自然语言同义词意图检索引擎，支持直接搜口语问题（如「Mac 打不开怎么办」「四手联弹为什么只有一只手」「两台电脑同步会员」「怎么提醒开会」），置顶呈现精准直答卡与 **「带我去用 ↗」** 一键跳转按钮。
+  - 全面覆盖全站 8 大模块 22 条精选操作指南，附「3 分钟新手 4 步上手」「全局快捷键速查」与一键转问 AI 伴侣兜底；全部 12 项左侧导航稳固适配 1440×900 / 1280×800 视口，零滚动零裁切。
+- **🏡 2–4 人「同居小屋」全面做活（活体动作 × 今日状态名片 × 跨宠互动通知 × 私密火漆邮件）**：
+  - 房间内所有 2–4 只宠物不再静止：每只宠物自主轮换敲字微弹跳、开心蹦跳、左右串门晃动、暖毯打盹（冒 `zZ`）与可爱悬浮小台词；被互动时触发专属弹跳与粒子特效。
+  - 点击房间内任意宠物即可展开 **「宠物今日状态名片」**，实时查看其 **今日亲密度等级（V1–V10 + XP）与今日打字字数/键数**（云端心跳实时同步，支持最多 4 人真实联机）。
+  - 支持直接对他人宠物 **「摸摸头 / 喂鱼干 / 逗它玩 / 闹一闹」**，互动完成后**对方主人即时收到互动通知与桌宠冒泡提醒**，并在右侧「互动消息」栏支持一键回摸。
+  - 写信台升级 **「🔒 指定收件宠物私密邮件」**：2–4 人同居房间内采用端到端 AES-GCM 加密与收件会话隔离，私密火漆信仅发件人与指定收件主人可见。
+
+### 🇺🇸 English Release Highlights
+
+- **Deep Lingjian Light-Planner Integration & Espresso-Noir Pet Reminder Card**:
+  - Added a 4th pill (**Today's Tasks**) on Row 3 of the pet dock opening a warm editorial planner sheet with a 4-zone Heart-Energy Budget (restorative activities cost 0 energy and are protected during replanning) and a smart-ranked #1 Focus Spotlight.
+  - Multi-clause Chinese natural-language capture strips spoken fillers, splits rambling sentences into multiple structured tasks, recognizes conversational commands (e.g., overload gentle replan / move task to tomorrow), offers concrete rewrite suggestions, 1-click 3-step micro-task splitting, an inline 2-minute icebreaker timer, and a dedicated Reminder Rhythm panel (lead time, gentle voice, quiet DND hours).
+  - Upgraded approaching-deadline alerts to a sleek frosted **Espresso-Noir floating notification card** with gentle species sound + soft TTS voice and 1-click Complete / Snooze 10m actions.
+- **Smart Interactive User Manual in Left Sidebar**:
+  - New **User Manual (`使用手册 · 智能查`)** covering 22 actionable guides across all 8 modules with conversational synonym-expanded search, instant direct-jump actions, 4-step quick start, and keyboard shortcut drawer — with all 12 sidebar items fitting cleanly without scroll clipping.
+- **Living 2–4 Person Co-Living Room**:
+  - Pets in the 2- and 4-seat room now animate autonomously (typing bounce, happy hop, swaying visit, cozy nap with `zZ`, floating mini quotes, and reactive jumps on interaction).
+  - Click any pet to inspect its live **Daily Status Card** (live Bond Level V1–V10 + today's word/keystroke count synced over Cloudflare D1 for up to 4 real members).
+  - Direct cross-pet interactions (pet, feed, play, tease) push real-time interaction notifications to the other pet's owner; **Private Sealed Mail** uses AES-GCM recipient-scoped envelopes so only sender and chosen recipient owner can read private letters in multi-member rooms.
+
+---
+
+## [v2.1.9] — 2026-12-26
+
+### 🇨🇳 中文更新说明
+
+- 修复 macOS/Windows 桌面端更新覆盖机制（macOS 静默挂载 DMG + 强制校验包内 `Info.plist` + 原子原地覆盖重启；Windows 拉起安装器后优雅退出释放文件锁）。
+- 左侧栏新增「意见反馈」入口直达创始人后台反馈箱，支持实时查看采纳与上线进度。
+
+---
+
 ## [v2.1.7] — 2026-12-25
 
 ### 🇨🇳 中文更新说明
