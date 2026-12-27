@@ -4,6 +4,68 @@ All notable public releases of **PawMuse (爪语)** are documented here.
 
 ---
 
+## [v2.2.4] — 2026-12-26
+
+### 🇨🇳 中文更新说明
+
+- **💌 「AI 晨报 / 每日总结信 / 今日星运」全面接入三信使跑动递信仪式**：
+  - 在桌面悬浮操控坞点击 `🌅 AI晨报`、`✉️ 总结信` 或 `🔮 星运` 不再突兀直接弹窗，而是 **0ms 触发 3D 信使阿柴奔跑衔信递到桌前**（后台静默拉取最新实时资讯并自动注入），点击火漆信封再拆封阅读。
+- **🔮 档案与星运双向同步（填一次永不重复询问）**：
+  - 在「档案与亲密度」补齐出生日期、称呼、星座与生肖的原生内联联动；填写生日自动推算星座与生肖，此后点开 `🔮 星运` 直接触发信使递送今日运势信，无需再次填写配置页。
+- **🪟 桌面悬浮阅读浮窗彻底去除四周黑晕**：
+  - 透明悬浮模式下打开 `今日轻记`、`AI 晨报`、`总结信`、`星运` 与 `小屋私信` 时，外层背景改为完全透明且关闭全屏高斯模糊，窗口尺寸紧贴内容卡片并自动暂隐底部桌宠，阅读清爽无遮挡。
+- **🤫 15 分钟真静音持久化 & 🎹 钢琴循环永久免打扰**：
+  - 点击「静音 15 分钟」持久化写入免打扰截止时间戳，全面静默主动搭话、打字吃零食气泡、连删安抚、看剧弹幕与钢琴提示，并在操控坞顶栏显示 `🤫 Xm` 倒计时徽标；钢琴曲播完点击 **「继续循环 · 不再提醒」** 后永久静默该曲循环弹窗。
+- **🎙️ 4 套系统原生神经语音播报引擎（告别机械合成音）**：
+  - macOS 新增 `AVFoundation` 原生桥接直调系统高自然度神经人声，Windows 自动优选 Edge/Microsoft Natural 神经声库，提供 4 套精调预设随时切换与试听：
+    - `🎀 豆包感 · 温柔女声`（macOS Siri Linfei / Windows Xiaoxiao Natural）
+    - `🎙️ Gemini Live 感 · 磁性男声`（macOS Gryphon Li-Mu / Windows Yunxi Natural）
+    - `🌸 清甜治愈 · 软糯女声`（Shufen / Xiaoyi）
+    - `☕ 深夜电台 · 温润男声`（Chenghan / Yunjian）
+- **🛡️ 45% 小缩放气泡防顶边裁切 & Windows `<25 MiB` CI 实机安装闭环**：
+  - 新增 `bubble-card` 动态扩窗分级与 `top: 8px` 安全钳位，彻底根治小缩放下主动气泡被顶边截断问题；Windows NSIS 安装包内嵌 WebView2 引导稳定控制在 `22.0 MB` 并通过 GitHub Actions 实机安装、启动与卸载全链路烟雾测试。
+
+### 🇺🇸 English Release Highlights
+
+- **3-Letter Courier Delivery Ceremony**: Clicking **AI Morning Brief**, **Daily Summary**, or **Daily Horoscope** in the floating dock now triggers an instant 0ms Courier Shiba animation carrying a wax-sealed envelope (live data fetched in the background) before unfolding to read.
+- **Bi-Directional Profile ↔ Horoscope Sync**: Setting birthday/zodiac once in Pet Profile automatically persists and skips repeat horoscope setup dialogs.
+- **Zero-Halo Transparent Floating Modals**: Floating reading cards (Lingjian Planner, Morning Brief, Summary, Horoscope, Private Mail) now render with fully transparent backdrops and zero dark blur halo around the card edges.
+- **Persistent 15-Minute Mute & Permanent Silent Piano Loop**: Muting for 15 minutes persists across auto bubbles with a live `🤫 Xm` badge; clicking **Keep Looping · Don't Ask Again** permanently silences end-of-track prompts.
+- **4 Studio-Tuned Native Neural Voices**: Added native macOS `AVFoundation` neural TTS bridging and Windows Natural voice selection featuring **Doubao-style Warm Female**, **Gemini-Live-style Resonant Male**, **Sweet Cozy Female**, and **Late-Night Radio Male**.
+- **Top-Safe Bubble Clamping & CI-Verified Windows Installer**: Fixed top-edge clipping on 45% compact scale and verified the `22.0 MB` Windows x64 installer through automated install/launch/uninstall CI checks.
+
+---
+
+## [v2.2.3] — 2026-12-26
+
+### 🇨🇳 中文更新说明
+
+- **🎛️ 桌面悬浮操控栏重构为 318px 苹果磨砂统一控制卡**：
+  - 将原本分散拉宽的三条胶囊栏整合为紧凑对称的 `318px` 磨砂玻璃控制卡，操作区集中、间距克制、手势顺手。
+- **🧩 6 大悬浮气泡弹窗顶边稳态定位与防遮挡**：
+  - 重构 `逗 / 喂 / 切宠 / 琴 / 聊 / 玩法` 全部 6 个悬浮面板的动态扩窗与顶边安全锚定，确保展开面板时下方完整露出 3D 小柴犬，零截断零重叠。
+
+### 🇺🇸 English Release Highlights
+
+- **Unified 318px Apple-HIG Frosted Floating Control Deck**: Consolidated the three wide pill bars into one compact, balanced frosted glass control card.
+- **Viewport-Safe Top-Anchored Popovers**: All 6 floating popovers (Toys, Snacks, Switch Pet, Piano, Chat, More Play) auto-expand cleanly with zero clipping while keeping the 3D pet unobstructed below.
+
+---
+
+## [v2.2.2] — 2026-12-26
+
+### 🇨🇳 中文更新说明
+
+- **📐 桌面透明悬浮窗待机面积缩减 84.7% & 三态收起模式**：
+  - 重构透明悬浮窗按需动态扩缩机制，日常待机窗口从 `476×544` 收缩至紧贴宠物的约 `216×184`（不再存在上方数百像素透明误挡区域，彻底避免遮挡微信/浏览器点击）；
+  - 新增操控坞 **自动收起 / 手动收起 / 始终展开** 三态切换，并修复物理抽签卷轴顶部裁切问题。
+
+### 🇺🇸 English Release Highlights
+
+- **84.7% Smaller Idle Transparent Floating Footprint**: Dynamic on-demand window sizing shrinks the idle desktop pet window to `~216×184` so invisible hitboxes never block clicks on underlying apps, paired with **Auto / Manual / Always-Open** dock modes and full viewport-safe fortune scrolls.
+
+---
+
 ## [v2.2.1] — 2026-12-26
 
 ### 🇨🇳 中文更新说明

@@ -1,159 +1,210 @@
 <div align="center">
 
-<img src="assets/poster-showcase.jpg" alt="PawMuse — Live 3D Desktop AI Companion" width="100%" />
+<img src="assets/hero-cover.png" alt="PawMuse v2.2.4 · Interactive 3D Desktop Companion" width="100%" />
 
-<h1>🐾 PawMuse (爪语)</h1>
+<h1>🐾 PawMuse</h1>
 
-<p><strong>A live 3D/2D desktop AI companion that tracks your cursor, plays four-hand Yamaha C5 piano duets as you type, delivers daily AI morning & evening briefs, and lets up to 4 friends share a synced cloud dorm.</strong></p>
+<p><strong>A living 3D desktop companion that follows your cursor, plays live Yamaha C5 four-hand piano duets as you type, trots over with wax-sealed daily briefs, speaks in native neural voices, and shares a 4-seat live 3D room with friends.</strong></p>
 
 <p>
   <a href="README.md"><strong>简体中文</strong></a> · <strong>English</strong> ·
   <a href="docs/USER_GUIDE.en.md">📖 User Guide</a> ·
-  <a href="docs/PRIVACY.md">🔒 Privacy First</a> ·
+  <a href="docs/WINDOWS_INSTALL_GUIDE.md">🪟 Windows Guide</a> ·
+  <a href="docs/PRIVACY.md">🔒 Privacy</a> ·
   <a href="CHANGELOG.md">📝 Changelog</a>
 </p>
 
 <p>
-  <a href="https://pawmuse.feixucoffee.xyz"><img src="https://img.shields.io/badge/🌐_Try_Web_App_Free-pawmuse.feixucoffee.xyz-f59e0b?style=for-the-badge" alt="Web Live Demo" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://img.shields.io/github/v/release/ConnorAILaurent/PawMuse?label=Release&color=2563eb&style=for-the-badge" alt="Latest Release" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://img.shields.io/badge/macOS-Apple_Silicon_.dmg-111827?style=for-the-badge&logo=apple" alt="macOS arm64" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://img.shields.io/badge/Windows-x64_.exe-0284c7?style=for-the-badge&logo=windows" alt="Windows x64" /></a>
+  <a href="https://pawmuse.feixucoffee.xyz"><img src="https://img.shields.io/badge/🌐_Try_in_Browser-pawmuse.feixucoffee.xyz-f59e0b?style=for-the-badge" alt="Web Live Demo" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://img.shields.io/github/v/release/ConnorAILaurent/PawMuse?label=Latest&color=2563eb&style=for-the-badge" alt="Latest Release" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-macOS-arm64.dmg"><img src="https://img.shields.io/badge/macOS-Apple_Silicon_.dmg_(24.3MB)-111827?style=for-the-badge&logo=apple" alt="macOS arm64" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-Windows-x64-setup.exe"><img src="https://img.shields.io/badge/Windows-x64_.exe_(22.0MB)-0284c7?style=for-the-badge&logo=windows" alt="Windows x64" /></a>
 </p>
 
 <p>
   <a href="https://github.com/ConnorAILaurent/PawMuse/stargazers"><img src="https://img.shields.io/github/stars/ConnorAILaurent/PawMuse?style=flat-square&color=fbbf24" alt="GitHub Stars" /></a>
   <a href="https://github.com/ConnorAILaurent/PawMuse/releases"><img src="https://img.shields.io/github/downloads/ConnorAILaurent/PawMuse/total?style=flat-square&color=10b981&label=Downloads" alt="Total Downloads" /></a>
-  <img src="https://img.shields.io/badge/Free_Starter-24_Pets_%2B_AI_Briefs_Forever-ec4899?style=flat-square" alt="Free Starter" />
-  <img src="https://img.shields.io/badge/Privacy-0_Bytes_Keystroke_Text_Uploaded-16a34a?style=flat-square" alt="Local First" />
+  <img src="https://img.shields.io/badge/Pricing-25_Free_Pets_·_$0_to_Start-ec4899?style=flat-square" alt="Pricing" />
+  <img src="https://img.shields.io/badge/Privacy-0_Bytes_Typed_Text_Uploaded-16a34a?style=flat-square" alt="Local First" />
 </p>
 
 <br />
 
-<img src="assets/preview-demo.gif" alt="PawMuse Live Interactive Preview" width="92%" />
+<img src="assets/preview-demo.gif" alt="PawMuse v2.2.4 Live 3-Act Demo: 3D Piano Duet, Compact Floating Deck & Courier Delivery, 4-Pet Live 3D Co-Living Room" width="92%" />
 
 <p>
-  🎬 <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Official-Launch-16x9.mp4"><strong>Watch / Download Official Launch Film (1080p MP4)</strong></a>
-  &nbsp;·&nbsp;
-  ⭐ Enjoying PawMuse? Give us a <strong>Star</strong> to support indie development!
+  <sub>Live Capture (v2.2.4): Dual 3D Four-Hand Piano Duet & Feeding → 318px Frosted Floating Deck & Courier Shiba Letter Delivery → 4-Seat Live Three.js 3D Co-Living Room</sub>
 </p>
 
 </div>
 
-> **Language Note**: PawMuse's application UI is currently in **Simplified Chinese** with clear visual icons throughout. Complete English documentation and button guides are provided in **[docs/USER_GUIDE.en.md](docs/USER_GUIDE.en.md)**, and full English UI localization is on our roadmap (upvote via Issues!).
-
 ---
 
-## 📦 Download & Try Instantly (`v2.2.0`)
+## ✨ What's New in v2.2.4
 
-Try it right in your browser with zero installation, or download the native Tauri v2 desktop app for macOS and Windows (featuring **Lingjian v2 Light-Planner** with multi-clause Chinese NLP, gentle overload replanning, 2-min icebreaker & Espresso-Noir pet reminder card + soft voice; new leftmost **Smart Interactive User Manual** with 22 direct-action guides; **Living 2–4 Person Co-Living Room** with autonomous pet animations, live daily bond/word-count status cards, cross-pet interaction notifications & recipient-scoped AES-GCM private mail; atomic in-place desktop auto-updater; and direct in-app Feedback Inbox):
-
-| Platform | Direct Link | Size | Notes |
-| :--- | :--- | :---: | :--- |
-| 🌐 **Web App (Zero Install)** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant play in Chrome / Edge / Safari · 25 free 3D/2D pets |
-| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.0/PawMuse-macOS-arm64.dmg)** | `24.3 MB` | Apple Silicon (M1–M4, macOS 12+) · Atomic in-place updates, persistent pet & Menu Bar switcher |
-| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.0/PawMuse-Windows-x64-setup.exe)** | `24.0 MB` | Windows 10 / 11 (x64) · Auto/Manual updates, persistent pet & System Tray switcher |
-| 🎬 **Launch Film** | **[PawMuse-Official-Launch-16x9.mp4](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.1.7/PawMuse-Official-Launch-16x9.mp4)** | `1080p MP4` | 1920×1080 Official Launch Commercial |
-| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.0/SHA256SUMS.txt)** | `SHA-256` | Official SHA-256 hashes for all release binaries |
-
-> **First-Launch & Persistent Desktop Tip**:
-> - **macOS**: If macOS displays a security prompt on first launch, open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**; optionally enable Accessibility & Input Monitoring for cross-app keystroke sync (0 bytes of typed text collected).
-> - **Windows**: If Windows SmartScreen appears, click **More info → Run anyway**. On newer Windows 11 PCs showing **"Smart App Control blocked an app that may be unsafe"**, either install **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** directly as an Edge/Chrome desktop app (zero blocks, synced account) or follow **[docs/WINDOWS_INSTALL_GUIDE.md](docs/WINDOWS_INSTALL_GUIDE.md)** to adjust Smart App Control in Windows Security before running the native installer.
-> - Minimizing (`-`) or closing (`×`) the Studio window automatically pins the pet to your desktop bottom-right across all workspaces; use the **macOS Top Menu Bar (`爪语`)** or **Windows System Tray** to switch modes or quit anytime.
-> - Full walkthrough with Chinese-to-English button mappings: **[docs/USER_GUIDE.en.md](docs/USER_GUIDE.en.md)**.
-
----
-
-## 🌟 6 Pillars · 23 Live Features at a Glance
-
-PawMuse goes far beyond a static desktop sticker — combining **AI information briefs, acoustic focus flow, instant desk stress-relief, live 3D companionship, 4-friend cloud dorms, and local-first daily reflection**:
-
-<div align="center">
-  <img src="assets/ecosystem-map.jpg" alt="PawMuse 6-Pillar Feature Ecosystem" width="96%" />
-</div>
-
-<br />
-
-| Pillar | Purpose | Highlight Features |
-| :--- | :--- | :--- |
-| **01 · AI Frontier Brief** | Stay ahead every morning without doomscrolling | 🐕 **Courier Shiba Daily AI Brief** · ⚡ **15-Minute Micro-Action Breakdown** · 📄 **0-Credit Vector PDF Export** |
-| **02 · Focus & Flow** | Make deep work tactile and rhythmic | 🎹 **Real Yamaha C5 Four-Hand Piano Duet** · ⏱ **Focus Pact & Pomodoro** · 🔔 **4 Honest Desktop Rhythm Reminders** · ✨ **AI Rewrite / Polish** |
-| **03 · Desk Stress-Relief** | Recharge in 60 seconds during breaks | 🎋 **3-Stage Physical Fortune Tube Ritual** · 🪵 **Cyber Woodfish (`+1 Merit`)** · 🧶 **7 Physics Toys (Laser Chase) & 20s Bug-Zapper** · 🕶️ **0.15s Boss-Key & Mini Sketchpad** |
-| **04 · Emotional Bond** | True life-like presence on your desk | 🐾 **36 Live 3D Clay & 2D Hand-Drawn Pets** · 📸 **Local-First Real Pet Photo → 3D Clone (0 Bytes Default)** · 🎩 **74-Piece Full-3D DIY Wardrobe** · 🍗 **2.38× 10-Dish 3D Food Feeding & 3/4 Sculpted 3D Petting Hand (`V1–V10` Long-Term Bond Center)** |
-| **05 · Social Connection** | Stay close to partners & roommates across devices | 🏠 **2-Seat / 4-Seat Shared Cloud Dorm** · ☁️ **Cloudflare Workers + D1 Live Sync** · 📒 **4-Pet Activities & Shared Diary** · 💌 **Pocket Wax-Sealed Secret Letters** |
-| **06 · Daily Reflection** | Warm nightly closure with zero privacy fear | 🌙 **23:00 Daily / Weekly / Monthly Recap Cards** · 🔒 **Local Memory (0 Bytes Text Uploaded)** · 🔮 **Daily Horoscope & Zodiac** · 🎂 **Birthday Wishes** |
-
----
-
-## 🖼️ Showcase Gallery
+Recent releases rebuilt PawMuse around **zero-distraction desktop presence, tactile ceremony, native neural speech, and full 3D co-living**:
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <img src="assets/poster-companion.jpg" alt="Warm Desk Companion Render" /><br />
-      <sub><strong>Warm 3D Desk Presence · Reactive Eye & Paw Sync</strong></sub>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/demo-floating-v224.gif" alt="v2.2.4 Compact Floating Control Deck, Courier Delivery & Zero-Halo Planner" width="100%" /><br />
+      <sub><strong>318px Frosted Floating Deck × Courier Delivery × Zero-Halo Daily Planner</strong></sub>
     </td>
-    <td width="50%" align="center">
-      <img src="assets/poster-duet.jpg" alt="Mechanical Switch to Grand Piano Duet" /><br />
-      <sub><strong>Real Yamaha C5 Concert Grand Sampling (Salamander v3)</strong></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/screen-landing-3d.jpg" alt="PawMuse 3D Shiba Inu Live Web Stage" /><br />
-      <sub><strong>Live Web & Desktop Stage · Real-Time Three.js 3D Shiba</strong></sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/screen-photo-3d.jpg" alt="Real Pet Photo to 3D Clone Studio" /><br />
-      <sub><strong>0.1s On-Device Photo-to-3D Clone (Photo Never Leaves Device)</strong></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/cloud-sync-arch.jpg" alt="4-Seat Cloud Dorm Architecture" /><br />
-      <sub><strong>4-Seat Dorm Sync via Cloudflare Workers & D1</strong></sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/screen-dorm-4pet.jpg" alt="4-Pet Shared Dorm & Check-In Roster" /><br />
-      <sub><strong>Shared Dorm Roster, 4-Pet Quartet & Auto-Logged Diary</strong></sub>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/demo-coliving-3d.gif" alt="v2.2.4 4-Seat Live Three.js 3D Co-Living Room" width="100%" /><br />
+      <sub><strong>2–4 Person Live 3D Co-Living Room × 3D Petting / Bear Chef / Yarn Ball</strong></sub>
     </td>
   </tr>
 </table>
 
----
-
-## 🔒 Local-First Privacy Guarantee
-
-- **0 Bytes of Typed Text Uploaded**: Keystroke animations, piano duets, and daily typing counts observe rhythm only — never your passwords, chats, code, or documents.
-- **On-Device Photo-to-3D Extraction by Default (`0 Bytes` Uploaded)**: Your real pet photos are analyzed locally on Canvas by default and never leave your machine; optional `<=384px` stateless cloud refinement runs only when explicitly opted in and is never stored on disk.
-- **Bring Your Own Key (BYOK)**: Use your own AI API key anytime with zero restrictions.
-- Full details: **[docs/PRIVACY.md](docs/PRIVACY.md)**.
+- **📐 84.7% Smaller Floating Footprint & Unified 318px Apple-HIG Control Deck**: Idle transparent window shrinks to `~216×184` so invisible bounds never block clicks on underlying apps, with **Auto / Manual / Always-Open** dock modes and top-safe popovers that keep your 3D pet unobstructed.
+- **💌 3-Letter Courier Delivery Ceremony & Zero-Halo Floating Cards**: Triggering **AI Morning Brief**, **Daily Summary**, or **Horoscope** sends a 3D Courier Shiba trotting over with a wax-sealed envelope (0ms visual start, live fetch in background) before unfolding into a crisp zero-halo reading card. Profile birthday & zodiac sync automatically so horoscope setup is never asked twice.
+- **🎙️ 4 Studio-Tuned Native Neural Voices**: Direct macOS `AVFoundation` Siri/Gryphon neural voice bridging and Windows Natural speech selection — choose from **Doubao-Style Warm Female**, **Gemini-Live-Style Resonant Male**, **Sweet Cozy Female**, and **Late-Night Radio Male**.
+- **📋 Lingjian Daily Task Planner × Persistent 15-Min Mute × Silent Piano Loop**: Capture multi-task plans from one natural sentence with a 4-zone energy budget; mute all auto-bubbles for 15 minutes with a persistent timer pill; loop piano tracks indefinitely without interruption prompts.
+- **🏡 Live 2–4 Person Three.js 3D Co-Living Room**: Every roommate's pet runs live in real-time 3D WebGL with live bond & daily word-count cards, cross-screen 3D petting hands, 3D Bear Chef feeding, spinning coral yarn balls, instant owner alerts, and AES-GCM encrypted private mail.
 
 ---
 
-## 💎 Fair, Indie-Friendly Pricing (Free Forever Starter)
+## 📦 Download & Try Now (v2.2.4)
 
-- **Free Forever (`¥0`)**: Zero-install Web app · 24 classic 3D/2D pets · 6 verified piano tracks · V1–V10 free long-term bond progression unlocks · Daily AI Morning Brief PDF · Nightly summary · Unlimited BYOK.
-- **Left-Aligned Bazaar & Multi-Item Shopping Cart** (synced across up to 2 personal devices):
-  - **8-Category Left-Aligned Bazaar & Multi-Item Cart from `¥0.99` (New Boutique Releases Excluded from Ultra)**: 3 China-viral 3D Boutique Pets (Golden Snub-Nosed Monkey / White Tiger / Snow Leopard, `¥6.90` bundle + free Screaming Marmot for all — **40 live pets total**, each with custom gentle bio-acoustic petting vocalizations!), 6 Epic 3D Evolution Forms (new Cyber Auspicious Dragon & Six-Wing Seraph Angel, `¥19.90` bundle), 5 3D Luxury Desk Stages (new Chinese Bamboo Teahouse & Star Capsule Viewport, `¥14.90` bundle), 4 Super Features (new Permanent 2× Bond Turbo Aura `+300` daily cap, 4-Dialect Voice Pack, Dual Desk Buddy & 6 AI Personas), 9 Themes, 8 Sounds, 6 VFX, 74 Wardrobe Items, **47 full-duet Piano tracks** (including Liszt Hungarian Rhapsodies No. 3/6/2, La Campanella, Liebestraum No. 3 & Chopin masterpieces across 4 play modes) & 4 luxury feasts — all with **10-second live 3D trial & atomic shopping cart checkout**.
-  - **Plus `¥4.90/30d`** (120 AI credits + all 36 pets + 47 songs + 3 curated themes + featured sound/VFX) · **Pro `¥7.90`** · **`¥16.90` Ultra Lifetime Cap** (one-time, never renews — unlocks all 36 pets, 47 songs, 5 curated themes, 2 3D luxury stages, 8 sound packs, 6 VFX packs, Sakura Form + 6 AI Personas, 12 clone slots, 4-seat dorm deed, and 300 AI credits; existing legacy Ultra owners keep 100% of their original perks).
-- **Earn Pro for Free**: Share your invite code — every **5 new friends** earns a **free 30-day Pro voucher** (repeatable).
+| Platform | Download / Link | Size | Environment & Highlights |
+| :--- | :--- | :---: | :--- |
+| 🌐 **Web App** | **[pawmuse.feixucoffee.xyz](https://pawmuse.feixucoffee.xyz)** | `0 MB` | Instant browser launch, zero install, 25 free live 3D/2D pets |
+| 🍎 **macOS Desktop** | **[PawMuse-macOS-arm64.dmg](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-macOS-arm64.dmg)** | `24.3 MB` | Apple Silicon (M1–M4, macOS 12+) native neural TTS, compact floating dock & silent in-place updates |
+| 🪟 **Windows Desktop** | **[PawMuse-Windows-x64-setup.exe](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-Windows-x64-setup.exe)** | `22.0 MB` | Windows 10/11 x64 (embedded WebView2 bootstrapper, no Node/Rust needed, CI install/launch verified) |
+| 🔐 **Checksums** | **[SHA256SUMS.txt](https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/SHA256SUMS.txt)** | `SHA-256` | Official SHA-256 hashes for all `v2.2.4` installers |
+
+> **First-Launch Tips**: See **[📖 Complete English User Guide](docs/USER_GUIDE.en.md)** and **[🪟 Windows Install Guide](docs/WINDOWS_INSTALL_GUIDE.md)** for macOS Privacy & Security approval, Windows 11 Smart App Control tips, and Menu Bar / System Tray controls.
 
 ---
 
-## 🗺️ Roadmap & Feature Wishes
+## 🌟 6 Core Pillars (v2.2.4)
 
-- [x] 36 Live 3D/2D pets with real-time eye tracking & paw physics + 74 full-3D wardrobe items
-- [x] Real Yamaha C5 full-library four-hand piano duet + 47 verified master tracks (Liszt Hungarian Rhapsodies 3/6/2, La Campanella, Chopin suite) + 4 play modes + 40-species gentle petting vocalizer + 3-row daily brief/summary/horoscope dock
-- [x] Epic 3D Evolution Forms, 3D Desk Stages, Dual Desk Buddy & Atomic Shopping Cart
-- [x] Daily AI Morning Brief PDF + 23:00 Local Evening Recap + Horoscope
-- [x] 4-Seat Shared Cloud Dorm + Pocket Wax-Sealed Letters
-- [x] Native macOS (`arm64`) & Windows (`x64`) desktop apps with in-app update checker
-- [ ] Full English UI localization (i18n)
-- [ ] macOS Intel (`x64`) & Linux (`AppImage`) builds
-- [ ] Community-voted new 3D pets
+<div align="center">
+  <img src="assets/ecosystem-map.jpg" alt="PawMuse v2.2.4 Full 6-Pillar Ecosystem Panorama" width="98%" />
+</div>
 
-> **Want a new pet or English UI sooner?** 👉 **[Open a Feature / Pet Request](https://github.com/ConnorAILaurent/PawMuse/issues/new/choose)**
-> If PawMuse brought a smile to your desk, please consider leaving a **⭐ Star**!
+<br />
+
+| Pillar | What It Solves | Verified v2.2.4 Capabilities |
+| :--- | :--- | :--- |
+| **01 · Living 3D Pets & Chef Bistro** | Static widgets lose charm quickly | **40** soft-clay 3D & 2D hand-drawn pets (**25 free forever**) · **0.1s on-device Photo-to-3D Clone** · **74** full-3D accessories · **9** immersive theme packs · **12** live 3D Bear Chef dishes & sculpted 3D petting hand |
+| **02 · Acoustic Keyboard & Piano Duets** | Repetitive typing feels dull | **47** Yamaha C5 sampled tracks (Liszt *Hungarian Rhapsodies*, Chopin, anime & pop) · Right-hand melody + pet left-paw harmonies · **4 play modes** + Concert Stage (`Alt+Shift+P`) · Permanent silent loop |
+| **03 · Compact Floating Deck & Ceremony** | Oversized floating overlays block apps | `~216×184` idle footprint (**-84.7% area**) · **318px** frosted control deck · Auto/Manual/Always modes · 3-letter Courier Shiba handoff · Zero-halo modals · Persistent 15-min mute |
+| **04 · Native Neural Voices & Planner** | Robotic alerts & heavy task apps | **4 native neural voices** (Doubao-style female, Gemini-Live-style male, etc.) · **Lingjian Planner** natural-language task splitting · **22** searchable manual guides · Vector PDF AI Morning Brief |
+| **05 · 2–4 Person Live 3D Co-Living** | Remote partners & study buddies work solo | Full **Three.js 3D** shared room · Live bond (V1–V10) & word-count status cards · Cross-screen 3D petting, feeding & yarn play with owner alerts · End-to-end encrypted private wax-sealed mail |
+| **06 · Local-First Privacy & Light Footprint** | Keylogger fears & heavy Electron RAM | **0 bytes typed text uploaded** · On-device photo cloning by default · **BYOK** (Bring Your Own API Key) · `0.15s` Boss-Key stealth · **Tauri v2 (Rust)** `22–24 MB` native installers |
+
+---
+
+## 🖼️ Posters & v2.2.4 Live App Gallery
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/poster-floating-desk.jpg" alt="PawMuse Compact Desktop Floating Companion & Courier Poster" /><br />
+      <sub><strong>Desktop Presence · Soft-Clay 3D Shiba & Golden Courier Envelope</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/poster-coliving-room.jpg" alt="PawMuse 4-Pet Live 3D Co-Living Diorama Poster" /><br />
+      <sub><strong>4-Seat Live 3D Room · Piano, Yarn Ball, Sealed Letters & Bear Chef</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screen-landing-3d.jpg" alt="PawMuse v2.2.4 Live Dual 3D Stage & Wardrobe" /><br />
+      <sub><strong>v2.2.4 Live UI · Dual 3D Four-Hand Stage & 74-Piece 3D Wardrobe</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screen-floating-v224.jpg" alt="PawMuse v2.2.4 Zero-Halo Floating Planner & 318px Frosted Deck" /><br />
+      <sub><strong>v2.2.4 Live UI · Zero-Halo Floating Planner (4 Neural Voices) & 318px Deck</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screen-dorm-4pet.jpg" alt="PawMuse v2.2.4 4-Seat Live Three.js 3D Co-Living Room" /><br />
+      <sub><strong>v2.2.4 Live UI · 4-Seat Three.js 3D Co-Living Room & Cross-Pet Actions</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screen-studio-voices.jpg" alt="PawMuse v2.2.4 Native Neural Voices & Silent Auto-Update Panel" /><br />
+      <sub><strong>v2.2.4 Live UI · 4 Native Neural Voices & Auto/Manual Update Controls</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screen-photo-3d.jpg" alt="PawMuse v2.2.4 On-Device Photo-to-3D Clone Studio" /><br />
+      <sub><strong>v2.2.4 Live UI · 0.1s On-Device Real Pet Photo-to-3D Clone Studio</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/cloud-sync-arch.jpg" alt="Cloudflare Workers + D1 Co-Living Sync Architecture" /><br />
+      <sub><strong>Sync Architecture · Pairing Code over Cloudflare Workers + D1</strong></sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>🎨 View More Theme Posters (Acoustic Duet / Holographic Clone / Desk Showcase)</summary>
+<br />
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/poster-duet.jpg" alt="Yamaha C5 Mechanical Keyboard Piano Duet Poster" /><br />
+      <sub><strong>Type to Play · Yamaha C5 Concert Grand Sampling</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/poster-clone.jpg" alt="On-Device Holographic 3D Pet Clone Poster" /><br />
+      <sub><strong>Photo-to-3D · Zero-Upload Local Feature Extraction</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/poster-showcase.jpg" alt="3D Blind-Box Pets Desk Showcase" /><br />
+      <sub><strong>Soft-Clay Craft · 40 Live 3D/2D Companions</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/poster-companion.jpg" alt="Warm Desk Companion Poster" /><br />
+      <sub><strong>Warm Companionship · Calm Focus Anchor</strong></sub>
+    </td>
+  </tr>
+</table>
+</details>
+
+---
+
+## 🔒 Privacy & Local-First Guarantee
+
+- **`0 Bytes` of Typed Text Uploaded**: Keystroke animations, piano harmonies, and daily counts observe timing and totals only — never passwords, chats, or code content.
+- **On-Device Photo Cloning by Default**: Real pet photos are analyzed locally on Canvas (`0 bytes` sent out); optional cloud refinement (`<=384px` stateless thumbnail) is strictly opt-in.
+- **Permanent BYOK Support**: Bring your own OpenAI-compatible or Gemini API key with zero lock-in. See **[Privacy Statement](docs/PRIVACY.md)**.
+
+---
+
+## 💎 Transparent Pricing (Start Free, No Dark-Pattern Subscriptions)
+
+- **Free Forever (`¥0`)**: Web & Desktop access · **25 classic & viral 3D/2D pets** · Free piano duet tracks · Daily AI Morning Brief vector PDF · Lingjian Daily Planner & 4 native neural voices · **V1–V10** bond progression (`200 XP/day` base cap) · 2-seat live 3D Co-Living Room · Unlimited BYOK.
+- **Optional Upgrades & 8-Category Bazaar** *(synced across Web/macOS/Windows on up to 2 personal devices, with shopping cart checkout & 10s live previews)*:
+  - **Plus (`¥4.90 / 30d`)**: `120` cloud AI credits + full 36 pets & 47 piano tracks + `350 XP/day` bond cap;
+  - **Pro Buyout (`¥7.90`)**: Permanent unlock of 36 pets & all 47 piano tracks + `500 XP/day` bond cap;
+  - **Ultra Lifetime (`¥16.90`)**: One-time lifetime cap — `300` non-expiring AI credits + 36 pets + 47 tracks + 5 theme packs + 2 luxury 3D stages + 12 clone slots + 4-seat room deed + `800 XP/day` bond cap;
+  - **Bazaar Add-ons (`¥0.99+`)**: 3 viral boutique 3D pets, 6 epic 3D forms, 5 luxury 3D stages, 9 theme packs, 74 wardrobe items, and fun sound/VFX packs;
+  - **🎁 Free 30-Day Pro via Referrals**: Invite 5 new friends with your referral code to earn a free 30-day Pro voucher.
+
+---
+
+## 🗺️ Roadmap & Community Requests
+
+- [x] 40 live 3D soft-clay & 2D pets + 74 full-3D wardrobe accessories + 12 live 3D Bear Chef dishes
+- [x] 47 Yamaha C5 four-hand piano tracks (Liszt, Chopin, anime & pop) + permanent silent loop
+- [x] Compact 318px frosted floating control deck (-84.7% area) + 3-letter courier delivery + zero-halo modals
+- [x] 4 native neural TTS voices + Lingjian daily planner + persistent 15-min mute
+- [x] 2–4 person full live Three.js 3D Co-Living Room + encrypted private wax-sealed mail
+- [x] 22-entry smart manual + native macOS (`arm64`) & Windows (`x64`) silent in-place updater
+- [ ] macOS Intel (`x64`) & Linux (`AppImage`) native desktop builds
+- [ ] Full English UI Localization
+- [ ] Community-voted next wave of 3D pets
+
+> **Want a specific pet on your desk?** 👉 **[Request a Pet / Feature](https://github.com/ConnorAILaurent/PawMuse/issues/new/choose)**  
+> If PawMuse brought a smile to your workday, consider dropping a **⭐ Star**!
 
 ---
 
