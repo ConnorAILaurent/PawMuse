@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-cover.png" alt="PawMuse v2.2.4 · Interactive 3D Desktop Companion" width="100%" />
+<img src="assets/hero-cover.jpg" alt="PawMuse v2.2.4 · Interactive 3D Desktop Companion" width="100%" />
 
 <h1>🐾 PawMuse</h1>
 
@@ -15,17 +15,16 @@
 </p>
 
 <p>
-  <a href="https://pawmuse.feixucoffee.xyz"><img src="https://img.shields.io/badge/🌐_Try_in_Browser-pawmuse.feixucoffee.xyz-f59e0b?style=for-the-badge" alt="Web Live Demo" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://img.shields.io/github/v/release/ConnorAILaurent/PawMuse?label=Latest&color=2563eb&style=for-the-badge" alt="Latest Release" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-macOS-arm64.dmg"><img src="https://img.shields.io/badge/macOS-Apple_Silicon_.dmg_(24.3MB)-111827?style=for-the-badge&logo=apple" alt="macOS arm64" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-Windows-x64-setup.exe"><img src="https://img.shields.io/badge/Windows-x64_.exe_(22.0MB)-0284c7?style=for-the-badge&logo=windows" alt="Windows x64" /></a>
+  <a href="https://pawmuse.feixucoffee.xyz"><img src="assets/badges/web-en.svg" alt="Web Live Demo" height="28" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-macOS-arm64.dmg"><img src="assets/badges/macos.svg" alt="macOS arm64" height="28" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-Windows-x64-setup.exe"><img src="assets/badges/windows.svg" alt="Windows x64" height="28" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/stargazers"><img src="https://img.shields.io/github/stars/ConnorAILaurent/PawMuse?style=flat-square&color=fbbf24" alt="GitHub Stars" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases"><img src="https://img.shields.io/github/downloads/ConnorAILaurent/PawMuse/total?style=flat-square&color=10b981&label=Downloads" alt="Total Downloads" /></a>
-  <img src="https://img.shields.io/badge/Pricing-25_Free_Pets_·_$0_to_Start-ec4899?style=flat-square" alt="Pricing" />
-  <img src="https://img.shields.io/badge/Privacy-0_Bytes_Typed_Text_Uploaded-16a34a?style=flat-square" alt="Local First" />
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://badgen.net/github/release/ConnorAILaurent/PawMuse?color=2563eb&label=Release" alt="Latest Release" height="22" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/stargazers"><img src="https://badgen.net/github/stars/ConnorAILaurent/PawMuse?color=f59e0b&label=Stars" alt="GitHub Stars" height="22" /></a>
+  <img src="assets/badges/pricing-en.svg" alt="Pricing" height="22" />
+  <img src="assets/badges/privacy-en.svg" alt="Local First" height="22" />
 </p>
 
 <br />

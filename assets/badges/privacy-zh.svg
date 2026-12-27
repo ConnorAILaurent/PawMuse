@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="22" viewBox="0 0 232 22" role="img" aria-label="隐私底线: 打字正文 0 字节上云">
+  <defs>
+    <linearGradient id="g" x2="0" y2="100%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".14"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="232" height="22" rx="4" fill="#fff"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="80" height="22" fill="#334155"/>
+    <rect x="80" width="152" height="22" fill="#16a34a"/>
+    <rect width="232" height="22" fill="url(#g)"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB',sans-serif" font-size="11" font-weight="600">
+    <text x="40.0" y="14.7">隐私底线</text>
+    <text x="156.0" y="14.7">打字正文 0 字节上云</text>
+  </g>
+</svg>

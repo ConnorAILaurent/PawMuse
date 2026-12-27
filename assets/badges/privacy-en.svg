@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="303" height="22" viewBox="0 0 303 22" role="img" aria-label="Privacy: 0 Bytes Typed Text Uploaded">
+  <defs>
+    <linearGradient id="g" x2="0" y2="100%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".14"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="303" height="22" rx="4" fill="#fff"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="78" height="22" fill="#334155"/>
+    <rect x="78" width="225" height="22" fill="#16a34a"/>
+    <rect width="303" height="22" fill="url(#g)"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB',sans-serif" font-size="11" font-weight="600">
+    <text x="39.0" y="14.7">Privacy</text>
+    <text x="190.5" y="14.7">0 Bytes Typed Text Uploaded</text>
+  </g>
+</svg>

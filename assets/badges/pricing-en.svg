@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="22" viewBox="0 0 288 22" role="img" aria-label="Pricing: 25 Free Pets · $0 to Start">
+  <defs>
+    <linearGradient id="g" x2="0" y2="100%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".14"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="288" height="22" rx="4" fill="#fff"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="76" height="22" fill="#334155"/>
+    <rect x="76" width="212" height="22" fill="#db2777"/>
+    <rect width="288" height="22" fill="url(#g)"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB',sans-serif" font-size="11" font-weight="600">
+    <text x="38.0" y="14.7">Pricing</text>
+    <text x="182.0" y="14.7">25 Free Pets · $0 to Start</text>
+  </g>
+</svg>
