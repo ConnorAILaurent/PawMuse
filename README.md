@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-cover.jpg" alt="PawMuse 爪语 v2.2.4 · 3D 活体键鼠同步 AI 伴宠" width="100%" />
+<img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/hero-cover.jpg" alt="PawMuse 爪语 v2.2.4 · 3D 活体键鼠同步 AI 伴宠" width="100%" />
 
 <h1>🐾 PawMuse · 爪语</h1>
 
@@ -15,21 +15,21 @@
 </p>
 
 <p>
-  <a href="https://pawmuse.feixucoffee.xyz"><img src="assets/badges/web-zh.svg" alt="Web Live Demo" height="28" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-macOS-arm64.dmg"><img src="assets/badges/macos.svg" alt="macOS arm64" height="28" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-Windows-x64-setup.exe"><img src="assets/badges/windows.svg" alt="Windows x64" height="28" /></a>
+  <a href="https://pawmuse.feixucoffee.xyz"><img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/badges/web-zh.svg" alt="Web Live Demo" height="28" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-macOS-arm64.dmg"><img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/badges/macos.svg" alt="macOS arm64" height="28" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-Windows-x64-setup.exe"><img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/badges/windows.svg" alt="Windows x64" height="28" /></a>
 </p>
 
 <p>
   <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://badgen.net/github/release/ConnorAILaurent/PawMuse?color=2563eb&label=Release" alt="Latest Release" height="22" /></a>
   <a href="https://github.com/ConnorAILaurent/PawMuse/stargazers"><img src="https://badgen.net/github/stars/ConnorAILaurent/PawMuse?color=f59e0b&label=Stars" alt="GitHub Stars" height="22" /></a>
-  <img src="assets/badges/pricing-zh.svg" alt="Pricing" height="22" />
-  <img src="assets/badges/privacy-zh.svg" alt="Local First" height="22" />
+  <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/badges/pricing-zh.svg" alt="Pricing" height="22" />
+  <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/badges/privacy-zh.svg" alt="Local First" height="22" />
 </p>
 
 <br />
 
-<img src="assets/preview-demo.gif" alt="PawMuse 爪语 v2.2.4 实机三幕高光动图：3D 四手联弹 / 磨砂悬浮坞与信使递信 / 4 席真 3D 同居小屋" width="92%" />
+<img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/preview-demo.gif" alt="PawMuse 爪语 v2.2.4 实机三幕高光动图：3D 四手联弹 / 磨砂悬浮坞与信使递信 / 4 席真 3D 同居小屋" width="92%" />
 
 <p>
   <sub>实机录制（v2.2.4）：双 3D 活体四手联弹与投喂 → 318px 苹果磨砂悬浮坞与信使汪跑动递信 → 4 席全员真 3D 同居小屋跨宠互动</sub>
@@ -46,11 +46,11 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/demo-floating-v224.gif" alt="v2.2.4 桌面紧凑悬浮操控坞、三信使递信与零黑晕今日轻记实录" width="100%" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/demo-floating-v224.gif" alt="v2.2.4 桌面紧凑悬浮操控坞、三信使递信与零黑晕今日轻记实录" width="100%" /><br />
       <sub><strong>紧凑悬浮坞 × 三信使跑动递信 × 零黑晕今日轻记</strong></sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/demo-coliving-3d.gif" alt="v2.2.4 2-4人全员真3D同居小屋实录" width="100%" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/demo-coliving-3d.gif" alt="v2.2.4 2-4人全员真3D同居小屋实录" width="100%" /><br />
       <sub><strong>2–4 人全员真 3D 同居小屋 × 跨屏摸头 / 熊厨喂食 / 滚毛线球</strong></sub>
     </td>
   </tr>
@@ -83,7 +83,7 @@
 ## 🌟 六大核心能力全景（v2.2.4）
 
 <div align="center">
-  <img src="assets/ecosystem-map.jpg" alt="PawMuse 爪语 v2.2.4 六大核心能力生态全景图" width="98%" />
+  <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/ecosystem-map.jpg" alt="PawMuse 爪语 v2.2.4 六大核心能力生态全景图" width="98%" />
 </div>
 
 <br />
@@ -104,41 +104,41 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/poster-floating-desk.jpg" alt="PawMuse 紧凑透明桌面悬浮与信使递信主题海报" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-floating-desk.jpg" alt="PawMuse 紧凑透明桌面悬浮与信使递信主题海报" /><br />
       <sub><strong>紧凑悬浮伴宠 · 暗夜工位上的 3D 软陶陪伴与火漆信使</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/poster-coliving-room.jpg" alt="PawMuse 4 席真 3D 同居小屋微缩主题海报" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-coliving-room.jpg" alt="PawMuse 4 席真 3D 同居小屋微缩主题海报" /><br />
       <sub><strong>4 席真 3D 同居小屋 · 弹琴、滚毛线球、寄私密信与冰美式</strong></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/screen-landing-3d.jpg" alt="PawMuse v2.2.4 官网双 3D 活体剧场与交互体验" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/screen-landing-3d.jpg" alt="PawMuse v2.2.4 官网双 3D 活体剧场与交互体验" /><br />
       <sub><strong>v2.2.4 实机 · 双 3D 实时四手联弹剧场与 74 件橱窗即时试穿</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/screen-floating-v224.jpg" alt="PawMuse v2.2.4 桌面零黑晕今日轻记浮窗与 318px 磨砂操控坞" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/screen-floating-v224.jpg" alt="PawMuse v2.2.4 桌面零黑晕今日轻记浮窗与 318px 磨砂操控坞" /><br />
       <sub><strong>v2.2.4 实机 · 零黑晕今日轻记浮窗（含 4 神经音色）× 318px 磨砂坞与信使信封</strong></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/screen-dorm-4pet.jpg" alt="PawMuse v2.2.4 4 席全员真 3D 同居小屋实机界面" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/screen-dorm-4pet.jpg" alt="PawMuse v2.2.4 4 席全员真 3D 同居小屋实机界面" /><br />
       <sub><strong>v2.2.4 实机 · 4 席全员 Three.js 3D 同居小屋、今日字数与实时 3D 互动</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/screen-studio-voices.jpg" alt="PawMuse v2.2.4 系统与权限、4 套原生神经语音与静默更新面板" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/screen-studio-voices.jpg" alt="PawMuse v2.2.4 系统与权限、4 套原生神经语音与静默更新面板" /><br />
       <sub><strong>v2.2.4 实机 · 豆包女声 / Gemini Live 男声神经播报与静默更新控制</strong></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/screen-photo-3d.jpg" alt="PawMuse v2.2.4 真宠照片纯本地 3D 克隆工坊" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/screen-photo-3d.jpg" alt="PawMuse v2.2.4 真宠照片纯本地 3D 克隆工坊" /><br />
       <sub><strong>v2.2.4 实机 · 真宠照片 0.1s 本地 3D 克隆工坊</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/cloud-sync-arch.jpg" alt="Cloudflare Workers + D1 4 席同居小屋云端同步架构图" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/cloud-sync-arch.jpg" alt="Cloudflare Workers + D1 4 席同居小屋云端同步架构图" /><br />
       <sub><strong>云端架构 · 配对码直连 Cloudflare Workers + D1 同步中枢</strong></sub>
     </td>
   </tr>
@@ -150,21 +150,21 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/poster-duet.jpg" alt="机械键盘与 Yamaha C5 四手联弹主题海报" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-duet.jpg" alt="机械键盘与 Yamaha C5 四手联弹主题海报" /><br />
       <sub><strong>敲键即合奏 · Yamaha C5 三角钢琴实录采样</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/poster-clone.jpg" alt="真实宠物全息 3D 克隆主题海报" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-clone.jpg" alt="真实宠物全息 3D 克隆主题海报" /><br />
       <sub><strong>真宠克隆 · 默认纯端侧零上传提取毛色特征</strong></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/poster-showcase.jpg" alt="3D 萌宠围桌陪伴海报" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-showcase.jpg" alt="3D 萌宠围桌陪伴海报" /><br />
       <sub><strong>软陶盲盒质感 · 40 款 3D/2D 活体萌宠</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/poster-companion.jpg" alt="暖光双宠桌面陪伴海报" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-companion.jpg" alt="暖光双宠桌面陪伴海报" /><br />
       <sub><strong>暖光陪伴 · 桌面全天候情绪锚点</strong></sub>
     </td>
   </tr>

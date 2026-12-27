@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-cover.jpg" alt="PawMuse v2.2.4 · Interactive 3D Desktop Companion" width="100%" />
+<img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/hero-cover.jpg" alt="PawMuse v2.2.4 · Interactive 3D Desktop Companion" width="100%" />
 
 <h1>🐾 PawMuse</h1>
 
@@ -15,21 +15,21 @@
 </p>
 
 <p>
-  <a href="https://pawmuse.feixucoffee.xyz"><img src="assets/badges/web-en.svg" alt="Web Live Demo" height="28" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-macOS-arm64.dmg"><img src="assets/badges/macos.svg" alt="macOS arm64" height="28" /></a>
-  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-Windows-x64-setup.exe"><img src="assets/badges/windows.svg" alt="Windows x64" height="28" /></a>
+  <a href="https://pawmuse.feixucoffee.xyz"><img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/badges/web-en.svg" alt="Web Live Demo" height="28" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-macOS-arm64.dmg"><img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/badges/macos.svg" alt="macOS arm64" height="28" /></a>
+  <a href="https://github.com/ConnorAILaurent/PawMuse/releases/download/v2.2.4/PawMuse-Windows-x64-setup.exe"><img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/badges/windows.svg" alt="Windows x64" height="28" /></a>
 </p>
 
 <p>
   <a href="https://github.com/ConnorAILaurent/PawMuse/releases/latest"><img src="https://badgen.net/github/release/ConnorAILaurent/PawMuse?color=2563eb&label=Release" alt="Latest Release" height="22" /></a>
   <a href="https://github.com/ConnorAILaurent/PawMuse/stargazers"><img src="https://badgen.net/github/stars/ConnorAILaurent/PawMuse?color=f59e0b&label=Stars" alt="GitHub Stars" height="22" /></a>
-  <img src="assets/badges/pricing-en.svg" alt="Pricing" height="22" />
-  <img src="assets/badges/privacy-en.svg" alt="Local First" height="22" />
+  <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/badges/pricing-en.svg" alt="Pricing" height="22" />
+  <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/badges/privacy-en.svg" alt="Local First" height="22" />
 </p>
 
 <br />
 
-<img src="assets/preview-demo.gif" alt="PawMuse v2.2.4 Live 3-Act Demo: 3D Piano Duet, Compact Floating Deck & Courier Delivery, 4-Pet Live 3D Co-Living Room" width="92%" />
+<img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/preview-demo.gif" alt="PawMuse v2.2.4 Live 3-Act Demo: 3D Piano Duet, Compact Floating Deck & Courier Delivery, 4-Pet Live 3D Co-Living Room" width="92%" />
 
 <p>
   <sub>Live Capture (v2.2.4): Dual 3D Four-Hand Piano Duet & Feeding → 318px Frosted Floating Deck & Courier Shiba Letter Delivery → 4-Seat Live Three.js 3D Co-Living Room</sub>
@@ -46,11 +46,11 @@ Recent releases rebuilt PawMuse around **zero-distraction desktop presence, tact
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/demo-floating-v224.gif" alt="v2.2.4 Compact Floating Control Deck, Courier Delivery & Zero-Halo Planner" width="100%" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/demo-floating-v224.gif" alt="v2.2.4 Compact Floating Control Deck, Courier Delivery & Zero-Halo Planner" width="100%" /><br />
       <sub><strong>318px Frosted Floating Deck × Courier Delivery × Zero-Halo Daily Planner</strong></sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/demo-coliving-3d.gif" alt="v2.2.4 4-Seat Live Three.js 3D Co-Living Room" width="100%" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/demo-coliving-3d.gif" alt="v2.2.4 4-Seat Live Three.js 3D Co-Living Room" width="100%" /><br />
       <sub><strong>2–4 Person Live 3D Co-Living Room × 3D Petting / Bear Chef / Yarn Ball</strong></sub>
     </td>
   </tr>
@@ -80,7 +80,7 @@ Recent releases rebuilt PawMuse around **zero-distraction desktop presence, tact
 ## 🌟 6 Core Pillars (v2.2.4)
 
 <div align="center">
-  <img src="assets/ecosystem-map.jpg" alt="PawMuse v2.2.4 Full 6-Pillar Ecosystem Panorama" width="98%" />
+  <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/ecosystem-map.jpg" alt="PawMuse v2.2.4 Full 6-Pillar Ecosystem Panorama" width="98%" />
 </div>
 
 <br />
@@ -101,41 +101,41 @@ Recent releases rebuilt PawMuse around **zero-distraction desktop presence, tact
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/poster-floating-desk.jpg" alt="PawMuse Compact Desktop Floating Companion & Courier Poster" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-floating-desk.jpg" alt="PawMuse Compact Desktop Floating Companion & Courier Poster" /><br />
       <sub><strong>Desktop Presence · Soft-Clay 3D Shiba & Golden Courier Envelope</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/poster-coliving-room.jpg" alt="PawMuse 4-Pet Live 3D Co-Living Diorama Poster" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-coliving-room.jpg" alt="PawMuse 4-Pet Live 3D Co-Living Diorama Poster" /><br />
       <sub><strong>4-Seat Live 3D Room · Piano, Yarn Ball, Sealed Letters & Bear Chef</strong></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/screen-landing-3d.jpg" alt="PawMuse v2.2.4 Live Dual 3D Stage & Wardrobe" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/screen-landing-3d.jpg" alt="PawMuse v2.2.4 Live Dual 3D Stage & Wardrobe" /><br />
       <sub><strong>v2.2.4 Live UI · Dual 3D Four-Hand Stage & 74-Piece 3D Wardrobe</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/screen-floating-v224.jpg" alt="PawMuse v2.2.4 Zero-Halo Floating Planner & 318px Frosted Deck" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/screen-floating-v224.jpg" alt="PawMuse v2.2.4 Zero-Halo Floating Planner & 318px Frosted Deck" /><br />
       <sub><strong>v2.2.4 Live UI · Zero-Halo Floating Planner (4 Neural Voices) & 318px Deck</strong></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/screen-dorm-4pet.jpg" alt="PawMuse v2.2.4 4-Seat Live Three.js 3D Co-Living Room" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/screen-dorm-4pet.jpg" alt="PawMuse v2.2.4 4-Seat Live Three.js 3D Co-Living Room" /><br />
       <sub><strong>v2.2.4 Live UI · 4-Seat Three.js 3D Co-Living Room & Cross-Pet Actions</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/screen-studio-voices.jpg" alt="PawMuse v2.2.4 Native Neural Voices & Silent Auto-Update Panel" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/screen-studio-voices.jpg" alt="PawMuse v2.2.4 Native Neural Voices & Silent Auto-Update Panel" /><br />
       <sub><strong>v2.2.4 Live UI · 4 Native Neural Voices & Auto/Manual Update Controls</strong></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/screen-photo-3d.jpg" alt="PawMuse v2.2.4 On-Device Photo-to-3D Clone Studio" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/screen-photo-3d.jpg" alt="PawMuse v2.2.4 On-Device Photo-to-3D Clone Studio" /><br />
       <sub><strong>v2.2.4 Live UI · 0.1s On-Device Real Pet Photo-to-3D Clone Studio</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/cloud-sync-arch.jpg" alt="Cloudflare Workers + D1 Co-Living Sync Architecture" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/cloud-sync-arch.jpg" alt="Cloudflare Workers + D1 Co-Living Sync Architecture" /><br />
       <sub><strong>Sync Architecture · Pairing Code over Cloudflare Workers + D1</strong></sub>
     </td>
   </tr>
@@ -147,21 +147,21 @@ Recent releases rebuilt PawMuse around **zero-distraction desktop presence, tact
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/poster-duet.jpg" alt="Yamaha C5 Mechanical Keyboard Piano Duet Poster" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-duet.jpg" alt="Yamaha C5 Mechanical Keyboard Piano Duet Poster" /><br />
       <sub><strong>Type to Play · Yamaha C5 Concert Grand Sampling</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/poster-clone.jpg" alt="On-Device Holographic 3D Pet Clone Poster" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-clone.jpg" alt="On-Device Holographic 3D Pet Clone Poster" /><br />
       <sub><strong>Photo-to-3D · Zero-Upload Local Feature Extraction</strong></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/poster-showcase.jpg" alt="3D Blind-Box Pets Desk Showcase" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-showcase.jpg" alt="3D Blind-Box Pets Desk Showcase" /><br />
       <sub><strong>Soft-Clay Craft · 40 Live 3D/2D Companions</strong></sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/poster-companion.jpg" alt="Warm Desk Companion Poster" /><br />
+      <img src="https://cdn.jsdelivr.net/gh/ConnorAILaurent/PawMuse@1c8e92b/assets/poster-companion.jpg" alt="Warm Desk Companion Poster" /><br />
       <sub><strong>Warm Companionship · Calm Focus Anchor</strong></sub>
     </td>
   </tr>
